@@ -1,0 +1,1954 @@
+[
+ {
+  "model": "Grammar.ubung",
+  "pk": 1,
+  "fields": {
+   "frage": "? ist diese Frau? Das ist meine Mutter.",
+   "losung": "warum",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 2,
+  "fields": {
+   "frage": "? hast du Geburtstag? Am 10. Januar",
+   "losung": "wann",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 3,
+  "fields": {
+   "frage": "? bist du in Deutschland? Ich möchte Deutsch lernen.",
+   "losung": "warum",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 4,
+  "fields": {
+   "frage": "? ist mein neues Buch? Es liegt auf dem Tisch.",
+   "losung": "wo",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 5,
+  "fields": {
+   "frage": "? heißt du? Ich heiße Ayman",
+   "losung": "wie",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 6,
+  "fields": {
+   "frage": "? wohnst du? Ich wohne in Berlin",
+   "losung": "Wo",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 7,
+  "fields": {
+   "frage": "? machst du morgen? Ich werde meine Mutter besuchen.",
+   "losung": "was",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 8,
+  "fields": {
+   "frage": "? alt bist du? Ich bin 18 Jahre alt.",
+   "losung": "wie",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 9,
+  "fields": {
+   "frage": "? bist du? Ich bin der neue Schüler.",
+   "losung": "wer",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 10,
+  "fields": {
+   "frage": "? bist du so spät? Ich habe verschlafen.",
+   "losung": "warum",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 11,
+  "fields": {
+   "frage": "? ist das? Das ist ein Hund.",
+   "losung": "was",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 12,
+  "fields": {
+   "frage": "? kostet das? Es kostet 10 dh",
+   "losung": "was",
+   "type": "frage"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 13,
+  "fields": {
+   "frage": "dick--'?'",
+   "losung": "dunn",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 14,
+  "fields": {
+   "frage": "voll--'?'",
+   "losung": "leer",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 15,
+  "fields": {
+   "frage": "alt--'?'",
+   "losung": "jung",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 16,
+  "fields": {
+   "frage": "hungrig--'?'",
+   "losung": "satt",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 17,
+  "fields": {
+   "frage": "jung--'?'",
+   "losung": "alt",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 18,
+  "fields": {
+   "frage": "schwach --'?'",
+   "losung": "stark",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 19,
+  "fields": {
+   "frage": "billig --'?'",
+   "losung": "teuer",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 20,
+  "fields": {
+   "frage": "arm--'?'",
+   "losung": "reich",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 21,
+  "fields": {
+   "frage": "langsam--'?'",
+   "losung": "schnell",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 22,
+  "fields": {
+   "frage": "warm --'?'",
+   "losung": "kalt",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 23,
+  "fields": {
+   "frage": "leicht--'?'",
+   "losung": "schwer",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 24,
+  "fields": {
+   "frage": "glücklich--'?'",
+   "losung": "traurig",
+   "type": "gegen"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 25,
+  "fields": {
+   "frage": "'?' Mann",
+   "losung": "der",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 26,
+  "fields": {
+   "frage": "'?' Frau",
+   "losung": "die",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 27,
+  "fields": {
+   "frage": "'?' Kind",
+   "losung": "das",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 28,
+  "fields": {
+   "frage": "'?' Brduer",
+   "losung": "der",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 29,
+  "fields": {
+   "frage": "'?' Schwester",
+   "losung": "die",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 30,
+  "fields": {
+   "frage": "'?' Eltern",
+   "losung": "die",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 31,
+  "fields": {
+   "frage": "'?' Vater",
+   "losung": "der",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 32,
+  "fields": {
+   "frage": "'?' Mutter",
+   "losung": "die",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 33,
+  "fields": {
+   "frage": "'?' Freund",
+   "losung": "der",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 34,
+  "fields": {
+   "frage": "'?' Haus",
+   "losung": "das",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 35,
+  "fields": {
+   "frage": "'?' Wohnung",
+   "losung": "die",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 36,
+  "fields": {
+   "frage": "'?' Auto",
+   "losung": "das",
+   "type": "ba"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 37,
+  "fields": {
+   "frage": "'?'-- Mann",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 38,
+  "fields": {
+   "frage": "'?'-- Frau",
+   "losung": "eine",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 39,
+  "fields": {
+   "frage": "'?'-- Kind",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 40,
+  "fields": {
+   "frage": "'?'-- Junge",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 41,
+  "fields": {
+   "frage": "'?'-- Madchen",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 42,
+  "fields": {
+   "frage": "'?'-- Freundin",
+   "losung": "eine",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 43,
+  "fields": {
+   "frage": "'?'--  Huas",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 44,
+  "fields": {
+   "frage": "'?'-- Wohnung",
+   "losung": "eine",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 45,
+  "fields": {
+   "frage": "'?'-- Auto",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 46,
+  "fields": {
+   "frage": "'?'-- Name",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 47,
+  "fields": {
+   "frage": "'?'-- Beruf",
+   "losung": "ein",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.ubung",
+  "pk": 48,
+  "fields": {
+   "frage": "'?'-- Arbeit",
+   "losung": "eine",
+   "type": "ua"
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 1,
+  "fields": {
+   "choix": "was",
+   "numf": 1
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 2,
+  "fields": {
+   "choix": "wie",
+   "numf": 1
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 3,
+  "fields": {
+   "choix": "wo",
+   "numf": 1
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 4,
+  "fields": {
+   "choix": "wer",
+   "numf": 2
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 5,
+  "fields": {
+   "choix": "warum",
+   "numf": 2
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 6,
+  "fields": {
+   "choix": "wo",
+   "numf": 2
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 7,
+  "fields": {
+   "choix": "wie",
+   "numf": 3
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 8,
+  "fields": {
+   "choix": "was",
+   "numf": 3
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 9,
+  "fields": {
+   "choix": "wo",
+   "numf": 3
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 10,
+  "fields": {
+   "choix": "warum",
+   "numf": 4
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 11,
+  "fields": {
+   "choix": "was",
+   "numf": 4
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 12,
+  "fields": {
+   "choix": "wie",
+   "numf": 4
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 13,
+  "fields": {
+   "choix": "wohin",
+   "numf": 5
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 14,
+  "fields": {
+   "choix": "warum",
+   "numf": 5
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 15,
+  "fields": {
+   "choix": "was",
+   "numf": 5
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 16,
+  "fields": {
+   "choix": "Warum",
+   "numf": 6
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 17,
+  "fields": {
+   "choix": "Wie",
+   "numf": 6
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 18,
+  "fields": {
+   "choix": "Was",
+   "numf": 6
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 19,
+  "fields": {
+   "choix": "wer",
+   "numf": 7
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 20,
+  "fields": {
+   "choix": "warum",
+   "numf": 7
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 21,
+  "fields": {
+   "choix": "wie",
+   "numf": 7
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 22,
+  "fields": {
+   "choix": "was",
+   "numf": 8
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 23,
+  "fields": {
+   "choix": "wo",
+   "numf": 8
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 24,
+  "fields": {
+   "choix": "wer",
+   "numf": 8
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 25,
+  "fields": {
+   "choix": "warum",
+   "numf": 9
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 26,
+  "fields": {
+   "choix": "wohin",
+   "numf": 9
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 27,
+  "fields": {
+   "choix": "woher",
+   "numf": 9
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 28,
+  "fields": {
+   "choix": "wie",
+   "numf": 10
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 29,
+  "fields": {
+   "choix": "wer",
+   "numf": 10
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 30,
+  "fields": {
+   "choix": "was",
+   "numf": 10
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 31,
+  "fields": {
+   "choix": "warum",
+   "numf": 11
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 32,
+  "fields": {
+   "choix": "wo",
+   "numf": 11
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 33,
+  "fields": {
+   "choix": "wann",
+   "numf": 11
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 34,
+  "fields": {
+   "choix": "wer",
+   "numf": 12
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 35,
+  "fields": {
+   "choix": "wo",
+   "numf": 12
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 36,
+  "fields": {
+   "choix": "wann",
+   "numf": 12
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 37,
+  "fields": {
+   "choix": "gut",
+   "numf": 13
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 38,
+  "fields": {
+   "choix": "stark",
+   "numf": 13
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 39,
+  "fields": {
+   "choix": "traurig",
+   "numf": 13
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 40,
+  "fields": {
+   "choix": "glucklig",
+   "numf": 14
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 41,
+  "fields": {
+   "choix": "dick",
+   "numf": 14
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 42,
+  "fields": {
+   "choix": "teuer",
+   "numf": 14
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 43,
+  "fields": {
+   "choix": "treu",
+   "numf": 15
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 44,
+  "fields": {
+   "choix": "warm",
+   "numf": 15
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 45,
+  "fields": {
+   "choix": "heiss",
+   "numf": 15
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 46,
+  "fields": {
+   "choix": "trocken",
+   "numf": 16
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 47,
+  "fields": {
+   "choix": "schlecht",
+   "numf": 16
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 49,
+  "fields": {
+   "choix": "gesund",
+   "numf": 17
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 50,
+  "fields": {
+   "choix": "krank",
+   "numf": 17
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 51,
+  "fields": {
+   "choix": "klein",
+   "numf": 16
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 52,
+  "fields": {
+   "choix": "sauber",
+   "numf": 17
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 53,
+  "fields": {
+   "choix": "gross",
+   "numf": 18
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 54,
+  "fields": {
+   "choix": "hoch",
+   "numf": 18
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 55,
+  "fields": {
+   "choix": "warm",
+   "numf": 18
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 56,
+  "fields": {
+   "choix": "schmutzig",
+   "numf": 19
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 57,
+  "fields": {
+   "choix": "krank",
+   "numf": 19
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 58,
+  "fields": {
+   "choix": "schnell",
+   "numf": 19
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 59,
+  "fields": {
+   "choix": "sauber",
+   "numf": 20
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 60,
+  "fields": {
+   "choix": "hungirg",
+   "numf": 20
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 61,
+  "fields": {
+   "choix": "klein",
+   "numf": 20
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 62,
+  "fields": {
+   "choix": "traurig",
+   "numf": 20
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 63,
+  "fields": {
+   "choix": "sauber",
+   "numf": 21
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 64,
+  "fields": {
+   "choix": "billig",
+   "numf": 21
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 65,
+  "fields": {
+   "choix": "gut",
+   "numf": 21
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 66,
+  "fields": {
+   "choix": "reich",
+   "numf": 22
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 67,
+  "fields": {
+   "choix": "krank",
+   "numf": 22
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 68,
+  "fields": {
+   "choix": "arm",
+   "numf": 22
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 69,
+  "fields": {
+   "choix": "gesund",
+   "numf": 22
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 70,
+  "fields": {
+   "choix": "breit",
+   "numf": 23
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 71,
+  "fields": {
+   "choix": "schmal",
+   "numf": 23
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 72,
+  "fields": {
+   "choix": "alt",
+   "numf": 23
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 73,
+  "fields": {
+   "choix": "dunn",
+   "numf": 24
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 74,
+  "fields": {
+   "choix": "kalt",
+   "numf": 24
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 75,
+  "fields": {
+   "choix": "tbomke",
+   "numf": 24
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 76,
+  "fields": {
+   "choix": "das",
+   "numf": 25
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 77,
+  "fields": {
+   "choix": "die",
+   "numf": 25
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 78,
+  "fields": {
+   "choix": "der",
+   "numf": 26
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 79,
+  "fields": {
+   "choix": "das",
+   "numf": 26
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 80,
+  "fields": {
+   "choix": "der",
+   "numf": 27
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 81,
+  "fields": {
+   "choix": "die",
+   "numf": 27
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 82,
+  "fields": {
+   "choix": "das",
+   "numf": 28
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 83,
+  "fields": {
+   "choix": "die",
+   "numf": 28
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 84,
+  "fields": {
+   "choix": "der",
+   "numf": 29
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 85,
+  "fields": {
+   "choix": "das",
+   "numf": 29
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 86,
+  "fields": {
+   "choix": "der",
+   "numf": 30
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 87,
+  "fields": {
+   "choix": "das",
+   "numf": 30
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 88,
+  "fields": {
+   "choix": "das",
+   "numf": 31
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 89,
+  "fields": {
+   "choix": "die",
+   "numf": 31
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 90,
+  "fields": {
+   "choix": "das",
+   "numf": 32
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 91,
+  "fields": {
+   "choix": "der",
+   "numf": 32
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 92,
+  "fields": {
+   "choix": "die",
+   "numf": 33
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 93,
+  "fields": {
+   "choix": "das",
+   "numf": 33
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 94,
+  "fields": {
+   "choix": "die",
+   "numf": 34
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 95,
+  "fields": {
+   "choix": "der",
+   "numf": 34
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 96,
+  "fields": {
+   "choix": "der",
+   "numf": 35
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 97,
+  "fields": {
+   "choix": "das",
+   "numf": 35
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 98,
+  "fields": {
+   "choix": "die",
+   "numf": 36
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 99,
+  "fields": {
+   "choix": "der",
+   "numf": 36
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 100,
+  "fields": {
+   "choix": "eine",
+   "numf": 37
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 101,
+  "fields": {
+   "choix": "ein",
+   "numf": 38
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 102,
+  "fields": {
+   "choix": "eine",
+   "numf": 39
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 103,
+  "fields": {
+   "choix": "eine",
+   "numf": 40
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 104,
+  "fields": {
+   "choix": "eine",
+   "numf": 41
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 105,
+  "fields": {
+   "choix": "ein",
+   "numf": 42
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 106,
+  "fields": {
+   "choix": "eine",
+   "numf": 34
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 107,
+  "fields": {
+   "choix": "ein",
+   "numf": 44
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 108,
+  "fields": {
+   "choix": "eine",
+   "numf": 36
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 109,
+  "fields": {
+   "choix": "eine",
+   "numf": 46
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 110,
+  "fields": {
+   "choix": "eine",
+   "numf": 47
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 111,
+  "fields": {
+   "choix": "ein",
+   "numf": 48
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 112,
+  "fields": {
+   "choix": "eine",
+   "numf": 43
+  }
+ },
+ {
+  "model": "Grammar.essai",
+  "pk": 113,
+  "fields": {
+   "choix": "eine",
+   "numf": 45
+  }
+ },
+ {
+  "model": "Lesen.text",
+  "pk": 1,
+  "fields": {
+   "title": "Juliana in Deutschland",
+   "text": "Juliana kommt aus Paris. Das ist die Hauptstadt von Frankreich. In diesem Sommer macht sie einen Sprachkurs in Freiburg. Das ist eine Universitätsstadt im Süden von Deutschland.\r\nEs gefällt ihr hier sehr gut. Morgens um neun beginnt der Unterricht, um vierzehn Uhr ist er zu Ende. In ihrer Klasse sind außer Juliana noch 14 weitere Schüler, acht Mädchen und sechs Jungen. Sie kommen alle aus Frankreich, aber nicht aus Paris.\r\nJulianas beste Freundin Marie macht auch gerade einen Sprachkurs, aber in Hamburg, das liegt ganz im Norden von Deutschland.\r\nWenn die beiden ihre Schule beendet haben, wollen sie in Deutschland studieren. Juliana will Tierärztin werden, ihre beste Freundin auch. Aber Maries Eltern sind beide Zahnärzte, deshalb wird Marie wahrscheinlich auch Zahnärztin werden.\r\nJuliana und Marie verbringen insgesamt sechs Wochen in Deutschland. Nach dem Sprachkurs machen sie eine Prüfung."
+  }
+ },
+ {
+  "model": "Lesen.text",
+  "pk": 2,
+  "fields": {
+   "title": "Vorstellung",
+   "text": "Mein Name ist Anna. Ich komme aus Österreich und lebe seit drei Jahren in Deutschland. Ich bin 15 Jahre alt und habe zwei Geschwister: Meine Schwester heißt Klara und ist 13 Jahre alt, mein Bruder Michael ist 18 Jahre alt. Wir wohnen mit unseren Eltern in einem Haus in der Nähe von München. Meine Mutter ist Köchin, mein Vater arbeitet in einer Bank.\r\nIch lese gerne und mag Tiere: Wir haben einen Hund, zwei Katzen und im Garten einen Teich mit Goldfischen. Ich gehe auch gerne in die Schule, mein Lieblingsfach ist Mathematik. Physik und Chemie mag ich nicht so gerne.\r\nNach der Schule gehe ich oft mit meinen Freundinnen im Park spazieren, manchmal essen wir ein Eis. Am Samstag gehen wir oft ins Kino. Am Sonntag schlafe ich lange, dann koche ich mit meiner Mutter das Mittagessen. Nach dem Essen gehen wir mit dem Hund am See spazieren. Sonntag ist mein Lieblingstag!"
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 1,
+  "fields": {
+   "frage": "Woher kommt Juliana?",
+   "losung": "aus Paris",
+   "type": "frage",
+   "numtext": 1
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 2,
+  "fields": {
+   "frage": "Wie viele Schüler sind in Julianas Sprachkurs?",
+   "losung": "15",
+   "type": "frage",
+   "numtext": 1
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 3,
+  "fields": {
+   "frage": "In welcher Stadt macht Marie einen Sprachkurs?",
+   "losung": "Hamburg",
+   "type": "frage",
+   "numtext": 1
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 4,
+  "fields": {
+   "frage": "Warum macht Marie einen Sprachkurs?",
+   "losung": "Sie möchte in Deutschland studieren",
+   "type": "frage",
+   "numtext": 1
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 5,
+  "fields": {
+   "frage": "Wie alt ist Annas Schwester?",
+   "losung": "dreizehn Jahre",
+   "type": "frage",
+   "numtext": 2
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 6,
+  "fields": {
+   "frage": "Wo arbeitet Annas Vater?",
+   "losung": "in einer Bank",
+   "type": "frage",
+   "numtext": 2
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 7,
+  "fields": {
+   "frage": "Was ist Annas Lieblingsfach in der Schule?",
+   "losung": "Mathematik",
+   "type": "frage",
+   "numtext": 2
+  }
+ },
+ {
+  "model": "Lesen.ubung",
+  "pk": 8,
+  "fields": {
+   "frage": "Was macht Anna nach der Schule?",
+   "losung": "Sie geht mit ihren Freundinnen spazieren.",
+   "type": "frage",
+   "numtext": 2
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 2,
+  "fields": {
+   "choix": "aus Deutschland",
+   "numf": 1
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 3,
+  "fields": {
+   "choix": "aus Freiburg",
+   "numf": 1
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 4,
+  "fields": {
+   "choix": "13",
+   "numf": 2
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 5,
+  "fields": {
+   "choix": "14",
+   "numf": 2
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 7,
+  "fields": {
+   "choix": "Bremen",
+   "numf": 3
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 8,
+  "fields": {
+   "choix": "Paris",
+   "numf": 3
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 10,
+  "fields": {
+   "choix": "Sie hat einen deutschen Freund",
+   "numf": 4
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 12,
+  "fields": {
+   "choix": "Sie mag die deutsche Sprache",
+   "numf": 4
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 14,
+  "fields": {
+   "choix": "zwölf Jahre",
+   "numf": 5
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 15,
+  "fields": {
+   "choix": "vierzehn Jahre",
+   "numf": 5
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 16,
+  "fields": {
+   "choix": "in der Schule",
+   "numf": 6
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 17,
+  "fields": {
+   "choix": "im Kino",
+   "numf": 6
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 19,
+  "fields": {
+   "choix": "Chemie",
+   "numf": 7
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 20,
+  "fields": {
+   "choix": "Physik",
+   "numf": 7
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 22,
+  "fields": {
+   "choix": "Sie kocht das Mittagessen.",
+   "numf": 8
+  }
+ },
+ {
+  "model": "Lesen.essai",
+  "pk": 24,
+  "fields": {
+   "choix": "Sie schläft lange.",
+   "numf": 8
+  }
+ },
+ {
+  "model": "Horen.modeltest",
+  "pk": 1,
+  "fields": {
+   "titre": "Modeltest1",
+   "niveau": "A1",
+   "note": 0,
+   "imagedemodel": "pics/modeltest1.png"
+  }
+ },
+ {
+  "model": "Horen.modeltest",
+  "pk": 2,
+  "fields": {
+   "titre": "Modeltest2",
+   "niveau": "A1",
+   "note": 0,
+   "imagedemodel": "pics/modeltest2.png"
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 1,
+  "fields": {
+   "trackname": "Track1",
+   "track": "Track/Track_119.mp3",
+   "modeltest": 1
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 2,
+  "fields": {
+   "trackname": "Track2",
+   "track": "Track/Track_013.mp3",
+   "modeltest": 1
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 3,
+  "fields": {
+   "trackname": "Track3",
+   "track": "Track/Track_005.mp3",
+   "modeltest": 1
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 4,
+  "fields": {
+   "trackname": "Track4",
+   "track": "Track/Track_012.mp3",
+   "modeltest": 1
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 7,
+  "fields": {
+   "trackname": "Track5",
+   "track": "Track/Track_015.mp3",
+   "modeltest": 1
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 8,
+  "fields": {
+   "trackname": "Track6",
+   "track": "Track/Track_110.mp3",
+   "modeltest": 2
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 9,
+  "fields": {
+   "trackname": "Track7",
+   "track": "Track/Track_011.mp3",
+   "modeltest": 2
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 10,
+  "fields": {
+   "trackname": "Track8",
+   "track": "Track/Track_112.mp3",
+   "modeltest": 2
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 11,
+  "fields": {
+   "trackname": "Track9",
+   "track": "Track/Track_117.mp3",
+   "modeltest": 2
+  }
+ },
+ {
+  "model": "Horen.track",
+  "pk": 12,
+  "fields": {
+   "trackname": "Track10",
+   "track": "Track/Track_118.mp3",
+   "modeltest": 2
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 1,
+  "fields": {
+   "quest": "Wann soll Frau Krause anrufen?",
+   "reponse": "Vor 13 Uhr.",
+   "audio": 1
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 2,
+  "fields": {
+   "quest": "Was möchte Nina heute Abenda machen?",
+   "reponse": "Einen Film sehen.",
+   "audio": 2
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 3,
+  "fields": {
+   "quest": "Was soll Sarah mitbringen?",
+   "reponse": "Ein Wörterbuch.",
+   "audio": 3
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 4,
+  "fields": {
+   "quest": "Wo wollen sich die Frauena mit Sabine treffen?",
+   "reponse": "Beim Konzert.",
+   "audio": 4
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 5,
+  "fields": {
+   "quest": "Wann will Herr Heinzea Frau Solms treffen?",
+   "reponse": "Um 12 Uhr.",
+   "audio": 7
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 6,
+  "fields": {
+   "quest": "Wann kommt Frau Gruber wieder ins Büro",
+   "reponse": "Am Mittwoch",
+   "audio": 8
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 7,
+  "fields": {
+   "quest": "Wohin gehen die Leute",
+   "reponse": "Ins Cafe",
+   "audio": 9
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 8,
+  "fields": {
+   "quest": "Wann koööt der Zug in München an",
+   "reponse": "Um 14,45 Uhr.",
+   "audio": 10
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 9,
+  "fields": {
+   "quest": "Wie viel kostet eine Kinokarte",
+   "reponse": "8 Euro",
+   "audio": 11
+  }
+ },
+ {
+  "model": "Horen.question",
+  "pk": 10,
+  "fields": {
+   "quest": "Was macht Emil zum Abendessen",
+   "reponse": "Suppe",
+   "audio": 12
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 1,
+  "fields": {
+   "choix": "Am Montag",
+   "question": 6
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 2,
+  "fields": {
+   "choix": "Ins Restaurant",
+   "question": 6
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 3,
+  "fields": {
+   "choix": "Am Dienstag",
+   "question": 2
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 4,
+  "fields": {
+   "choix": "In den Supermarkt",
+   "question": 7
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 5,
+  "fields": {
+   "choix": "Um 14,25 Uhr",
+   "question": 8
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 6,
+  "fields": {
+   "choix": "Um 14,35 Uhr",
+   "question": 8
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 7,
+  "fields": {
+   "choix": "9 Euro",
+   "question": 9
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 8,
+  "fields": {
+   "choix": "11 Euro",
+   "question": 9
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 9,
+  "fields": {
+   "choix": "Pizza",
+   "question": 10
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 10,
+  "fields": {
+   "choix": "Salat",
+   "question": 10
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 11,
+  "fields": {
+   "choix": "Vor 11 Uhr",
+   "question": 1
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 12,
+  "fields": {
+   "choix": "Vor 2 Uhr",
+   "question": 1
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 13,
+  "fields": {
+   "choix": "Zu Hause",
+   "question": 2
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 14,
+  "fields": {
+   "choix": "Kilos maticha",
+   "question": 3
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 15,
+  "fields": {
+   "choix": "Orangensaft",
+   "question": 3
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 16,
+  "fields": {
+   "choix": "Beim Park",
+   "question": 4
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 17,
+  "fields": {
+   "choix": "Neben dem Turm",
+   "question": 4
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 18,
+  "fields": {
+   "choix": "Um 7 Uhr.",
+   "question": 5
+  }
+ },
+ {
+  "model": "Horen.choix",
+  "pk": 19,
+  "fields": {
+   "choix": "Um 2 Uhr.",
+   "question": 5
+  }
+ },
+ {
+  "model": "Schreiben.excercice",
+  "pk": 1,
+  "fields": {
+   "text": "Sie möchten eine CD im Internet kaufen, aber Sie wissen nicht, wie Sie die Rechnung bezahlen sollen.\r\nSie rufen die Firma an, aber es ist immer besetzt. Jetzt schreiben Sie eine E-Mail.\\n\r\n\r\n       – Fragen Sie: Auf welches Konto sollen Sie das Geld überweisen?\\n\r\n       – Sagen Sie: Sie können auch mit Kreditkarte zahlen oder das Geld bar mit der Post schicken.\\n\r\n\r\nSchreiben Sie zu jedem Punkt ein bis zwei Sätze.\\n",
+   "sujet": "im Internet kaufen"
+  }
+ },
+ {
+  "model": "Schreiben.excercice",
+  "pk": 2,
+  "fields": {
+   "text": "Ihr Freund, Michael verstehet viel von Computern. Schreiben Sie eine E v mail an Michael.\r\n\r\n– Sie sollten einen neuen Computer kaufen.\r\n– Bitten Sie Michael : er soll mit Ihnen einkaufen.\r\n– Fragen Sie : Wann hat Michael Zeit?",
+   "sujet": "E-mail an Michael"
+  }
+ },
+ {
+  "model": "Schreiben.excercice",
+  "pk": 3,
+  "fields": {
+   "text": "Eine Bekannte, Frau Meyer-Siebeck, hat Sie zu ihrer Geburtstagsparty am Samstag\r\neingeladen. Schreiben Sie an Frau Meyer-Siebeck\r\n\r\n– Sie danken für die Einladung.\r\n– Sie entschuldigen sich: Sie können nicht kommen.\r\n– Was machen Sie am Wochenende?",
+   "sujet": "Einladung zu einer Geburstagparty"
+  }
+ },
+ {
+  "model": "Schreiben.excercice",
+  "pk": 4,
+  "fields": {
+   "text": "Ihre Tochter Anna ist krank. Bitte schreiben Sie eine Entschuldigung für die Schule. Annas Lehrerin heißt\r\nFrau Kleinert.\\n\r\n\r\n– Schreiben Sie, dass Ihre Tochter vom 10. Oktober bis 13. Oktober den Unterricht nicht besuchen kann.\\n\r\n– Schreiben Sie, warum Ihre Tochter nicht in die Schule kommen kann: Sie hat Bauchschmerzen und Fieber.\\n\r\n– Fragen Sie nach Annas Hausaufgaben. Welche Hausaufgaben muss Anna machen?\\n\r\nSchreiben Sie zu jedem Punkt ein bis zwei Sätze.\\n",
+   "sujet": "Entschuldigung für die Schule"
+  }
+ },
+ {
+  "model": "Schreiben.excercice",
+  "pk": 5,
+  "fields": {
+   "text": "Ihre Freundin Irene will Sie im August besuchen. Schreiben Sie an Irene.\r\n\r\n– Sie müssen im August für Ihre Firma nach Berlin fahren.\r\n– Bitte Sie Ihre Freundin: Sie soll im September kommen.\r\n– Sie haben am 10.9 Geburtstag.",
+   "sujet": "planen mit Ihre Freundin"
+  }
+ },
+ {
+  "model": "Schreiben.excercice",
+  "pk": 6,
+  "fields": {
+   "text": "Schreiben Sie eine E-Mail an das Hotel „Kaiser Wilhelm“ in Hamburg.\r\n– Sie brauchen ein Doppelzimmer mit Halbpension.\r\n– Sie bleiben vier Nächte, Ankunft: 05.06 Flughafen Fuhlsbüttel\r\n– Das Hotelauto soll Sie am Flughafen abholen",
+   "sujet": "E-Mail an das Hotel"
+  }
+ }
+]

@@ -1,0 +1,58 @@
+# One command to run everything:  docker compose up --build
+#   App      -> http://localhost:8000
+#   E-mails  -> http://localhost:8025  (Mailpit catches every e-mail the app sends)
+#   Admin    -> http://localhost:8000/admin
+
+services:
+  web:
+    build: .
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_HOST: db
+      DATABASE_NAME: ${MYSQL_DATABASE:-germanstudies}
+      DATABASE_USER: ${MYSQL_USER:-elearning}
+      DATABASE_PASSWORD: ${MYSQL_PASSWORD:-elearning}
+      EMAIL_BACKEND: django.core.mail.backends.smtp.EmailBackend
+      EMAIL_HOST: ${EMAIL_HOST:-mailpit}
+      EMAIL_PORT: ${EMAIL_PORT:-1025}
+      DJANGO_DEBUG: ${DJANGO_DEBUG:-false}
+    volumes:
+      - media:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-germanstudies}
+      MYSQL_USER: ${MYSQL_USER:-elearning}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-elearning}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u$$MYSQL_USER -p$$MYSQL_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+    restart: unless-stopped
+
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "8025:8025"
+    restart: unless-stopped
+
+volumes:
+  mysql-data:
+  media:

@@ -1,0 +1,20 @@
+{% extends 'layouts/app.html' %}
+{% block title %}{% block lesson_title %}Cours{% endblock %}{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container" style="max-width: 1040px">
+    <div class="dl-breadcrumb"><a href="{% url 'Grammar:menu' %}">Grammaire</a><i class="bi bi-chevron-right small"></i><a href="{% url 'Grammar:menuCours' %}">Cours</a></div>
+    <span class="dl-badge dl-badge-skill skill-grammar mb-2"><i class="bi bi-journal-text"></i> Cours de grammaire</span>
+    <h1>{% block lesson_heading %}{% endblock %}</h1>
+  </div>
+</header>
+<section class="container pb-5" style="max-width: 1040px">
+  <article class="dl-legacy dl-prose dl-lesson">
+    {% block lesson %}{% endblock %}
+  </article>
+  <div class="d-flex justify-content-between mt-4">
+    <a class="btn btn-ghost" href="{% url 'Grammar:menuCours' %}"><i class="bi bi-arrow-left me-1"></i> Tous les cours</a>
+    <a class="btn btn-accent" href="{% url 'Grammar:grammar' %}">S'entraîner <i class="bi bi-arrow-right ms-1"></i></a>
+  </div>
+</section>
+{% endblock %}

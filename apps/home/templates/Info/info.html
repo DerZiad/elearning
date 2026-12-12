@@ -1,0 +1,27 @@
+{% extends 'layouts/public.html' %}
+{% block title %}Informations pratiques{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container">
+    <span class="dl-eyebrow dl-eyebrow-dark mb-3"><i class="bi bi-globe-europe-africa"></i> Informations utiles</span>
+    <h1>Informations pratiques</h1>
+    <p>Histoire, culture et vie quotidienne dans les pays germanophones.</p>
+  </div>
+</header>
+<section class="container pb-5">
+  <div class="row g-4">
+    <div class="col-md-6">
+      <a class="dl-card dl-card-link p-0 overflow-hidden" href="{% url 'Home:germaninfo' %}?id=1">
+        <div style="height:140px;background:linear-gradient(180deg,#1b1b1b 0 33.3%,#d93a3a 33.3% 66.6%,#f4b400 66.6%)"></div>
+        <div class="p-4"><h2 class="h4 mb-1">Allemagne</h2><p class="dl-muted mb-3">Bundesrepublik Deutschland · Berlin</p><span class="dl-card-cta">Découvrir <i class="bi bi-arrow-right"></i></span></div>
+      </a>
+    </div>
+    <div class="col-md-6">
+      <a class="dl-card dl-card-link p-0 overflow-hidden" href="{% url 'Home:autricheinfo' %}?id=2">
+        <div style="height:140px;background:linear-gradient(180deg,#c8102e 0 33.3%,#ffffff 33.3% 66.6%,#c8102e 66.6%)"></div>
+        <div class="p-4"><h2 class="h4 mb-1">Autriche</h2><p class="dl-muted mb-3">Republik Österreich · Wien</p><span class="dl-card-cta">Découvrir <i class="bi bi-arrow-right"></i></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+{% endblock %}

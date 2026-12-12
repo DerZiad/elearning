@@ -1,49 +1,83 @@
-### Project Overview
-In the third semester of my time at University Moulay Ismail, I participated in a collaborative project with the goal of enhancing German language learning. Our team developed an interactive platform that encompasses a wide range of exercises covering reading, listening, grammar, and writing. One of the distinguishing features of the platform is its capacity to facilitate peer interactions, enabling users to review and correct each other's work. This approach injects a higher level of engagement and efficacy into the language learning process.
+# Deutsch Lernen
 
-### Utilized Technologies
-The project leveraged a combination of advanced technologies to bring our vision to life:
+A free website to learn German, made during semester 3 of the Bachelor in Computer Engineering at Université Moulay Ismail (Meknès).
 
-- Django/Python: This robust framework formed the backbone of our platform, allowing for seamless development and integration of various features.
-- JavaScript/HTML/CSS: These essential web technologies were employed to create an appealing and intuitive user interface.
-- MySQL: The relational database management system played a crucial role in storing and managing user data and interactions.
-- Anaconda Venv: The virtual environment manager helped us maintain clean and isolated development environments.
+Learners practise four skills and earn points:
 
-### System Requirements
-To ensure proper functionality, the following prerequisites must be met:
+- **Grammatik**: short lessons and multiple-choice exercises.
+- **Lesen**: read a text and answer questions about it.
+- **Hören**: listen to audio tracks and pass model tests.
+- **Schreiben**: write a text, correct another learner's text, and get your own correction by email.
 
-- Python 3.10: The project is built on this version of Python.
-- MySQL 8 Database: A compatible database instance is required to store and retrieve data.
-- Anaconda Installed: Anaconda provides a suitable environment for managing project dependencies.
+There is also a forum, a profile page and practical information about Germany and Austria.
 
-### Installation Steps
-To set up the project environment and database, follow these steps:
+![Home page](docs/screenshots/home.jpg)
 
-1. Source Code Configuration:
+## Start it (one command)
 
-   Open your terminal and execute the following commands to create and activate the virtual environment named "Elearning," then install necessary packages.
-   
-   ```sh
-   conda create -n "Elearning" python=3.10
-   conda activate Elearning
-   pip install django
-   pip install Pillow
-   pip install mysqlclient
-   pip install colorama
-   ```
+You only need [Docker](https://docs.docker.com/get-docker/).
 
-2. Database Configuration:
+```sh
+docker compose up --build
+```
 
-   Access your MySQL instance and execute the following SQL commands to create a user and grant necessary privileges.
-   
-   ```sql
-   CREATE USER 'elearning'@'localhost' IDENTIFIED BY 'elearning';
-   GRANT ALL PRIVILEGES ON * . * TO 'elearning'@'localhost';
-   FLUSH PRIVILEGES;
-   ```
+Then open:
 
-3. Running the Code:
+| What | Where |
+| --- | --- |
+| The website | http://localhost:8000 |
+| E-mails sent by the site (sign-up codes, corrections) | http://localhost:8025 |
+| Admin panel | http://localhost:8000/admin |
 
-   With the virtual environment active, navigate to your project directory and run the code to start the platform.
-   
-Your collaborative German language learning platform will then be up and running, ready to enhance the language skills of its users.
+The database, the exercises and two accounts are created on the first start:
+
+| Account | Login | Password |
+| --- | --- | --- |
+| Demo learner | `demo@deutsch.lernen` | `Deutsch2024!` |
+| Admin | `admin` | `admin` |
+
+Stop with `Ctrl+C`. To start again from an empty database: `docker compose down -v`.
+
+To change ports, passwords or use a real mail server, copy `.env.example` to `.env` and edit it.
+
+## Project structure
+
+```
+config/            Django settings and root URLs (everything comes from environment variables)
+apps/
+  core/            shared code: session login, points, e-mail, seed data and the `seed` command
+  accounts/        sign up (2 steps + e-mail code), sign in, password recovery
+  home/            landing page, dashboard, forum, profile, practical info
+  grammar/         lessons + the multiple-choice engine (quiz.py)
+  lesen/           reading exercises
+  horen/           listening model tests and podcasts
+  schreiben/       writing exercises and peer correction
+templates/         shared layouts and partials (navbar, footer, question list)
+static/            design system (css/app.css), JavaScript, images, vendored Bootstrap 5
+media/             audio tracks, PDFs and profile pictures
+docker/            container start script
+```
+
+Dependencies are listed in `pyproject.toml`.
+
+## Run without Docker (optional)
+
+```sh
+python -m venv .venv && source .venv/bin/activate
+pip install .
+python manage.py migrate
+python manage.py seed
+python manage.py runserver
+```
+
+Without `DATABASE_HOST` the app uses a local SQLite file, and e-mails are printed in the terminal.
+
+## Tests
+
+```sh
+python manage.py test
+```
+
+## Team
+
+Ziad Bougrine, Ayman Abouhali, Yasser Belaizi, Ahmed Amine Bouchakur, Selwa El Moutaqi. Supervised by M. Bekri Ali.

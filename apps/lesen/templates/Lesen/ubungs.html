@@ -1,0 +1,44 @@
+{% extends 'layouts/app.html' %}
+{% load static %}
+{% block title %}Lesen{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container">
+    <div class="dl-breadcrumb"><a href="{% url 'Home:zhome' %}">A1</a><i class="bi bi-chevron-right small"></i><span>Lesen</span></div>
+    <span class="dl-badge dl-badge-skill skill-lesen mb-2"><i class="bi bi-book"></i> Lesen · Leseverstehen</span>
+    <h1>Verstehst du den Text?</h1>
+    <p>Lis attentivement le texte, puis réponds aux questions.</p>
+  </div>
+</header>
+<section class="container pb-5 skill-lesen">
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <article class="dl-card dl-card-lg sticky-lg-top" style="top: 96px">
+        <div class="d-flex align-items-center gap-3 mb-3">
+          <span class="dl-icon"><i class="bi bi-file-earmark-text"></i></span>
+          <h2 class="h4 mb-0">{{ textf.title }}</h2>
+        </div>
+        <img class="w-100 rounded-4 mb-4" style="max-height:320px;object-fit:cover" src="{% static 'img/reading.jpg' %}" alt="">
+        <div class="dl-reading">{{ textf.text }}</div>
+      </article>
+    </div>
+    <div class="col-lg-6">
+      {% if graded %}
+        <div class="dl-card dl-score mb-4">
+          <span class="dl-icon dl-icon-lg"><i class="bi bi-clipboard-check"></i></span>
+          <div class="flex-grow-1"><div class="dl-score-value">{{ score }} / {{ total }}</div><div class="dl-muted fw-semibold">bonnes réponses</div></div>
+          <a class="btn btn-primary" href="{% url 'Lesen:exo' %}">Texte suivant <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+        {% include 'partials/questions.html' with label='Frage' choices_class='dl-choices-stack' %}
+      {% else %}
+        <form method="post" action="{% url 'Lesen:exo' %}">
+          {% csrf_token %}
+          <input type="hidden" name="id" value="{{ textf.id }}">
+          {% include 'partials/questions.html' with label='Frage' choices_class='dl-choices-stack' %}
+          <button class="btn btn-accent btn-lg w-100 mt-4" type="submit"><i class="bi bi-check2-circle me-1"></i> Valider mes réponses</button>
+        </form>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endblock %}

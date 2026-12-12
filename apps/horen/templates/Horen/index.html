@@ -1,0 +1,51 @@
+{% extends 'layouts/app.html' %}
+{% load static %}
+{% block title %}Hören{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container">
+    <div class="dl-breadcrumb"><a href="{% url 'Home:zhome' %}">A1</a><i class="bi bi-chevron-right small"></i><span>Hören</span></div>
+    <span class="dl-badge dl-badge-skill skill-horen mb-2"><i class="bi bi-headphones"></i> Hörverstehen</span>
+    <h1>Hören</h1>
+    <p>Écoute chaque piste puis réponds aux questions. Un Modeltest est validé quand toutes les réponses sont justes.{% if passed %} Tu en as déjà réussi {{ passed }}.{% endif %}</p>
+  </div>
+</header>
+<section class="container pb-5">
+  <div class="row g-4">
+    {% for model in messages %}
+    <div class="col-sm-6 col-lg-4">
+      <a class="dl-card dl-card-link p-0 overflow-hidden skill-horen" href="{% url 'Horen:index' %}?id={{ model.id }}">
+        <img src="{{ model.imagedemodel.url }}" alt="" class="w-100" style="aspect-ratio: 16/9; object-fit: cover; background: color-mix(in srgb, var(--dl-horen) 10%, white)">
+        <div class="p-4">
+          <div class="d-flex justify-content-between align-items-center mb-2"><span class="dl-badge dl-badge-skill">Niveau {{ model.niveau }}</span><i class="bi bi-play-circle-fill fs-3" style="color: var(--dl-horen)"></i></div>
+          <h2 class="h5 mb-0">{{ model.titre }}</h2>
+        </div>
+      </a>
+    </div>
+    {% empty %}
+    <div class="col-sm-6 col-lg-4">
+      <div class="dl-card h-100 d-flex flex-column justify-content-center text-center skill-lesen">
+        <span class="dl-icon dl-icon-lg mx-auto mb-3"><i class="bi bi-trophy"></i></span>
+        <h2 class="h5">Tous les Modeltests sont réussis !</h2>
+        <p class="dl-muted mb-0">Bravo. Écoute les podcasts pour continuer à progresser.</p>
+      </div>
+    </div>
+    {% endfor %}
+    <div class="col-sm-6 col-lg-4">
+      <a class="dl-card dl-card-link h-100 d-flex flex-column justify-content-between skill-horen" href="{% url 'Horen:Poadcast' %}" style="background: linear-gradient(140deg, #8c2f55, #e0457b); color: #fff; border: 0">
+        <span class="dl-icon dl-icon-lg" style="background: rgba(255,255,255,.15); color: #fff"><i class="bi bi-broadcast"></i></span>
+        <div class="mt-4"><h2 class="h4 text-white mb-1">Podcasts</h2><p class="mb-0" style="color: rgba(255,255,255,.8)">Écouter et en profiter</p></div>
+      </a>
+    </div>
+  </div>
+  {% if messages.paginator.num_pages > 1 %}
+  <nav class="mt-4 d-flex justify-content-center">
+    <ul class="pagination">
+      {% if messages.has_previous %}<li class="page-item"><a class="page-link" href="?page={{ messages.previous_page_number }}"><i class="bi bi-chevron-left"></i></a></li>{% endif %}
+      <li class="page-item active"><span class="page-link">{{ messages.number }} / {{ messages.paginator.num_pages }}</span></li>
+      {% if messages.has_next %}<li class="page-item"><a class="page-link" href="?page={{ messages.next_page_number }}"><i class="bi bi-chevron-right"></i></a></li>{% endif %}
+    </ul>
+  </nav>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,49 @@
+{% extends 'layouts/app.html' %}
+{% block title %}Correction{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container">
+    <div class="dl-breadcrumb"><a href="{% url 'Schreiben:homeschreiben' %}">Schreiben</a><i class="bi bi-chevron-right small"></i><span>Correction</span></div>
+    <span class="dl-badge dl-badge-skill skill-schreiben mb-2"><i class="bi bi-people"></i> Correction entre pairs</span>
+    <h1>À toi de corriger !</h1>
+    <p>Ton texte est enregistré. Corrige maintenant celui d'un autre apprenant : réécris-le sans fautes et laisse-lui une remarque.</p>
+  </div>
+</header>
+<section class="container pb-5 skill-schreiben">
+  <div class="row g-4">
+    <div class="col-lg-5">
+      <div class="dl-card dl-card-lg sticky-lg-top" style="top: 96px">
+        <span class="dl-question-num">Thema</span>
+        <h2 class="h4 mt-1">{{ reponse.excercice.sujet }}</h2>
+        <p class="dl-muted">{{ reponse.excercice.text }}</p>
+        <hr>
+        <span class="dl-question-num">Texte à corriger</span>
+        <div class="dl-reading mt-2 p-3 rounded-3" style="background:#faf9f6;border:1px dashed var(--dl-line)">{{ reponse.rep }}</div>
+      </div>
+    </div>
+    <div class="col-lg-7">
+      <div class="dl-card dl-card-lg">
+        {% if error %}<div class="dl-alert dl-alert-danger mb-3"><i class="bi bi-exclamation-circle"></i> {{ error }}</div>{% endif %}
+        <form method="post" action="{% url 'Schreiben:correction' %}" class="d-grid gap-3">
+          {% csrf_token %}
+          <input name="id" value="{{ reponse.id }}" type="hidden">
+          <input name="idperso" value="{{ reponseperso.id }}" type="hidden">
+          <div>
+            <label class="form-label" for="corr">Correction</label>
+            <textarea class="form-control" id="corr" name="correction" rows="8" placeholder="Réécris le texte corrigé (au moins 20 caractères)" required>{{ reponse.rep }}</textarea>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-2">
+              <div class="dl-umlauts d-flex flex-wrap gap-1" data-target="corr"></div>
+              <small class="dl-muted fw-semibold" data-count-for="corr"></small>
+            </div>
+          </div>
+          <div>
+            <label class="form-label" for="remarque">Remarque</label>
+            <textarea class="form-control" id="remarque" name="remarque" rows="4" style="min-height:120px" placeholder="Un conseil, un encouragement… (au moins 10 caractères)" required></textarea>
+          </div>
+          <button class="btn btn-accent btn-lg" type="submit"><i class="bi bi-send-check me-1"></i> Envoyer la correction</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

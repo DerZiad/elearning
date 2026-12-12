@@ -1,0 +1,12 @@
+{% extends 'layouts/public.html' %}
+{% block title %}Email envoyé{% endblock %}
+{% block body %}
+<section class="dl-auth">
+  <div class="dl-card dl-card-lg dl-auth-card text-center">
+    <span class="dl-icon dl-icon-lg skill-lesen mb-3"><i class="bi bi-send-check"></i></span>
+    <h1 class="h3 mb-2">C'est envoyé !</h1>
+    <p class="dl-muted mb-4">Si un compte existe avec cet email, tu vas recevoir un lien pour réinitialiser ton mot de passe. Pense à vérifier tes spams.</p>
+    <a class="btn btn-ghost" href="{% url 'Authentification:signin' %}">Retour à la connexion</a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,123 @@
+{% extends 'layouts/app.html' %}
+{% load static %}
+{% block title %}Préférences{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container" style="max-width: 1040px">
+    <div class="dl-breadcrumb"><a href="{% url 'Home:afficher' %}">Mon profil</a><i class="bi bi-chevron-right small"></i><span>Préférences</span></div>
+    <h1>Préférences</h1>
+    <p>Gère ta photo, ton email, ton mot de passe et tes informations personnelles.</p>
+  </div>
+</header>
+
+<section class="container pb-5" style="max-width: 1040px">
+  <input type="hidden" id="edit-url" value="{% url 'Home:edit' %}">
+  <div class="row g-4">
+    <!-- photo -->
+    <div class="col-lg-4">
+      <div class="dl-card text-center">
+        <img class="dl-avatar-lg mb-3" src="{{ personne.photo.url }}" alt="">
+        <h2 class="h5 mb-1">{{ personne.username }}</h2>
+        <p class="dl-muted small">Formats acceptés : jpg, jpeg, png</p>
+        {% if errorimage %}<div class="dl-alert dl-alert-danger small text-start mb-3"><i class="bi bi-exclamation-circle"></i> {{ errorimage }}</div>{% endif %}
+        <form method="post" action="{% url 'Home:edit' %}" enctype="multipart/form-data" class="d-grid gap-2">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="changepic">
+          <input type="hidden" name="fonction" value="add">
+          <input class="form-control form-control-sm" type="file" name="photo" accept=".jpg,.jpeg,.png" required>
+          <button class="btn btn-primary btn-sm" type="submit"><i class="bi bi-upload me-1"></i> Changer la photo</button>
+        </form>
+        <form method="post" action="{% url 'Home:edit' %}" class="mt-2">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="changepic">
+          <input type="hidden" name="fonction" value="remove">
+          <button class="btn btn-link btn-sm text-danger text-decoration-none fw-semibold" type="submit">Retirer la photo</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="col-lg-8 d-grid gap-4">
+      <!-- account -->
+      <div class="dl-card">
+        <h2 class="h5 mb-3"><i class="bi bi-person-badge me-2 text-primary"></i>Compte</h2>
+
+        <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+          <div><div class="dl-muted small fw-semibold">Adresse électronique</div><div class="fw-bold" id="current-email">{{ personne.email }}</div></div>
+          <button class="btn btn-ghost btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#change-email">Changer</button>
+        </div>
+        <div class="collapse" id="change-email">
+          <div class="well mt-3">
+            <div id="email-step-1" class="row g-3">
+              <div class="col-md-6"><label class="form-label" for="new-email">Nouvel email</label><input class="form-control" type="email" id="new-email" name="email"></div>
+              <div class="col-md-6"><label class="form-label" for="email-password">Mot de passe actuel</label><input class="form-control" type="password" id="email-password" name="password"></div>
+              <div class="col-12"><button class="btn btn-primary" type="button" id="email-send">Recevoir un code</button></div>
+            </div>
+            <div id="email-step-2" class="row g-3 d-none">
+              <div class="col-12"><div class="dl-alert dl-alert-info"><i class="bi bi-envelope"></i> Un code a été envoyé à ta nouvelle adresse.</div></div>
+              <div class="col-md-6"><label class="form-label" for="email-code">Code de confirmation</label><input class="form-control" type="text" id="email-code" inputmode="numeric"></div>
+              <div class="col-12"><button class="btn btn-primary" type="button" id="email-confirm">Confirmer</button></div>
+            </div>
+            <div id="email-feedback" class="dl-alert mt-3"></div>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center py-2 mt-2">
+          <div><div class="dl-muted small fw-semibold">Mot de passe</div><div class="fw-bold">••••••••</div></div>
+          <button class="btn btn-ghost btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#change-password">Changer</button>
+        </div>
+        <div class="collapse" id="change-password">
+          <div class="well mt-3 row g-3 mx-0">
+            <div class="col-md-4"><label class="form-label" for="pw-old">Actuel</label><input class="form-control" type="password" id="pw-old"></div>
+            <div class="col-md-4"><label class="form-label" for="pw-new">Nouveau</label><input class="form-control" type="password" id="pw-new"></div>
+            <div class="col-md-4"><label class="form-label" for="pw-repeat">Confirmation</label><input class="form-control" type="password" id="pw-repeat"></div>
+            <div class="col-12"><button class="btn btn-primary" type="button" id="pw-save">Enregistrer</button></div>
+            <div class="col-12"><div id="pw-feedback" class="dl-alert"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- profile -->
+      <div class="dl-card">
+        <h2 class="h5 mb-3"><i class="bi bi-card-text me-2 text-primary"></i>Profil</h2>
+        {% if errorthid %}<div class="dl-alert dl-alert-danger mb-3"><i class="bi bi-exclamation-circle"></i> {{ errorthid }}</div>{% endif %}
+        {% if saved %}<div class="dl-alert dl-alert-success mb-3"><i class="bi bi-check-circle"></i> {{ saved }}</div>{% endif %}
+        <form method="post" action="{% url 'Home:edit' %}" class="row g-3">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="changeinfo">
+          <div class="col-md-6"><label class="form-label" for="nom">Nom</label><input class="form-control" id="nom" name="nom" value="{{ personne.nom }}" maxlength="20" required></div>
+          <div class="col-md-6"><label class="form-label" for="prenom">Prénom</label><input class="form-control" id="prenom" name="prenom" value="{{ personne.prenom }}" maxlength="20" required></div>
+          <div class="col-12"><label class="form-label" for="address">Adresse</label><input class="form-control" id="address" name="address" value="{{ personne.Address }}" maxlength="80"></div>
+          <div class="col-12"><label class="form-label">Date de naissance</label>
+            <div class="row g-2">
+              <div class="col-4"><select class="form-select" name="dateday" aria-label="Jour">{% for d in days %}<option value="{{ d }}" {% if d == personne.datedenaissance.day %}selected{% endif %}>{{ d|stringformat:"02d" }}</option>{% endfor %}</select></div>
+              <div class="col-4"><select class="form-select" name="datemonth" aria-label="Mois">{% for num, name in months %}<option value="{{ num }}" {% if num == personne.datedenaissance.month %}selected{% endif %}>{{ name }}</option>{% endfor %}</select></div>
+              <div class="col-4"><select class="form-select" name="dateyear" aria-label="Année">{% for y in years %}<option value="{{ y }}" {% if y == personne.datedenaissance.year %}selected{% endif %}>{{ y }}</option>{% endfor %}</select></div>
+            </div>
+          </div>
+          <div class="col-md-6"><label class="form-label" for="sexe">Sexe</label>
+            <select class="form-select" id="sexe" name="sexe">
+              <option value="Femme" {% if personne.Sexe == "Femme" %}selected{% endif %}>Féminin</option>
+              <option value="Homme" {% if personne.Sexe == "Homme" %}selected{% endif %}>Masculin</option>
+            </select>
+          </div>
+          <div class="col-12"><button class="btn btn-primary" type="submit">Enregistrer les modifications</button></div>
+        </form>
+      </div>
+
+      <!-- danger zone -->
+      <div class="dl-card" style="border-color:#f6caca">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div><h2 class="h5 mb-1 text-danger">Supprimer le compte</h2><p class="dl-muted mb-0 small">Toutes tes réponses, tes messages et ta progression seront effacés.</p></div>
+          <form method="post" action="{% url 'Home:edit' %}" onsubmit="return confirm('Supprimer définitivement ton compte ?');">
+            {% csrf_token %}
+            <input type="hidden" name="action" value="delete">
+            <button class="btn btn-danger-soft" type="submit"><i class="bi bi-trash me-1"></i> Supprimer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  {% csrf_token %}
+</section>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/editor.js' %}"></script>{% endblock %}

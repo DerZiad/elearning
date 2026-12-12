@@ -1,0 +1,23 @@
+{% extends 'layouts/public.html' %}
+{% block title %}Confirme ton email{% endblock %}
+{% block body %}
+<section class="dl-auth">
+  <div class="dl-card dl-card-lg dl-auth-card text-center">
+    <span class="dl-icon dl-icon-lg skill-gold mb-3"><i class="bi bi-envelope-paper-heart"></i></span>
+    <h1 class="h3 mb-2">Vérifie tes emails</h1>
+    <p class="dl-muted">Nous avons envoyé un code de confirmation à <strong class="text-dark">{{ email }}</strong>.</p>
+    {% if codeerror %}<div class="dl-alert dl-alert-danger mb-3 text-start"><i class="bi bi-exclamation-circle"></i> {{ codeerror }}</div>{% endif %}
+    <form method="post" action="{% url 'Authentification:confirm' %}" class="d-grid gap-3 mt-3">
+      {% csrf_token %}
+      <input type="hidden" name="email" value="{{ email }}">
+      <input class="form-control form-control-lg text-center fw-bold fs-3" style="letter-spacing:.35em" type="text" name="code" inputmode="numeric" autocomplete="one-time-code" placeholder="••••••" required autofocus>
+      <button class="btn btn-primary btn-lg" type="submit">Confirmer mon compte</button>
+    </form>
+    <form method="post" action="{% url 'Authentification:delete' %}" class="mt-3">
+      {% csrf_token %}
+      <input type="hidden" name="email" value="{{ email }}">
+      <button class="btn btn-link text-danger fw-semibold text-decoration-none" type="submit">Ce n'est pas moi : supprimer cette inscription</button>
+    </form>
+  </div>
+</section>
+{% endblock %}

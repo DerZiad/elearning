@@ -1,0 +1,42 @@
+{% extends 'layouts/app.html' %}
+{% block title %}Grammaire{% endblock %}
+{% block body %}
+<section class="dl-hero">
+  <div class="container py-5">
+    <span class="dl-eyebrow mb-3"><i class="bi bi-braces"></i> Grammaire</span>
+    <h1 class="display-6 mb-3">La grammaire allemande, simplement</h1>
+    <p class="lead mb-0" style="max-width: 46rem">Pour parler et écrire correctement l'allemand, il est important de connaître les principales règles de grammaire. Nos explications sont courtes et claires, et les exercices te permettent de les appliquer tout de suite.</p>
+  </div>
+</section>
+<section class="container py-5">
+  <div class="row g-4">
+    <div class="col-md-4">
+      <a class="dl-card dl-card-link skill-grammar d-flex flex-column" href="{% url 'Grammar:menuCours' %}">
+        <span class="dl-feature-num mb-2">001</span>
+        <span class="dl-icon dl-icon-lg mb-3"><i class="bi bi-journal-text"></i></span>
+        <h2 class="h4">Cours</h2>
+        <p class="dl-muted flex-grow-1">Phonétique, articles, pronoms, adjectifs, adverbes et nombres, avec des exemples. Idéal pour débuter ou réviser.</p>
+        <span class="dl-card-cta">Voir les cours <i class="bi bi-arrow-right"></i></span>
+      </a>
+    </div>
+    <div class="col-md-4">
+      <a class="dl-card dl-card-link skill-schreiben d-flex flex-column" href="{% url 'Grammar:grammar' %}">
+        <span class="dl-feature-num mb-2">002</span>
+        <span class="dl-icon dl-icon-lg mb-3"><i class="bi bi-ui-checks-grid"></i></span>
+        <h2 class="h4">Exercices</h2>
+        <p class="dl-muted flex-grow-1">Des QCM corrigés instantanément : Fragewörter, Gegenteile, bestimmte et unbestimmte Artikel.</p>
+        <span class="dl-card-cta">S'entraîner <i class="bi bi-arrow-right"></i></span>
+      </a>
+    </div>
+    <div class="col-md-4">
+      <div class="dl-card is-disabled h-100 d-flex flex-column skill-horen">
+        <span class="dl-feature-num mb-2">003</span>
+        <span class="dl-icon dl-icon-lg mb-3"><i class="bi bi-controller"></i></span>
+        <h2 class="h4">L'allemand autrement</h2>
+        <p class="dl-muted flex-grow-1">Quiz et jeux pour approfondir tes connaissances de la civilisation des pays germanophones.</p>
+        <span class="dl-badge">Bientôt disponible</span>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'layouts/app.html' %}
+{% block title %}Niveau A1{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container">
+    <div class="dl-breadcrumb"><a href="/">Niveaux</a><i class="bi bi-chevron-right small"></i><span>A1</span></div>
+    <h1>Niveau A1 · Débutant</h1>
+    <p>Choisis la compétence que tu veux travailler aujourd'hui.</p>
+  </div>
+</header>
+<section class="container pb-5">
+  <div class="row g-4">
+    {% include 'partials/skill_card.html' with skill='grammar' icon='braces' title='Grammaire' text='Cours et exercices à choix multiples : Fragewörter, articles, adjectifs.' url='/Grammar' cta='Commencer' %}
+    {% include 'partials/skill_card.html' with skill='lesen' icon='book' title='Lesen' text='Lis un texte et réponds aux questions de compréhension.' url='/Lesen' cta='Lire un texte' %}
+    {% include 'partials/skill_card.html' with skill='horen' icon='headphones' title='Hören' text='Écoute les pistes audio et passe les Modeltests.' url='/Horen' cta='Écouter' %}
+    {% include 'partials/skill_card.html' with skill='schreiben' icon='pencil-square' title='Schreiben' text='Écris un texte et corrige celui d’un autre apprenant.' url='/Schreiben' cta='Écrire' %}
+  </div>
+</section>
+{% endblock %}

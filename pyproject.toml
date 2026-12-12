@@ -1,0 +1,31 @@
+[project]
+name = "deutsch-lernen"
+version = "2.0.0"
+description = "Deutsch Lernen: a Django platform to learn German (grammar, reading, listening, writing with peer correction)."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Ziad Bougrine" }]
+dependencies = [
+    "Django>=5.2,<5.3",
+    "PyMySQL>=1.1,<2",
+    "Pillow>=11,<13",
+    "gunicorn>=23,<24",
+    "whitenoise>=6.8,<7",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.8"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+# The project is run from its source folder (manage.py), it is not installed
+# as a library: `pip install .` only installs the dependencies above.
+[tool.setuptools]
+packages = []
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["**/migrations/*"]

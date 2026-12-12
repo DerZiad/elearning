@@ -1,0 +1,40 @@
+<footer class="dl-footer pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <span class="dl-flag-dot" aria-hidden="true"><span></span><span></span><span></span></span>
+          <strong class="dl-brand-name fs-5">Deutsch Lernen</strong>
+        </div>
+        <p class="mb-0 small">Projet réalisé par les élèves de la licence Génie Informatique de l'Université Moulay Ismail (Meknès), encadré par M. Bekri Ali.</p>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h6 class="mb-3">Apprendre</h6>
+        <ul class="list-unstyled small d-grid gap-2">
+          <li><a href="/Grammar">Grammaire</a></li>
+          <li><a href="/Lesen">Lesen</a></li>
+          <li><a href="/Horen">Hören</a></li>
+          <li><a href="/Schreiben">Schreiben</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="mb-3">Découvrir</h6>
+        <ul class="list-unstyled small d-grid gap-2">
+          <li><a href="{% url 'Home:info' %}">Infos pratiques</a></li>
+          <li><a href="{% url 'Home:forum' %}">Forum</a></li>
+          <li><a href="{% url 'Home:aboutus' %}">À propos</a></li>
+          <li><a href="{% url 'Home:impressum' %}">Impressum</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2">
+        <h6 class="mb-3">Communauté</h6>
+        <a class="btn btn-light-outline btn-sm" href="https://www.facebook.com/groups/489894408236270" target="_blank" rel="noopener"><i class="bi bi-facebook me-1"></i> Facebook</a>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="d-flex flex-wrap justify-content-between small gap-2">
+      <span>© 2020–{% now "Y" %} Deutsch Lernen</span>
+      <span>Viel Erfolg beim Lernen! <span aria-hidden="true">🇩🇪</span></span>
+    </div>
+  </div>
+</footer>

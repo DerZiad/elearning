@@ -1,0 +1,12 @@
+{% extends 'layouts/app.html' %}
+{% block title %}Réponses manquantes{% endblock %}
+{% block body %}
+<section class="container py-5">
+  <div class="dl-card dl-state dl-state-error">
+    <span class="dl-state-icon"><i class="bi bi-ui-radios"></i></span>
+    <h1 class="h3">Il manque des réponses</h1>
+    <p class="dl-muted fs-5">{{ error|default:"Vous devez sélectionner tous les choix." }}</p>
+    <a class="btn btn-primary mt-2" href="{% if quiz %}{% url quiz.url_name %}{% else %}javascript:history.back(){% endif %}"><i class="bi bi-arrow-left me-1"></i> Revenir à l'exercice</a>
+  </div>
+</section>
+{% endblock %}

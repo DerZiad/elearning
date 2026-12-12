@@ -1,0 +1,27 @@
+{% load static %}<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18234a">
+  <meta name="description" content="Deutsch Lernen : apprends l'allemand gratuitement avec des cours de grammaire, des exercices de lecture, d'écoute et d'écriture.">
+  <title>{% block title %}Deutsch Lernen{% endblock %} · Deutsch Lernen</title>
+  <link rel="icon" type="image/svg+xml" href="{% static 'img/favicon.svg' %}">
+  <link rel="stylesheet" href="{% static 'vendor/bootstrap/bootstrap.min.css' %}">
+  <link rel="stylesheet" href="{% static 'vendor/bootstrap-icons/bootstrap-icons.min.css' %}">
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  <script src="{% static 'vendor/jquery/jquery.min.js' %}"></script>
+  {% block extra_head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <div class="dl-flag"></div>
+  {% block navbar %}{% endblock %}
+  <main id="content">
+    {% block body %}{% endblock %}
+  </main>
+  {% include 'partials/footer.html' %}
+  <script src="{% static 'vendor/bootstrap/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'js/app.js' %}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

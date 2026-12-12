@@ -1,0 +1,99 @@
+{% extends 'layouts/public.html' %}
+{% load static %}
+{% block title %}Inscription{% endblock %}
+{% block body %}
+<section class="dl-auth">
+  <div class="dl-card p-0 dl-auth-card dl-auth-wide overflow-hidden">
+    <div class="row g-0">
+      <div class="col-lg-5 dl-hero dl-auth-side">
+        <div>
+          <span class="dl-eyebrow mb-4"><i class="bi bi-person-plus"></i> Inscription</span>
+          <h1 class="h2 mb-3">Rejoins la communauté Deutsch Lernen</h1>
+          <p class="lead mb-0">Deux étapes, puis un code de confirmation envoyé par email.</p>
+        </div>
+        <ul class="list-unstyled d-grid gap-3 mt-5 mb-0">
+          <li><i class="bi bi-check-circle-fill text-warning me-2"></i> Exercices corrigés instantanément</li>
+          <li><i class="bi bi-check-circle-fill text-warning me-2"></i> Progression sauvegardée</li>
+          <li><i class="bi bi-check-circle-fill text-warning me-2"></i> 100% gratuit</li>
+        </ul>
+      </div>
+      <div class="col-lg-7 p-4 p-md-5">
+        {% csrf_token %}
+        <div class="dl-steps" aria-hidden="true"><span class="is-active" id="step-bar-1"></span><span id="step-bar-2"></span></div>
+        <div id="signup-error" class="dl-alert dl-alert-danger mb-3" style="display:none"></div>
+
+        <div id="ja-ss" class="d-grid gap-3">
+          <h2 class="h4 mb-0">1. Tes informations</h2>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="form-label" for="prenom">Prénom</label>
+              <input class="form-control" type="text" id="prenom" name="prenom" autocomplete="given-name">
+              <p id="prenom-error" class="dl-error"></p>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label" for="nom">Nom</label>
+              <input class="form-control" type="text" id="nom" name="nom" autocomplete="family-name">
+              <p id="nom-error" class="dl-error"></p>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label" for="sexe">Sexe</label>
+              <select class="form-select" id="sexe" name="sexe">
+                <option value="Homme" selected>Homme</option>
+                <option value="Femme">Femme</option>
+              </select>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label" for="birthday">Date de naissance</label>
+              <input class="form-control" type="date" id="birthday" name="birthday">
+              <p id="dateerror" class="dl-error"></p>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="address">Adresse</label>
+              <input class="form-control" type="text" id="address" name="address" placeholder="Maroc, Meknès, Mansour" autocomplete="street-address">
+              <p id="address-error" class="dl-error"></p>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-control" type="email" id="email" name="email" placeholder="toi@exemple.com" autocomplete="email">
+              <p id="email-error" class="dl-error"></p>
+            </div>
+          </div>
+          <button id="Suivant" type="button" class="btn btn-primary btn-lg">Suivant <i class="bi bi-arrow-right ms-1"></i></button>
+        </div>
+
+        <div id="Connector" class="d-grid gap-3 d-none">
+          <h2 class="h4 mb-0">2. Ton compte</h2>
+          <div class="dl-alert dl-alert-info"><i class="bi bi-shield-lock"></i><span>Le mot de passe doit contenir au moins 9 caractères, <strong>4 chiffres</strong> et <strong>une lettre majuscule</strong>.</span></div>
+          <div>
+            <label class="form-label" for="username">Pseudo</label>
+            <input class="form-control" type="text" id="username" name="username" maxlength="18" autocomplete="username">
+            <p id="username-error" class="dl-error"></p>
+          </div>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="form-label" for="password">Mot de passe</label>
+              <input class="form-control" type="password" id="password" name="password" autocomplete="new-password">
+              <p id="password-error" class="dl-error"></p>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label" for="cfpassword">Confirmation</label>
+              <input class="form-control" type="password" id="cfpassword" name="cfpassword" autocomplete="new-password">
+              <p id="cfpassword-error" class="dl-error"></p>
+            </div>
+          </div>
+          <div class="d-flex gap-2">
+            <button id="Precedent" type="button" class="btn btn-ghost btn-lg"><i class="bi bi-arrow-left"></i></button>
+            <button id="Inscription" type="button" class="btn btn-accent btn-lg flex-grow-1">Créer mon compte</button>
+          </div>
+        </div>
+
+        <p class="text-center dl-muted mt-4 mb-0">Déjà inscrit(e) ? <a class="fw-bold" href="{% url 'Authentification:signin' %}">Se connecter</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.SIGNUP_URL = "{% url 'Authentification:signup' %}";</script>
+<script src="{% static 'js/signup.js' %}"></script>
+{% endblock %}
