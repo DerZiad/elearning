@@ -12,10 +12,10 @@
     <form method="post" action="{% url 'Authentification:signin' %}" class="d-grid gap-3">
       {% csrf_token %}
       <div>
-        <label class="form-label" for="email">Email</label>
+        <label class="form-label" for="email">Email <span class="dl-muted fw-normal">(ou identifiant admin)</span></label>
         <div class="input-group">
           <span class="input-group-text"><i class="bi bi-envelope"></i></span>
-          <input class="form-control" type="email" id="email" name="email" value="{{ email|default:'' }}" placeholder="toi@exemple.com" autocomplete="email" required autofocus>
+          <input class="form-control" type="text" inputmode="email" id="email" name="email" value="{{ email|default:'' }}" placeholder="toi@exemple.com" autocomplete="username" required autofocus>
         </div>
       </div>
       <div>

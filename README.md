@@ -34,7 +34,9 @@ The database, the exercises and two accounts are created on the first start:
 | Account | Login | Password |
 | --- | --- | --- |
 | Demo learner | `demo@deutsch.lernen` | `Deutsch2024!` |
-| Admin | `admin` | `admin` |
+| Admin | `admin` (or `admin@deutsch.lernen`) | `admin` |
+
+The admin logs in at http://localhost:8000/admin. Typing the admin login on the site's normal sign-in page also works and opens the admin panel. Learners always sign in with their email.
 
 Stop with `Ctrl+C`. To start again from an empty database: `docker compose down -v`.
 

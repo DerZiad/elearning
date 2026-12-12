@@ -140,3 +140,12 @@ class SmokeTests(TestCase):
         self.client.post("/edit", {"action": "changeinfo", "nom": "Neu", "prenom": "Demo", "address": "Meknès",
                                    "dateday": "3", "datemonth": "4", "dateyear": "1999", "sexe": "Femme"})
         self.assertEqual(Personne.objects.get(username="demo").nom, "Neu")
+
+    def test_admin_can_use_the_site_sign_in_form(self):
+        for login in ("admin", "admin@deutsch.lernen"):
+            self.client.logout()
+            response = self.client.post("/Auth/signin", {"email": login, "password": "admin"})
+            self.assertRedirects(response, "/admin/")
+        self.client.logout()
+        response = self.client.post("/Auth/signin", {"email": "admin", "password": "wrong"})
+        self.assertContains(response, "non valide")

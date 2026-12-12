@@ -1,6 +1,7 @@
 """Sign up (2 steps + e-mail code), sign in, password recovery."""
 import datetime
 
+from django.contrib.auth import authenticate, get_user_model, login as staff_login
 from django.http import HttpResponse, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render
 from django.urls import reverse
@@ -86,6 +87,16 @@ def inscription(request):
     return render(request, "login/notvalid.html", {"error": "", "email": personne.email})
 
 
+def _staff_account(request, identifier, password):
+    """The admin account (Django staff) may also sign in here, by username or email."""
+    username = identifier
+    if "@" in identifier:
+        match = get_user_model().objects.filter(email__iexact=identifier).first()
+        username = match.get_username() if match else None
+    user = authenticate(request, username=username, password=password) if username else None
+    return user if user is not None and user.is_staff else None
+
+
 def seconnecter(request):
     if (redirect := _redirect_if_logged_in(request)) is not None:
         return redirect
@@ -99,6 +110,9 @@ def seconnecter(request):
     password = request.POST.get("password", "")
     user = Personne.objects.filter(email=email, password=hash_password(password)).first()
     if user is None:
+        if (staff := _staff_account(request, email, password)) is not None:
+            staff_login(request, staff)
+            return HttpResponseRedirect(reverse("admin:index"))
         return render(request, "login/signin.html", {"erreur": "Email ou mot de passe non valide", "email": email})
     if user.valid:
         store_in_session(request, user)
