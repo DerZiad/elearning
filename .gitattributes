@@ -1,0 +1,4 @@
+# Shell scripts must keep Unix line endings, even on a Windows checkout,
+# otherwise Linux containers cannot run them.
+*.sh text eol=lf
+Dockerfile text eol=lf

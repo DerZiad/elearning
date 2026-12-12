@@ -1,0 +1,15 @@
+{% extends 'layouts/app.html' %}
+{% block title %}Information{% endblock %}
+{% block body %}
+<section class="container py-5">
+  <div class="dl-card dl-state dl-state-error">
+    <span class="dl-state-icon"><i class="bi bi-info-circle"></i></span>
+    <h1 class="h3">Un instant…</h1>
+    <p class="dl-muted fs-5">{{ error }}</p>
+    <div class="d-flex justify-content-center gap-2 mt-2">
+      <a class="btn btn-ghost" href="javascript:history.back()"><i class="bi bi-arrow-left"></i> Retour</a>
+      <a class="btn btn-primary" href="{% url 'Home:zhome' %}">Compétences</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends 'layouts/app.html' %}
+{% block title %}Hören · {{ modeltest.titre }}{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container" style="max-width: 880px">
+    <div class="dl-breadcrumb"><a href="{% url 'Home:zhome' %}">A1</a><i class="bi bi-chevron-right small"></i><a href="{% url 'Horen:index' %}">Hören</a><i class="bi bi-chevron-right small"></i><span>{{ modeltest.titre }}</span></div>
+    <span class="dl-badge dl-badge-skill skill-horen mb-2"><i class="bi bi-headphones"></i> Niveau {{ modeltest.niveau }}</span>
+    <h1>{{ modeltest.titre }}</h1>
+    <p>Écoute chaque piste (autant de fois que tu veux) et choisis la bonne réponse. Il faut {{ pass_mark }} bonnes réponses pour valider.</p>
+  </div>
+</header>
+<section class="container pb-5 skill-horen" style="max-width: 880px">
+  {% if message %}<div class="dl-alert dl-alert-info mb-4"><i class="bi bi-arrow-repeat"></i> {{ message }}</div>{% endif %}
+  <form method="post" action="{% url 'Horen:index' %}">
+    {% csrf_token %}
+    <input type="hidden" name="id" value="{{ id }}">
+    {% for item in items %}
+    <div class="dl-question">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <span class="dl-question-num">Frage {{ forloop.counter }}</span>
+        <span class="dl-muted small fw-semibold"><i class="bi bi-music-note-beamed"></i> {{ item.track.trackname }}</span>
+      </div>
+      <audio class="dl-audio mb-2" controls preload="none" src="{{ item.track.track.url }}"></audio>
+      <p class="dl-question-text">{{ item.question.quest }}</p>
+      <div class="dl-choices">
+        {% for option in item.options %}
+        <div class="dl-choice">
+          <input type="radio" name="{{ item.question.quest }}" value="{{ option }}" id="q{{ forloop.parentloop.counter }}o{{ forloop.counter }}" {% if item.given == option %}checked{% endif %} required>
+          <label for="q{{ forloop.parentloop.counter }}o{{ forloop.counter }}">{{ option }}</label>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+    <div class="dl-sticky-actions mt-4">
+      <div class="dl-card d-flex justify-content-between align-items-center py-3">
+        <a class="btn btn-ghost" href="{% url 'Horen:index' %}"><i class="bi bi-arrow-left"></i> Modeltests</a>
+        <button class="btn btn-accent btn-lg" type="submit"><i class="bi bi-check2-circle me-1"></i> Valider</button>
+      </div>
+    </div>
+  </form>
+</section>
+{% endblock %}

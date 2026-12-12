@@ -1,0 +1,33 @@
+{% comment %}
+  Renders a list of multiple-choice questions.
+  questions: [{text, correct?, choices: [{value, state: ''|'right'|'wrong'}]}]
+  graded:    show the correction instead of radio buttons
+  label:     word used before the number (Aufgabe, Frage...)
+  The radio name is the question text: that is what the server reads.
+{% endcomment %}
+{% for q in questions %}
+<div class="dl-question">
+  <div class="d-flex justify-content-between align-items-center">
+    <span class="dl-question-num">{{ label|default:"Aufgabe" }} {{ forloop.counter }}</span>
+    {% if graded %}
+      {% if q.correct %}<span class="dl-badge dl-badge-success"><i class="bi bi-check-lg"></i> Richtig</span>
+      {% else %}<span class="dl-badge" style="background:var(--dl-danger-soft);color:var(--dl-danger)"><i class="bi bi-x-lg"></i> Falsch</span>{% endif %}
+    {% endif %}
+  </div>
+  <p class="dl-question-text">{{ q.text }}</p>
+  <div class="dl-choices {% if graded %}is-graded{% endif %} {{ choices_class }}">
+    {% for c in q.choices %}
+      {% with qid=forloop.parentloop.counter cid=forloop.counter %}
+      <div class="dl-choice {% if c.state == 'right' %}is-right{% elif c.state == 'wrong' %}is-wrong{% endif %}">
+        {% if graded %}
+          <label>{% if c.state == 'right' %}<i class="bi bi-check-circle-fill"></i>{% elif c.state == 'wrong' %}<i class="bi bi-x-circle-fill"></i>{% endif %} {{ c.value }}</label>
+        {% else %}
+          <input type="radio" name="{{ q.text }}" value="{{ c.value }}" id="q{{ qid }}c{{ cid }}" required>
+          <label for="q{{ qid }}c{{ cid }}">{{ c.value }}</label>
+        {% endif %}
+      </div>
+      {% endwith %}
+    {% endfor %}
+  </div>
+</div>
+{% endfor %}

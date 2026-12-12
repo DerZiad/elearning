@@ -1,0 +1,22 @@
+{% extends 'layouts/app.html' %}
+{% load static %}
+{% block title %}Cours de grammaire{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container">
+    <div class="dl-breadcrumb"><a href="{% url 'Grammar:menu' %}">Grammaire</a><i class="bi bi-chevron-right small"></i><span>Cours</span></div>
+    <h1>Cours de grammaire</h1>
+    <p>Choisis un chapitre. Chaque cours résume l'essentiel avec des exemples.</p>
+  </div>
+</header>
+<section class="container pb-5">
+  <div class="row g-4">
+    {% url 'Grammar:alphabet' as u %}{% include 'partials/lesson_card.html' with url=u img='img/lessons/phonetics.png' title='Phonétique' text="L'alphabet et la prononciation" %}
+    {% url 'Grammar:artikel' as u %}{% include 'partials/lesson_card.html' with url=u img='img/lessons/nouns.png' title='Substantifs et articles' text='der, die, das et le genre des noms' %}
+    {% url 'Grammar:pronoms' as u %}{% include 'partials/lesson_card.html' with url=u img='img/lessons/pronouns.png' title='Pronoms' text='Personnels, indéfinis et plus' %}
+    {% url 'Grammar:adjektive' as u %}{% include 'partials/lesson_card.html' with url=u img='img/lessons/adjectives.png' title='Adjectifs' text='Déclinaison et comparaison' %}
+    {% url 'Grammar:adverbes' as u %}{% include 'partials/lesson_card.html' with url=u img='img/lessons/adverbs.png' title='Adverbes' text='Temps, lieu, manière, cause' %}
+    {% url 'Grammar:numeraux' as u %}{% include 'partials/lesson_card.html' with url=u img='img/lessons/numerals.png' title='Numéraux' text='Compter, dates et heures' %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends 'layouts/app.html' %}
+{% block title %}Tableau de bord{% endblock %}
+{% block body %}
+<section class="dl-hero">
+  <div class="container py-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <span class="dl-eyebrow mb-3"><i class="bi bi-sun"></i> Hallo, {{ personne.prenom|default:request.session.username }}!</span>
+        <h1 class="display-6 mb-2">Prêt(e) pour ta séance d'allemand ?</h1>
+        <p class="lead mb-0">Tu as réussi <strong class="text-white">{{ total }}</strong> exercices sur <strong class="text-white">{{ nbexo }}</strong>. Continue comme ça !</p>
+      </div>
+      <div class="col-lg-4 d-flex justify-content-lg-end">
+        <div class="dl-ring" style="--p: {{ progress }}"><div>{{ progress }}%</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container py-5">
+  <div class="row g-4 mb-5">
+    <div class="col-sm-4">
+      <div class="dl-card dl-stat skill-grammar"><span class="dl-icon"><i class="bi bi-braces"></i></span><div><div class="dl-stat-value">{{ personne.succes_grammar }}</div><div class="dl-stat-label">Points de grammaire</div></div></div>
+    </div>
+    <div class="col-sm-4">
+      <div class="dl-card dl-stat skill-lesen"><span class="dl-icon"><i class="bi bi-book"></i></span><div><div class="dl-stat-value">{{ personne.succes_lesen }}</div><div class="dl-stat-label">Points de lecture</div></div></div>
+    </div>
+    <div class="col-sm-4">
+      <div class="dl-card dl-stat skill-horen"><span class="dl-icon"><i class="bi bi-headphones"></i></span><div><div class="dl-stat-value">{{ personne.succes_horen }}</div><div class="dl-stat-label">Tests d'écoute réussis</div></div></div>
+    </div>
+  </div>
+
+  <div class="d-flex justify-content-between align-items-end mb-3">
+    <div>
+      <h2 class="h3 mb-1">Choisis ton niveau</h2>
+      <p class="dl-muted mb-0">Le niveau A1 est disponible, les suivants arrivent bientôt.</p>
+    </div>
+  </div>
+  <div class="row g-4">
+    <div class="col-sm-6 col-lg-3">
+      <a class="dl-level dl-level-a1" href="{% url 'Home:zhome' %}">
+        <div class="d-flex justify-content-between"><span class="dl-badge dl-badge-gold">Disponible</span><i class="bi bi-arrow-up-right fs-4"></i></div>
+        <div>
+          <div class="dl-level-code">A1</div>
+          <div class="fw-semibold mt-2">Débutant · {{ total }} / {{ nbexo }}</div>
+          <div class="dl-progress mt-2" style="background:rgba(255,255,255,.2)"><span style="width: {{ progress }}%"></span></div>
+        </div>
+      </a>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="dl-level dl-level-a2 is-locked"><div class="d-flex justify-content-between"><span class="dl-badge">Bientôt</span><i class="bi bi-lock fs-4"></i></div><div><div class="dl-level-code">A2</div><div class="fw-semibold mt-2">Élémentaire</div></div></div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="dl-level dl-level-b1 is-locked"><div class="d-flex justify-content-between"><span class="dl-badge">Bientôt</span><i class="bi bi-lock fs-4"></i></div><div><div class="dl-level-code">B1</div><div class="fw-semibold mt-2">Intermédiaire</div></div></div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="dl-level dl-level-b2 is-locked"><div class="d-flex justify-content-between"><span class="dl-badge">Bientôt</span><i class="bi bi-lock fs-4"></i></div><div><div class="dl-level-code">B2</div><div class="fw-semibold mt-2">Avancé</div></div></div>
+    </div>
+  </div>
+</section>
+{% endblock %}

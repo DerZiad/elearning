@@ -1,0 +1,54 @@
+{% extends 'layouts/app.html' %}
+{% load static %}
+{% block title %}Schreiben{% endblock %}
+{% block body %}
+<header class="dl-page-header">
+  <div class="container">
+    <div class="dl-breadcrumb"><a href="{% url 'Home:zhome' %}">A1</a><i class="bi bi-chevron-right small"></i><span>Schreiben</span></div>
+    <span class="dl-badge dl-badge-skill skill-schreiben mb-2"><i class="bi bi-pencil-square"></i> Schreiben</span>
+    <h1>Écris ton texte</h1>
+    <p>Rédige un texte sur le thème ci-dessous. Ensuite, tu corrigeras le texte d'un autre apprenant et tu recevras ta propre correction par email.</p>
+  </div>
+</header>
+<section class="container pb-5 skill-schreiben">
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div class="dl-card dl-card-lg">
+        <span class="dl-question-num">Thema</span>
+        <h2 class="h3 mt-1">{{ exercice.sujet }}</h2>
+        <p class="dl-reading mb-4">{{ exercice.text }}</p>
+        <form action="{% url 'Schreiben:homeschreiben' %}" method="post" class="d-grid gap-2">
+          {% csrf_token %}
+          <input name="id" value="{{ exercice.id }}" type="hidden">
+          <label class="form-label" for="schreiben">Ton texte</label>
+          <textarea class="form-control" id="schreiben" name="schreiben" rows="10" placeholder="Schreib deinen Text hier…" required></textarea>
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="dl-umlauts d-flex flex-wrap gap-1" data-target="schreiben"></div>
+            <small class="dl-muted fw-semibold" data-count-for="schreiben"></small>
+          </div>
+          <button class="btn btn-accent btn-lg mt-3" type="submit"><i class="bi bi-send me-1"></i> Envoyer mon texte</button>
+        </form>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="dl-card sticky-lg-top" style="top: 96px">
+        <h2 class="h5 mb-3"><i class="bi bi-life-preserver me-2"></i>Redemittel</h2>
+        <p class="dl-muted small">Des fiches pour t'aider à écrire.</p>
+        <div class="list-group list-group-flush">
+          <a class="list-group-item list-group-item-action d-flex align-items-center gap-2 border-0 rounded-3" href="/media/pdf/redemittel.pdf" target="_blank"><i class="bi bi-file-earmark-pdf text-danger"></i> Redemittel</a>
+          <a class="list-group-item list-group-item-action d-flex align-items-center gap-2 border-0 rounded-3" href="/media/pdf/w1.pdf" target="_blank"><i class="bi bi-file-earmark-pdf text-danger"></i> Wortschatz 1</a>
+          <a class="list-group-item list-group-item-action d-flex align-items-center gap-2 border-0 rounded-3" href="/media/pdf/w2.pdf" target="_blank"><i class="bi bi-file-earmark-pdf text-danger"></i> Wortschatz 2</a>
+          <a class="list-group-item list-group-item-action d-flex align-items-center gap-2 border-0 rounded-3" href="/media/pdf/w3.pdf" target="_blank"><i class="bi bi-file-earmark-pdf text-danger"></i> Kommunikation</a>
+        </div>
+        <hr>
+        <h3 class="h6">Comment ça marche ?</h3>
+        <ol class="dl-muted small ps-3 mb-0 d-grid gap-1">
+          <li>Tu écris ton texte.</li>
+          <li>Tu corriges le texte d'un autre apprenant.</li>
+          <li>Tu reçois ta correction par email.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
