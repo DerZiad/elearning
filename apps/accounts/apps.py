@@ -6,4 +6,4 @@ class AuthConfig(AppConfig):
 
     name = "apps.accounts"
     label = "Auth"  # historical label: keeps table names and migrations
-    verbose_name = "Accounts"
+    verbose_name = "Konten"

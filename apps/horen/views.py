@@ -50,7 +50,7 @@ def index(request):
             ReponseHoren.objects.get_or_create(personnes=personne, modeltest=modeltest, defaults={"valid": True})
             add_success("succes_horen", 1, request)
             return HttpResponseRedirect(reverse("Horen:index"))
-        context = _test_context(test_id, f"Essayez une autre fois : {note} / {questions.count()} bonnes réponses", request.POST)
+        context = _test_context(test_id, f"Versuch es noch einmal: {note} / {questions.count()} richtige Antworten", request.POST)
         context["note"] = note
         return render(request, "Horen/modeltest.html", context)
 

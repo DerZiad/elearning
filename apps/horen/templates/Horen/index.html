@@ -7,7 +7,7 @@
     <div class="dl-breadcrumb"><a href="{% url 'Home:zhome' %}">A1</a><i class="bi bi-chevron-right small"></i><span>Hören</span></div>
     <span class="dl-badge dl-badge-skill skill-horen mb-2"><i class="bi bi-headphones"></i> Hörverstehen</span>
     <h1>Hören</h1>
-    <p>Écoute chaque piste puis réponds aux questions. Un Modeltest est validé quand toutes les réponses sont justes.{% if passed %} Tu en as déjà réussi {{ passed }}.{% endif %}</p>
+    <p>Hör dir jede Spur an und beantworte dann die Fragen. Ein Modelltest ist bestanden, wenn alle Antworten richtig sind.{% if passed %} Du hast schon {{ passed }} bestanden.{% endif %}</p>
   </div>
 </header>
 <section class="container pb-5">
@@ -26,15 +26,15 @@
     <div class="col-sm-6 col-lg-4">
       <div class="dl-card h-100 d-flex flex-column justify-content-center text-center skill-lesen">
         <span class="dl-icon dl-icon-lg mx-auto mb-3"><i class="bi bi-trophy"></i></span>
-        <h2 class="h5">Tous les Modeltests sont réussis !</h2>
-        <p class="dl-muted mb-0">Bravo. Écoute les podcasts pour continuer à progresser.</p>
+        <h2 class="h5">Alle Modelltests bestanden!</h2>
+        <p class="dl-muted mb-0">Bravo! Hör dir die Podcasts an, um weiter Fortschritte zu machen.</p>
       </div>
     </div>
     {% endfor %}
     <div class="col-sm-6 col-lg-4">
       <a class="dl-card dl-card-link h-100 d-flex flex-column justify-content-between skill-horen" href="{% url 'Horen:Poadcast' %}" style="background: linear-gradient(140deg, #8c2f55, #e0457b); color: #fff; border: 0">
         <span class="dl-icon dl-icon-lg" style="background: rgba(255,255,255,.15); color: #fff"><i class="bi bi-broadcast"></i></span>
-        <div class="mt-4"><h2 class="h4 text-white mb-1">Podcasts</h2><p class="mb-0" style="color: rgba(255,255,255,.8)">Écouter et en profiter</p></div>
+        <div class="mt-4"><h2 class="h4 text-white mb-1">Podcasts</h2><p class="mb-0" style="color: rgba(255,255,255,.8)">Zuhören und genießen</p></div>
       </a>
     </div>
   </div>

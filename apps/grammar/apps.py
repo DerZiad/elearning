@@ -6,4 +6,4 @@ class GrammarConfig(AppConfig):
 
     name = "apps.grammar"
     label = "Grammar"  # historical label: keeps table names and migrations
-    verbose_name = "Grammar"
+    verbose_name = "Grammatik"

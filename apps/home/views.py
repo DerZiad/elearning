@@ -90,9 +90,9 @@ def forum(request):
         sujet = request.POST.get("subject", "").strip()
         message = request.POST.get("message", "").strip()
         if not sujet or not message:
-            erreur = "Le sujet et le message sont obligatoires"
+            erreur = "Betreff und Nachricht sind Pflichtfelder."
         elif contains_bad_word(sujet, message):
-            erreur = "Veuillez ne pas dire de gros mots"
+            erreur = "Bitte keine Schimpfwörter."
         else:
             Message.objects.create(message=message, personne=personne, subject=sujet)
             return HttpResponseRedirect(request.path)
@@ -131,15 +131,15 @@ def _change_email_first(request, personne):
     context = {}
     if personne.password != hash_password(request.POST.get("password", "")):
         context["success"] = "Faux"
-        context["errorfirst"] = "Mot de passe incorrect"
+        context["errorfirst"] = "Falsches Passwort"
     elif Personne.objects.filter(email=email).exists():
         context["success"] = "Faux"
-        context["errorfirst"] = "Email déjà existant"
+        context["errorfirst"] = "Diese E-Mail wird bereits verwendet"
     else:
         code = confirmation_code()
         request.session["code"] = code
         request.session["nemail"] = email
-        send_email({"address": email, "text": "Votre code de changement est " + code, "subject": "Changer l'email"}, request)
+        send_email({"address": email, "text": "Dein Bestätigungscode für die neue E-Mail lautet " + code, "subject": "E-Mail ändern"}, request)
         context["success"] = "Vrai"
     return JsonResponse(context)
 
@@ -153,7 +153,7 @@ def _change_email_second(request, personne):
         context["success"] = "Vrai"
     else:
         context["success"] = "Faux"
-        context["errorfirst"] = "Le code est incorrect"
+        context["errorfirst"] = "Der Code ist falsch"
     return JsonResponse(context)
 
 
@@ -163,11 +163,11 @@ def _change_password(request, personne):
     cnewpassword = request.POST.get("cnewpassword", "")
     context = {"success": "Faux"}
     if len(newpassword) < 9:
-        context["errorsecond"] = "Le mot de passe doit contenir au moins 9 caractères"
+        context["errorsecond"] = "Das Passwort muss mindestens 9 Zeichen enthalten"
     elif newpassword != cnewpassword:
-        context["errorsecond"] = "Le nouveau mot de passe doit être identique à la confirmation"
+        context["errorsecond"] = "Das neue Passwort muss mit der Bestätigung übereinstimmen"
     elif hash_password(normalpassword) != personne.password:
-        context["errorsecond"] = "Votre mot de passe est incorrect"
+        context["errorsecond"] = "Dein Passwort ist falsch"
     else:
         personne.password = hash_password(newpassword)
         personne.save()
@@ -190,13 +190,13 @@ def _change_info(request, personne):
         valid.valid_sexe(sexe)
         personne.datedenaissance = datetime.date(year=int(dateyear), month=int(datemonth), day=int(dateday))
     except (KeyError, ValueError):
-        return _editor(request, personne, errorthid="Vous avez une erreur dans vos informations")
+        return _editor(request, personne, errorthid="Deine Angaben enthalten einen Fehler")
     personne.nom = nom
     personne.prenom = prenom
     personne.Address = address
     personne.Sexe = sexe
     personne.save()
-    return _editor(request, personne, saved="Vos informations ont été enregistrées")
+    return _editor(request, personne, saved="Deine Angaben wurden gespeichert")
 
 
 def _change_picture(request, personne):
@@ -206,7 +206,7 @@ def _change_picture(request, personne):
             personne.photo = rename_picture(request.FILES["photo"])
             personne.save()
         except (KeyError, ValueError):
-            return _editor(request, personne, errorimage="Le fichier doit être une image jpg, jpeg ou png")
+            return _editor(request, personne, errorimage="Die Datei muss ein Bild im Format jpg, jpeg oder png sein")
     elif fonction == "remove":
         personne.photo = DEFAULT_PHOTO
         personne.save()
@@ -218,8 +218,8 @@ def _editor(request, personne, **extra):
         "personne": personne,
         "years": range(datetime.date.today().year - 5, 1920, -1),
         "months": [
-            (1, "Janvier"), (2, "Février"), (3, "Mars"), (4, "Avril"), (5, "Mai"), (6, "Juin"),
-            (7, "Juillet"), (8, "Août"), (9, "Septembre"), (10, "Octobre"), (11, "Novembre"), (12, "Décembre"),
+            (1, "Januar"), (2, "Februar"), (3, "März"), (4, "April"), (5, "Mai"), (6, "Juni"),
+            (7, "Juli"), (8, "August"), (9, "September"), (10, "Oktober"), (11, "November"), (12, "Dezember"),
         ],
         "days": range(1, 32),
         **extra,

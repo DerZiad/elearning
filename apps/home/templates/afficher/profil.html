@@ -1,20 +1,20 @@
 {% extends 'layouts/app.html' %}
-{% block title %}Mon profil{% endblock %}
+{% block title %}Mein Profil{% endblock %}
 {% block body %}
 <section class="container py-5" style="max-width: 920px">
   <div class="dl-card p-0 overflow-hidden">
     <div class="dl-hero dl-profile-cover"></div>
     <div class="px-4 px-md-5 pb-4" style="margin-top:-70px">
       <div class="d-flex flex-wrap align-items-end gap-4">
-        <img class="dl-avatar-lg bg-white" src="{{ personne.photo.url }}" alt="Photo de {{ personne.username }}">
+        <img class="dl-avatar-lg bg-white" src="{{ personne.photo.url }}" alt="Foto von {{ personne.username }}">
         <div class="flex-grow-1 pb-2">
           <h1 class="h2 mb-1">{{ personne.prenom }} {{ personne.nom }}</h1>
           <div class="d-flex flex-wrap gap-2 align-items-center">
             <span class="dl-muted fw-semibold">@{{ personne.username }}</span>
-            <span class="dl-badge dl-badge-success"><i class="bi bi-circle-fill" style="font-size:.5rem"></i> En ligne</span>
+            <span class="dl-badge dl-badge-success"><i class="bi bi-circle-fill" style="font-size:.5rem"></i> Online</span>
           </div>
         </div>
-        <a class="btn btn-ghost mb-2" href="{% url 'Home:edit' %}"><i class="bi bi-pencil me-1"></i> Modifier</a>
+        <a class="btn btn-ghost mb-2" href="{% url 'Home:edit' %}"><i class="bi bi-pencil me-1"></i> Bearbeiten</a>
       </div>
     </div>
   </div>
@@ -22,22 +22,22 @@
   <div class="row g-4 mt-1">
     <div class="col-md-7">
       <div class="dl-card h-100">
-        <h2 class="h5 mb-3">Informations</h2>
+        <h2 class="h5 mb-3">Angaben</h2>
         <ul class="dl-info-list">
-          <li><span>Date de naissance</span><span>{{ personne.datedenaissance|date:"d/m/Y" }}</span></li>
-          <li><span>Email</span><span>{{ personne.email }}</span></li>
-          <li><span>Sexe</span><span>{{ personne.Sexe }}</span></li>
+          <li><span>Geburtsdatum</span><span>{{ personne.datedenaissance|date:"d/m/Y" }}</span></li>
+          <li><span>E-Mail</span><span>{{ personne.email }}</span></li>
+          <li><span>Geschlecht</span><span>{% if personne.Sexe == "Homme" %}Männlich{% elif personne.Sexe == "Femme" %}Weiblich{% else %}{{ personne.Sexe }}{% endif %}</span></li>
           <li><span>Adresse</span><span>{{ personne.Address }}</span></li>
-          <li><span>Langues parlées</span><span>Français</span></li>
-          <li><span>Membre depuis</span><span>{{ personne.datecreationaccount|date:"d/m/Y" }}</span></li>
+          <li><span>Sprachen</span><span>Französisch</span></li>
+          <li><span>Mitglied seit</span><span>{{ personne.datecreationaccount|date:"d/m/Y" }}</span></li>
         </ul>
       </div>
     </div>
     <div class="col-md-5">
       <div class="dl-card h-100">
-        <h2 class="h5 mb-3">Progression</h2>
+        <h2 class="h5 mb-3">Fortschritt</h2>
         <div class="d-grid gap-3">
-          <div class="dl-stat skill-grammar"><span class="dl-icon"><i class="bi bi-braces"></i></span><div><div class="dl-stat-value">{{ personne.succes_grammar }}</div><div class="dl-stat-label">Grammaire</div></div></div>
+          <div class="dl-stat skill-grammar"><span class="dl-icon"><i class="bi bi-braces"></i></span><div><div class="dl-stat-value">{{ personne.succes_grammar }}</div><div class="dl-stat-label">Grammatik</div></div></div>
           <div class="dl-stat skill-lesen"><span class="dl-icon"><i class="bi bi-book"></i></span><div><div class="dl-stat-value">{{ personne.succes_lesen }}</div><div class="dl-stat-label">Lesen</div></div></div>
           <div class="dl-stat skill-horen"><span class="dl-icon"><i class="bi bi-headphones"></i></span><div><div class="dl-stat-value">{{ personne.succes_horen }}</div><div class="dl-stat-label">Hören</div></div></div>
         </div>

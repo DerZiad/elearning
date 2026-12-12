@@ -20,7 +20,7 @@ def generate_text(request):
         ubungs = list(Ubung.objects.filter(type="frage", numtext=text))
         answers = request.POST
         if any(ubung.frage not in answers for ubung in ubungs):
-            return render(request, "errorpagesession.html", {"error": "Veuillez répondre à toutes les questions"})
+            return render(request, "errorpagesession.html", {"error": "Bitte beantworte alle Fragen."})
 
         score = 0
         questions = []
@@ -46,6 +46,6 @@ def generate_text(request):
 
     remaining = services.unanswered_questions(personne)
     if not remaining:
-        return render(request, "success.html", {"success": "Bravo ! Tu as lu tous les textes disponibles."})
+        return render(request, "success.html", {"success": "Bravo! Du hast alle verfügbaren Texte gelesen."})
     text = services.random_text(remaining)
     return render(request, "Lesen/ubungs.html", {"textf": text, "questions": services.questions_for(text)})

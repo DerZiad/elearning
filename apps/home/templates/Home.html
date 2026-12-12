@@ -1,21 +1,21 @@
 {% extends 'layouts/public.html' %}
-{% block title %}Apprends l'allemand gratuitement{% endblock %}
+{% block title %}Lerne kostenlos Deutsch{% endblock %}
 {% block body %}
 <section class="dl-hero py-5">
   <div class="container py-lg-5">
     <div class="row align-items-center g-5">
       <div class="col-lg-7">
-        <span class="dl-eyebrow mb-4"><i class="bi bi-stars"></i> Gratuit · Niveau A1</span>
-        <h1 class="display-4 mb-4">Apprends l'allemand <span class="dl-highlight">pas à pas</span>, à ton rythme.</h1>
-        <p class="lead mb-4 pe-lg-5">Grammaire expliquée simplement, textes à lire, audios à écouter et textes à écrire, corrigés par d'autres apprenants. Tout est en ligne et gratuit.</p>
+        <span class="dl-eyebrow mb-4"><i class="bi bi-stars"></i> Kostenlos · Niveau A1</span>
+        <h1 class="display-4 mb-4">Lerne Deutsch <span class="dl-highlight">Schritt für Schritt</span>, in deinem Tempo.</h1>
+        <p class="lead mb-4 pe-lg-5">Einfach erklärte Grammatik, Texte zum Lesen, Audios zum Hören und Texte zum Schreiben, die von anderen Lernenden korrigiert werden. Alles online und kostenlos.</p>
         <div class="d-flex flex-wrap gap-3">
-          <a class="btn btn-accent btn-lg" href="{% url 'Authentification:signup' %}">Commencer gratuitement <i class="bi bi-arrow-right ms-1"></i></a>
-          <a class="btn btn-light-outline btn-lg" href="{% url 'Authentification:signin' %}">J'ai déjà un compte</a>
+          <a class="btn btn-accent btn-lg" href="{% url 'Authentification:signup' %}">Kostenlos starten <i class="bi bi-arrow-right ms-1"></i></a>
+          <a class="btn btn-light-outline btn-lg" href="{% url 'Authentification:signin' %}">Ich habe schon ein Konto</a>
         </div>
         <div class="d-flex flex-wrap gap-4 mt-5 small text-white-50">
-          <span><i class="bi bi-check2-circle text-warning me-1"></i> 48 exercices de grammaire</span>
-          <span><i class="bi bi-check2-circle text-warning me-1"></i> Tests d'écoute</span>
-          <span><i class="bi bi-check2-circle text-warning me-1"></i> Correction entre pairs</span>
+          <span><i class="bi bi-check2-circle text-warning me-1"></i> 48 Grammatikübungen</span>
+          <span><i class="bi bi-check2-circle text-warning me-1"></i> Hörtests</span>
+          <span><i class="bi bi-check2-circle text-warning me-1"></i> Gegenseitige Korrektur</span>
         </div>
       </div>
       <div class="col-lg-5">
@@ -42,41 +42,41 @@
 
 <section class="container py-5 mt-lg-4">
   <div class="text-center mb-5">
-    <span class="dl-eyebrow dl-eyebrow-dark mb-3">Que peut-on y trouver ?</span>
-    <h2 class="display-6">Quatre compétences, un seul parcours</h2>
-    <p class="dl-muted mx-auto" style="max-width: 40rem">Chaque bonne réponse te rapporte des points. Suis ta progression niveau par niveau.</p>
+    <span class="dl-eyebrow dl-eyebrow-dark mb-3">Was gibt es hier?</span>
+    <h2 class="display-6">Vier Fertigkeiten, ein Lernweg</h2>
+    <p class="dl-muted mx-auto" style="max-width: 40rem">Jede richtige Antwort bringt dir Punkte. Verfolge deinen Fortschritt Niveau für Niveau.</p>
   </div>
   <div class="row g-4">
     <div class="col-sm-6 col-lg-3">
       <a class="dl-card dl-card-link skill-grammar" href="{% url 'Authentification:signin' %}">
         <span class="dl-icon mb-3"><i class="bi bi-braces"></i></span>
-        <h3 class="h5">Grammaire</h3>
-        <p class="dl-muted">Articles, pronoms, adjectifs, nombres… les règles essentielles avec des exemples.</p>
-        <span class="dl-card-cta">Découvrir <i class="bi bi-arrow-right"></i></span>
+        <h3 class="h5">Grammatik</h3>
+        <p class="dl-muted">Artikel, Pronomen, Adjektive, Zahlen… die wichtigsten Regeln mit Beispielen.</p>
+        <span class="dl-card-cta">Entdecken <i class="bi bi-arrow-right"></i></span>
       </a>
     </div>
     <div class="col-sm-6 col-lg-3">
       <a class="dl-card dl-card-link skill-lesen" href="{% url 'Authentification:signin' %}">
         <span class="dl-icon mb-3"><i class="bi bi-book"></i></span>
         <h3 class="h5">Lesen</h3>
-        <p class="dl-muted">Lis un texte authentique puis réponds aux questions de compréhension.</p>
-        <span class="dl-card-cta">Lire <i class="bi bi-arrow-right"></i></span>
+        <p class="dl-muted">Lies einen authentischen Text und beantworte dann Fragen zum Verständnis.</p>
+        <span class="dl-card-cta">Lesen <i class="bi bi-arrow-right"></i></span>
       </a>
     </div>
     <div class="col-sm-6 col-lg-3">
       <a class="dl-card dl-card-link skill-horen" href="{% url 'Authentification:signin' %}">
         <span class="dl-icon mb-3"><i class="bi bi-headphones"></i></span>
         <h3 class="h5">Hören</h3>
-        <p class="dl-muted">Des tests d'écoute type examen et une sélection de podcasts.</p>
-        <span class="dl-card-cta">Écouter <i class="bi bi-arrow-right"></i></span>
+        <p class="dl-muted">Hörtests im Prüfungsformat und eine Auswahl an Podcasts.</p>
+        <span class="dl-card-cta">Hören <i class="bi bi-arrow-right"></i></span>
       </a>
     </div>
     <div class="col-sm-6 col-lg-3">
       <a class="dl-card dl-card-link skill-schreiben" href="{% url 'Authentification:signin' %}">
         <span class="dl-icon mb-3"><i class="bi bi-pencil-square"></i></span>
         <h3 class="h5">Schreiben</h3>
-        <p class="dl-muted">Écris un texte, corrige celui d'un autre apprenant et reçois ta correction par email.</p>
-        <span class="dl-card-cta">Écrire <i class="bi bi-arrow-right"></i></span>
+        <p class="dl-muted">Schreib einen Text, korrigiere den Text eines anderen Lernenden und erhalte deine Korrektur per E-Mail.</p>
+        <span class="dl-card-cta">Schreiben <i class="bi bi-arrow-right"></i></span>
       </a>
     </div>
   </div>
@@ -85,13 +85,13 @@
     <div class="col-md-6">
       <a class="dl-card dl-card-link skill-forum d-flex gap-3 align-items-start" href="{% url 'Home:forum' %}">
         <span class="dl-icon flex-shrink-0"><i class="bi bi-chat-dots"></i></span>
-        <div><h3 class="h5 mb-1">Forum</h3><p class="dl-muted mb-0">Pose tes questions sur la langue allemande et aide les autres.</p></div>
+        <div><h3 class="h5 mb-1">Forum</h3><p class="dl-muted mb-0">Stell deine Fragen zur deutschen Sprache und hilf anderen.</p></div>
       </a>
     </div>
     <div class="col-md-6">
       <a class="dl-card dl-card-link skill-info d-flex gap-3 align-items-start" href="{% url 'Home:info' %}">
         <span class="dl-icon flex-shrink-0"><i class="bi bi-globe-europe-africa"></i></span>
-        <div><h3 class="h5 mb-1">Informations utiles</h3><p class="dl-muted mb-0">Histoire et vie pratique en Allemagne et en Autriche.</p></div>
+        <div><h3 class="h5 mb-1">Nützliche Informationen</h3><p class="dl-muted mb-0">Geschichte und Alltag in Deutschland und Österreich.</p></div>
       </a>
     </div>
   </div>
@@ -101,17 +101,17 @@
   <div class="row g-4 align-items-stretch">
     <div class="col-lg-7">
       <div class="dl-quote h-100">
-        <h2 class="h4 mb-3">Le saviez-vous ?</h2>
-        <p class="mb-0 fs-5" style="line-height:1.7">Johann Christoph Adelung fut un lexicographe et germaniste allemand. Son livre de 1774, « Tentative de dictionnaire complet et critique de la langue haute-allemande », eut une grande importance pour l'élaboration de l'allemand littéraire classique.</p>
+        <h2 class="h4 mb-3">Wusstest du schon?</h2>
+        <p class="mb-0 fs-5" style="line-height:1.7">Johann Christoph Adelung war ein deutscher Lexikograf und Germanist. Sein Werk von 1774, der „Versuch eines vollständigen grammatisch-kritischen Wörterbuches der Hochdeutschen Mundart“, hatte große Bedeutung für die Entwicklung der klassischen deutschen Schriftsprache.</p>
       </div>
     </div>
     <div class="col-lg-5">
       <div class="dl-card dl-card-lg h-100 d-flex flex-column justify-content-center">
-        <h2 class="h4">Comment ça marche ?</h2>
+        <h2 class="h4">Wie funktioniert es?</h2>
         <ol class="dl-muted mb-0 ps-3 d-grid gap-2">
-          <li><strong class="text-dark">Crée ton compte</strong> et confirme ton email avec le code reçu.</li>
-          <li><strong class="text-dark">Choisis une compétence</strong> : grammaire, lecture, écoute ou écriture.</li>
-          <li><strong class="text-dark">Gagne des points</strong> et suis ta progression sur ton tableau de bord.</li>
+          <li><strong class="text-dark">Erstelle dein Konto</strong> und bestätige deine E-Mail mit dem erhaltenen Code.</li>
+          <li><strong class="text-dark">Wähle eine Fertigkeit</strong>: Grammatik, Lesen, Hören oder Schreiben.</li>
+          <li><strong class="text-dark">Sammle Punkte</strong> und verfolge deinen Fortschritt in deinem Dashboard.</li>
         </ol>
       </div>
     </div>
@@ -120,9 +120,9 @@
 
 <section class="container pb-4">
   <div class="dl-hero dl-cta p-5 text-center">
-    <h2 class="display-6 mb-3">Prêt(e) à commencer ?</h2>
-    <p class="lead mb-4">Ton premier exercice t'attend. Los geht's!</p>
-    <a class="btn btn-accent btn-lg" href="{% url 'Authentification:signup' %}">Créer un compte gratuit</a>
+    <h2 class="display-6 mb-3">Bereit loszulegen?</h2>
+    <p class="lead mb-4">Deine erste Übung wartet auf dich. Los geht's!</p>
+    <a class="btn btn-accent btn-lg" href="{% url 'Authentification:signup' %}">Kostenloses Konto erstellen</a>
   </div>
 </section>
 {% endblock %}

@@ -9,8 +9,8 @@
     </button>
     <div class="collapse navbar-collapse" id="appNav">
       <ul class="navbar-nav mx-auto gap-lg-1">
-        <li class="nav-item"><a class="nav-link {% if path == '/' or path == '/choice' %}active{% endif %}" href="/"><i class="bi bi-grid-1x2"></i> Niveaux</a></li>
-        <li class="nav-item"><a class="nav-link {% if '/Grammar' in path %}active{% endif %}" href="{% url 'Grammar:menu' %}"><i class="bi bi-braces"></i> Grammaire</a></li>
+        <li class="nav-item"><a class="nav-link {% if path == '/' or path == '/choice' %}active{% endif %}" href="/"><i class="bi bi-grid-1x2"></i> Niveaus</a></li>
+        <li class="nav-item"><a class="nav-link {% if '/Grammar' in path %}active{% endif %}" href="{% url 'Grammar:menu' %}"><i class="bi bi-braces"></i> Grammatik</a></li>
         <li class="nav-item"><a class="nav-link {% if '/Lesen' in path %}active{% endif %}" href="{% url 'Lesen:exo' %}"><i class="bi bi-book"></i> Lesen</a></li>
         <li class="nav-item"><a class="nav-link {% if '/Horen' in path %}active{% endif %}" href="{% url 'Horen:index' %}"><i class="bi bi-headphones"></i> Hören</a></li>
         <li class="nav-item"><a class="nav-link {% if '/Schreiben' in path %}active{% endif %}" href="{% url 'Schreiben:homeschreiben' %}"><i class="bi bi-pencil-square"></i> Schreiben</a></li>
@@ -23,11 +23,11 @@
             <span>{{ request.session.username }}</span>
           </a>
           <ul class="dropdown-menu dropdown-menu-end">
-            <li><a class="dropdown-item" href="{% url 'Home:afficher' %}"><i class="bi bi-person me-2"></i>Mon profil</a></li>
-            <li><a class="dropdown-item" href="{% url 'Home:edit' %}"><i class="bi bi-sliders me-2"></i>Préférences</a></li>
-            <li><a class="dropdown-item" href="{% url 'Home:aboutus' %}"><i class="bi bi-people me-2"></i>À propos</a></li>
+            <li><a class="dropdown-item" href="{% url 'Home:afficher' %}"><i class="bi bi-person me-2"></i>Mein Profil</a></li>
+            <li><a class="dropdown-item" href="{% url 'Home:edit' %}"><i class="bi bi-sliders me-2"></i>Einstellungen</a></li>
+            <li><a class="dropdown-item" href="{% url 'Home:aboutus' %}"><i class="bi bi-people me-2"></i>Über uns</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item text-danger" href="{% url 'Authentification:disconnect' %}"><i class="bi bi-box-arrow-right me-2"></i>Déconnexion</a></li>
+            <li><a class="dropdown-item text-danger" href="{% url 'Authentification:disconnect' %}"><i class="bi bi-box-arrow-right me-2"></i>Abmelden</a></li>
           </ul>
         </li>
       </ul>

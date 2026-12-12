@@ -3,9 +3,9 @@
 {% block body %}
 <header class="dl-page-header">
   <div class="container">
-    <span class="dl-eyebrow dl-eyebrow-dark mb-3"><i class="bi bi-chat-dots"></i> Communauté</span>
+    <span class="dl-eyebrow dl-eyebrow-dark mb-3"><i class="bi bi-chat-dots"></i> Community</span>
     <h1>Forum</h1>
-    <p>Pose tes questions sur la langue allemande, partage tes astuces et aide les autres apprenants.</p>
+    <p>Stell deine Fragen zur deutschen Sprache, teile deine Tipps und hilf anderen Lernenden.</p>
   </div>
 </header>
 <section class="container pb-5">
@@ -19,7 +19,7 @@
             <div class="d-flex justify-content-between align-items-start gap-2">
               <div class="fw-bold">{{ message.personne.username }}</div>
               {% if message.personne.username == request.session.username %}
-              <a class="btn btn-sm btn-danger-soft" href="{% url 'Home:deletemessage' %}?id={{ message.id }}" onclick="return confirm('Supprimer ce message ?');"><i class="bi bi-trash"></i></a>
+              <a class="btn btn-sm btn-danger-soft" href="{% url 'Home:deletemessage' %}?id={{ message.id }}" onclick="return confirm('Diese Nachricht löschen?');"><i class="bi bi-trash"></i></a>
               {% endif %}
             </div>
             <h3 class="dl-post-subject">{{ message.subject }}</h3>
@@ -29,13 +29,13 @@
         {% empty %}
         <div class="text-center py-5">
           <span class="dl-icon dl-icon-lg skill-forum mb-3"><i class="bi bi-chat-square-text"></i></span>
-          <h2 class="h5">Aucun message pour l'instant</h2>
-          <p class="dl-muted mb-0">Sois le premier à lancer une discussion !</p>
+          <h2 class="h5">Noch keine Nachrichten</h2>
+          <p class="dl-muted mb-0">Starte als Erste oder Erster eine Diskussion!</p>
         </div>
         {% endfor %}
       </div>
       {% if messages.paginator.num_pages > 1 %}
-      <nav class="mt-4 d-flex justify-content-center" aria-label="Pages du forum">
+      <nav class="mt-4 d-flex justify-content-center" aria-label="Forumseiten">
         <ul class="pagination">
           {% if messages.has_previous %}<li class="page-item"><a class="page-link" href="?page={{ messages.previous_page_number }}"><i class="bi bi-chevron-left"></i></a></li>{% endif %}
           <li class="page-item active"><span class="page-link">{{ messages.number }} / {{ messages.paginator.num_pages }}</span></li>
@@ -46,13 +46,13 @@
     </div>
     <div class="col-lg-4 order-1 order-lg-2">
       <div class="dl-card sticky-lg-top" style="top: 96px">
-        <h2 class="h5 mb-3"><i class="bi bi-pencil me-2"></i>Nouveau message</h2>
+        <h2 class="h5 mb-3"><i class="bi bi-pencil me-2"></i>Neue Nachricht</h2>
         {% if erreur %}<div class="dl-alert dl-alert-danger mb-3"><i class="bi bi-exclamation-circle"></i> {{ erreur }}</div>{% endif %}
         <form method="post" action="{% url 'Home:forum' %}" class="d-grid gap-3">
           {% csrf_token %}
-          <div><label class="form-label" for="subject">Sujet</label><input class="form-control" id="subject" name="subject" placeholder="Ex. : der, die ou das ?" required></div>
-          <div><label class="form-label" for="message">Message</label><textarea class="form-control" id="message" name="message" rows="5" style="min-height:140px" placeholder="Écris ta question…" required></textarea><div class="dl-umlauts d-flex flex-wrap gap-1 mt-2" data-target="message"></div></div>
-          <button class="btn btn-primary" type="submit"><i class="bi bi-send me-1"></i> Publier</button>
+          <div><label class="form-label" for="subject">Betreff</label><input class="form-control" id="subject" name="subject" placeholder="z. B.: der, die oder das?" required></div>
+          <div><label class="form-label" for="message">Nachricht</label><textarea class="form-control" id="message" name="message" rows="5" style="min-height:140px" placeholder="Schreib deine Frage…" required></textarea><div class="dl-umlauts d-flex flex-wrap gap-1 mt-2" data-target="message"></div></div>
+          <button class="btn btn-primary" type="submit"><i class="bi bi-send me-1"></i> Veröffentlichen</button>
         </form>
       </div>
     </div>

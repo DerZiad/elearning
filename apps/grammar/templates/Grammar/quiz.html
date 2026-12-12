@@ -3,7 +3,7 @@
 {% block body %}
 <header class="dl-page-header">
   <div class="container" style="max-width: 880px">
-    <div class="dl-breadcrumb"><a href="{% url 'Grammar:menu' %}">Grammaire</a><i class="bi bi-chevron-right small"></i><a href="{% url 'Grammar:grammar' %}">Übungen</a><i class="bi bi-chevron-right small"></i><span>{{ quiz.title }}</span></div>
+    <div class="dl-breadcrumb"><a href="{% url 'Grammar:menu' %}">Grammatik</a><i class="bi bi-chevron-right small"></i><a href="{% url 'Grammar:grammar' %}">Übungen</a><i class="bi bi-chevron-right small"></i><span>{{ quiz.title }}</span></div>
     <span class="dl-badge dl-badge-skill skill-grammar mb-2"><i class="bi bi-braces"></i> Niveau A1</span>
     <h1>{{ quiz.title }}</h1>
     <p>{{ quiz.subtitle }}</p>
@@ -16,16 +16,16 @@
       <span class="dl-icon dl-icon-lg {% if score == total %}skill-lesen{% else %}skill-gold{% endif %}"><i class="bi {% if score == total %}bi-trophy{% else %}bi-graph-up-arrow{% endif %}"></i></span>
       <div class="flex-grow-1">
         <div class="dl-score-value">{{ score }} / {{ total }}</div>
-        <div class="dl-muted fw-semibold">{% if score == total %}Ausgezeichnet ! Tout est juste.{% elif score > 0 %}Bien joué, continue !{% else %}Pas grave, réessaie !{% endif %}</div>
+        <div class="dl-muted fw-semibold">{% if score == total %}Ausgezeichnet! Alles richtig.{% elif score > 0 %}Gut gemacht, weiter so!{% else %}Nicht schlimm, versuch es noch einmal!{% endif %}</div>
       </div>
-      <a class="btn btn-primary" href="{% url quiz.url_name %}">Continuer <i class="bi bi-arrow-right ms-1"></i></a>
+      <a class="btn btn-primary" href="{% url quiz.url_name %}">Weiter <i class="bi bi-arrow-right ms-1"></i></a>
     </div>
     {% include 'partials/questions.html' with label='Aufgabe' %}
-    <div class="text-center mt-4"><a class="btn btn-ghost" href="{% url 'Grammar:grammar' %}"><i class="bi bi-grid me-1"></i> Toutes les Übungen</a></div>
+    <div class="text-center mt-4"><a class="btn btn-ghost" href="{% url 'Grammar:grammar' %}"><i class="bi bi-grid me-1"></i> Alle Übungen</a></div>
   {% else %}
     <div class="d-flex justify-content-between align-items-center mb-3">
-      <span class="dl-muted fw-semibold">{{ remaining }} question{{ remaining|pluralize }} restante{{ remaining|pluralize }}</span>
-      {% if page_obj.paginator.num_pages > 1 %}<span class="dl-badge">Page {{ page_obj.number }} / {{ page_obj.paginator.num_pages }}</span>{% endif %}
+      <span class="dl-muted fw-semibold">Noch {{ remaining }} Frage{{ remaining|pluralize:"n" }}</span>
+      {% if page_obj.paginator.num_pages > 1 %}<span class="dl-badge">Seite {{ page_obj.number }} / {{ page_obj.paginator.num_pages }}</span>{% endif %}
     </div>
     <form method="post" action="{% url quiz.url_name %}">
       {% csrf_token %}
@@ -37,7 +37,7 @@
             {% if page_obj.has_previous %}<a class="btn btn-ghost" href="?page={{ page_obj.previous_page_number }}"><i class="bi bi-chevron-left"></i></a>{% endif %}
             {% if page_obj.has_next %}<a class="btn btn-ghost" href="?page={{ page_obj.next_page_number }}"><i class="bi bi-chevron-right"></i></a>{% endif %}
           </div>
-          <button class="btn btn-accent btn-lg" type="submit"><i class="bi bi-check2-circle me-1"></i> Valider mes réponses</button>
+          <button class="btn btn-accent btn-lg" type="submit"><i class="bi bi-check2-circle me-1"></i> Antworten prüfen</button>
         </div>
       </div>
     </form>

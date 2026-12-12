@@ -28,7 +28,7 @@
     if (!field) return;
     var update = function () {
       var words = field.value.trim() ? field.value.trim().split(/\s+/).length : 0;
-      counter.textContent = field.value.length + " caractères · " + words + " mots";
+      counter.textContent = field.value.length + " Zeichen · " + words + " Wörter";
     };
     field.addEventListener("input", update);
     update();

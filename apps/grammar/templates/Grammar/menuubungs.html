@@ -4,13 +4,13 @@
 {% block body %}
 <header class="dl-page-header">
   <div class="container">
-    <div class="dl-breadcrumb"><a href="{% url 'Grammar:menu' %}">Grammaire</a><i class="bi bi-chevron-right small"></i><span>Übungen</span></div>
+    <div class="dl-breadcrumb"><a href="{% url 'Grammar:menu' %}">Grammatik</a><i class="bi bi-chevron-right small"></i><span>Übungen</span></div>
     <h1>Deutsch <span class="dl-highlight">Übungen</span></h1>
-    <p>Exercices à choix multiples pour débutants : choisis une réponse et vois directement la solution. Chaque exercice existe aussi en PDF à imprimer.</p>
+    <p>Multiple-Choice-Übungen für Anfänger: Wähle eine Antwort und sieh sofort die Lösung. Jede Übung gibt es auch als PDF zum Ausdrucken.</p>
   </div>
 </header>
 <section class="container pb-5">
-  <div class="d-flex align-items-center gap-2 mb-3"><span class="dl-badge dl-badge-gold">Niveau A1</span><span class="dl-muted small fw-semibold">4 exercices · 12 questions chacun</span></div>
+  <div class="d-flex align-items-center gap-2 mb-3"><span class="dl-badge dl-badge-gold">Niveau A1</span><span class="dl-muted small fw-semibold">4 Übungen · je 12 Fragen</span></div>
   <div class="row g-4">
     {% for quiz in quizzes %}
     <div class="col-md-6">
@@ -20,7 +20,7 @@
           <h2 class="h5 mb-1">{{ quiz.title }}</h2>
           <p class="dl-muted mb-3">{{ quiz.subtitle }}</p>
           <div class="d-flex flex-wrap gap-2">
-            <a class="btn btn-primary btn-sm" href="{% url quiz.url_name %}"><i class="bi bi-play-fill me-1"></i> Commencer</a>
+            <a class="btn btn-primary btn-sm" href="{% url quiz.url_name %}"><i class="bi bi-play-fill me-1"></i> Starten</a>
             {% if quiz.type == 'frage' or quiz.type == 'ba' %}<a class="btn btn-ghost btn-sm" href="{% static 'pdf/fragewoerter.pdf' %}" target="_blank"><i class="bi bi-file-earmark-pdf me-1"></i> PDF</a>{% endif %}
             {% if quiz.type == 'gegen' %}<a class="btn btn-ghost btn-sm" href="{% static 'pdf/gegenteile.pdf' %}" target="_blank"><i class="bi bi-file-earmark-pdf me-1"></i> PDF</a>{% endif %}
           </div>

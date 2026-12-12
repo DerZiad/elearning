@@ -16,25 +16,25 @@
   function val(name) { return $.trim($("[name=" + name + "]").val() || ""); }
 
   function checkStep1(data) {
-    if (data.prenom.length < 3 || data.prenom.length > 20) addError("prenom", "Le prénom doit contenir entre 3 et 20 caractères");
-    if (data.nom.length < 3 || data.nom.length > 20) addError("nom", "Le nom doit contenir entre 3 et 20 caractères");
-    if (!/^([a-zA-Z0-9_\-\.]+)@(([a-zA-Z0-9\-]+\.)+)([a-zA-Z]{2,5})$/.test(data.email)) addError("email", "Veuillez entrer un email valide");
-    else if (data.email.length > 30) addError("email", "L'email doit contenir au plus 30 caractères");
-    if (data.address.length < 10 || data.address.length > 40) addError("address", "L'adresse doit contenir entre 10 et 40 caractères");
+    if (data.prenom.length < 3 || data.prenom.length > 20) addError("prenom", "Der Vorname muss zwischen 3 und 20 Zeichen lang sein");
+    if (data.nom.length < 3 || data.nom.length > 20) addError("nom", "Der Nachname muss zwischen 3 und 20 Zeichen lang sein");
+    if (!/^([a-zA-Z0-9_\-\.]+)@(([a-zA-Z0-9\-]+\.)+)([a-zA-Z]{2,5})$/.test(data.email)) addError("email", "Bitte gib eine gültige E-Mail ein");
+    else if (data.email.length > 30) addError("email", "Die E-Mail darf höchstens 30 Zeichen lang sein");
+    if (data.address.length < 10 || data.address.length > 40) addError("address", "Die Adresse muss zwischen 10 und 40 Zeichen lang sein");
     var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(data.birthday);
-    if (!m) { addError("dateerror", "Choisis ta date de naissance"); return; }
+    if (!m) { addError("dateerror", "Bitte wähle dein Geburtsdatum"); return; }
     var year = +m[1];
-    if (year < 1920 || year > new Date().getFullYear() - 5) addError("dateerror", "Cette date de naissance n'est pas valide");
+    if (year < 1920 || year > new Date().getFullYear() - 5) addError("dateerror", "Dieses Geburtsdatum ist ungültig");
     data.datedenaissance = (+m[3]) + "-" + (+m[2]) + "-" + year;  // D-M-YYYY, as the server expects
   }
 
   function checkStep2(data) {
-    if (!data.username || data.username.length > 18) addError("username", "Le pseudo doit contenir entre 1 et 18 caractères");
+    if (!data.username || data.username.length > 18) addError("username", "Der Benutzername muss zwischen 1 und 18 Zeichen lang sein");
     var p = data.password;
-    if (p.length < 9 || p.length > 20) addError("password", "Le mot de passe doit contenir entre 9 et 20 caractères");
-    else if ((p.match(/\d/g) || []).length < 4) addError("password", "Le mot de passe doit contenir au moins 4 chiffres");
-    else if (!/[A-ZÀ-Ý]/.test(p)) addError("password", "Le mot de passe doit contenir au moins une majuscule");
-    if (p !== data.cfpassword) addError("cfpassword", "La confirmation doit être identique");
+    if (p.length < 9 || p.length > 20) addError("password", "Das Passwort muss zwischen 9 und 20 Zeichen lang sein");
+    else if ((p.match(/\d/g) || []).length < 4) addError("password", "Das Passwort muss mindestens 4 Ziffern enthalten");
+    else if (!/[A-ZÀ-Ý]/.test(p)) addError("password", "Das Passwort muss mindestens einen Großbuchstaben enthalten");
+    if (p !== data.cfpassword) addError("cfpassword", "Die Bestätigung muss übereinstimmen");
   }
 
   function goTo(step) {
@@ -74,7 +74,7 @@
       }).done(function (html) {
         if (html === "You re trying to hack") {
           $btn.prop("disabled", false);
-          $("#signup-error").text("Certaines informations ne sont pas valides. Vérifie le formulaire.").show();
+          $("#signup-error").text("Einige Angaben sind ungültig. Bitte überprüfe das Formular.").show();
           return;
         }
         document.open(); document.write(html); document.close();

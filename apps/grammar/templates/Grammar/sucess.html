@@ -5,8 +5,8 @@
   <div class="dl-card dl-state dl-state-success">
     <span class="dl-state-icon"><i class="bi bi-trophy"></i></span>
     <h1 class="h3">Sehr gut!</h1>
-    <p class="dl-muted fs-5">Tu as terminé toutes les questions{% if quiz %} de « {{ quiz.title }} »{% endif %}.</p>
-    <a class="btn btn-primary mt-2" href="{% url 'Grammar:grammar' %}">Choisir une autre Übung</a>
+    <p class="dl-muted fs-5">Du hast alle Fragen{% if quiz %} von „{{ quiz.title }}“{% endif %} beantwortet.</p>
+    <a class="btn btn-primary mt-2" href="{% url 'Grammar:grammar' %}">Andere Übung wählen</a>
   </div>
 </section>
 {% endblock %}
