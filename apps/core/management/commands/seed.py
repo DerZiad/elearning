@@ -7,6 +7,7 @@ from django.core.management import call_command
 from django.core.management.base import BaseCommand
 
 from apps.accounts.models import Personne, hash_password
+from apps.core import demo_data
 from apps.grammar.models import Ubung
 
 
@@ -42,3 +43,6 @@ class Command(BaseCommand):
         if admin_user and not User.objects.filter(username=admin_user).exists():
             User.objects.create_superuser(admin_user, os.environ.get("ADMIN_EMAIL", "admin@deutsch.lernen"), admin_password)
             self.stdout.write(self.style.SUCCESS(f"Created admin '{admin_user}'"))
+
+        if os.environ.get("SEED_TEST_DATA", "true").lower() in ("1", "true", "yes"):
+            demo_data.load(self.stdout)

@@ -1,4 +1,7 @@
 """Smoke tests: every page renders and the exercise flows still work."""
+import os
+from unittest import mock
+
 from django.core import mail
 from django.core.management import call_command
 from django.test import TestCase
@@ -22,7 +25,8 @@ LEARNER_PAGES = ["/", "/choice", "/afficher", "/edit", "/forum", "/aboutus", "/G
 class SmokeTests(TestCase):
     @classmethod
     def setUpTestData(cls):
-        call_command("seed", verbosity=0)
+        with mock.patch.dict(os.environ, {"SEED_TEST_DATA": "false"}):
+            call_command("seed", verbosity=0)
 
     def login(self, email="demo@deutsch.lernen", password="Deutsch2024!"):
         response = self.client.post("/Auth/signin", {"email": email, "password": password})
@@ -149,3 +153,30 @@ class SmokeTests(TestCase):
         self.client.logout()
         response = self.client.post("/Auth/signin", {"email": "admin", "password": "wrong"})
         self.assertContains(response, "non valide")
+
+
+
+class TestDataTests(TestCase):
+    """The fictional learners, posts and essays loaded by default on first start."""
+
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed", verbosity=0)
+
+    def test_test_learners_have_progress(self):
+        lukas = Personne.objects.get(email="lukas@deutsch.lernen")
+        self.assertEqual(lukas.succes_grammar, GrammarReponse.objects.filter(pers=lukas).count())
+        self.assertGreater(lukas.total_success, 70)
+        response = self.client.post("/Auth/signin", {"email": "lukas@deutsch.lernen", "password": "Deutsch2024!"})
+        self.assertEqual(response.status_code, 302)
+        self.assertContains(self.client.get("/"), "lukas")
+        self.assertContains(self.client.get("/forum"), "wohin")
+        call_command("seed", verbosity=0)  # running again changes nothing
+        self.assertEqual(Personne.objects.filter(email="lukas@deutsch.lernen").count(), 1)
+        self.assertEqual(Ubung.objects.filter(frage="'?' Tisch").count(), 1)
+
+    def test_pages_work_with_test_data(self):
+        response = self.client.post("/Auth/signin", {"email": "demo@deutsch.lernen", "password": "Deutsch2024!"})
+        self.assertEqual(response.status_code, 302)
+        for page in ["/Grammar/frage", "/Lesen/", "/Horen/", "/Schreiben/", "/forum"]:
+            self.assertEqual(self.client.get(page).status_code, 200, page)

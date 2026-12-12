@@ -38,6 +38,17 @@ The database, the exercises and two accounts are created on the first start:
 
 The admin logs in at http://localhost:8000/admin. Typing the admin login on the site's normal sign-in page also works and opens the admin panel. Learners always sign in with their email.
 
+### Test data
+
+The first start also fills the site with fictional data, so every page has something to show:
+
+- 5 learners with progress in grammar, reading and listening: `yasmine`, `karim`, `sofia`, `lukas` and `nadia`, all `@deutsch.lernen`, password `Deutsch2024!` (for example `lukas@deutsch.lernen`)
+- 1 learner who has not confirmed the e-mail yet (`omar@deutsch.lernen`), visible in the admin panel
+- forum posts, written texts with peer corrections, and texts still waiting for a correction
+- 24 more grammar questions, 2 more reading texts and 3 more writing topics
+
+For an empty site, set `SEED_TEST_DATA=false` in `.env` and run `docker compose down -v` then `docker compose up`.
+
 Stop with `Ctrl+C`. To start again from an empty database: `docker compose down -v`.
 
 To change ports, passwords or use a real mail server, copy `.env.example` to `.env` and edit it.
