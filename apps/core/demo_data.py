@@ -77,30 +77,30 @@ WRITING = [
 
 # email, first name, last name, username, city, sex, birth year, grammar per type, reading texts, listening tests
 LEARNERS = [
-    ("yasmine@deutsch.lernen", "Yasmine", "Alaoui", "yasmine", "Rabat, Maroc", "Femme", 2001,
+    ("yasmine@deutsch.lernen", "Yasmine", "Alaoui", "yasmine", "Rabat, Marokko", "Femme", 2001,
      {"frage": 12, "gegen": 6, "ba": 18, "ua": 12}, [1, 2, 3], [1, 2]),
-    ("karim@deutsch.lernen", "Karim", "Benali", "karim", "Fès, Maroc", "Homme", 1999,
+    ("karim@deutsch.lernen", "Karim", "Benali", "karim", "Fès, Marokko", "Homme", 1999,
      {"frage": 6, "ba": 12, "ua": 6}, [1], [1]),
-    ("sofia@deutsch.lernen", "Sofia", "Martin", "sofia", "Casablanca, Maroc", "Femme", 2002,
+    ("sofia@deutsch.lernen", "Sofia", "Martin", "sofia", "Casablanca, Marokko", "Femme", 2002,
      {"gegen": 12, "ba": 6}, [2, 4], []),
-    ("lukas@deutsch.lernen", "Lukas", "Weber", "lukas", "Meknès, Maroc", "Homme", 2000,
+    ("lukas@deutsch.lernen", "Lukas", "Weber", "lukas", "Meknès, Marokko", "Homme", 2000,
      {"frage": 18, "gegen": 18, "ba": 18, "ua": 18}, [1, 2, 3, 4], [1, 2]),
-    ("nadia@deutsch.lernen", "Nadia", "Haddad", "nadia", "Tanger, Maroc", "Femme", 2003,
+    ("nadia@deutsch.lernen", "Nadia", "Haddad", "nadia", "Tanger, Marokko", "Femme", 2003,
      {"ua": 6}, [], []),
 ]
-UNCONFIRMED = ("omar@deutsch.lernen", "Omar", "Tazi", "omar", "Agadir, Maroc", "Homme", 2001)
+UNCONFIRMED = ("omar@deutsch.lernen", "Omar", "Tazi", "omar", "Agadir, Marokko", "Homme", 2001)
 
 FORUM = [
-    ("yasmine", "Astuce pour der / die / das",
-     "Je retiens les noms avec leur couleur : bleu pour der, rouge pour die, vert pour das. Ça marche bien pour moi !"),
-    ("karim", "Quelqu'un pour pratiquer l'oral ?",
-     "Je cherche un partenaire pour parler allemand 20 minutes le soir. Niveau A2. Wer hat Lust?"),
-    ("lukas", "Hörverstehen terminé",
-     "J'ai validé les deux tests d'écoute. Conseil : écoutez une première fois sans lire les questions."),
-    ("sofia", "Différence entre wo et wohin ?",
-     "Je confonds toujours « wo » et « wohin ». Quelqu'un peut expliquer avec un exemple simple ?"),
+    ("yasmine", "Tipp für der / die / das",
+     "Ich lerne die Nomen mit einer Farbe: Blau für der, Rot für die, Grün für das. Das funktioniert bei mir super!"),
+    ("karim", "Wer übt mit mir Sprechen?",
+     "Ich suche einen Partner, um abends 20 Minuten Deutsch zu sprechen. Niveau A2. Wer hat Lust?"),
+    ("lukas", "Hörverstehen geschafft",
+     "Ich habe beide Hörtests bestanden. Mein Tipp: Hört beim ersten Mal zu, ohne die Fragen zu lesen."),
+    ("sofia", "Unterschied zwischen wo und wohin?",
+     "Ich verwechsle immer „wo“ und „wohin“. Kann jemand das mit einem einfachen Beispiel erklären?"),
     ("lukas", "Re: wo / wohin",
-     "« Wo wohnst du? » = où (sans mouvement). « Wohin fährst du? » = vers où (avec mouvement)."),
+     "„Wo wohnst du?“ = Ort (ohne Bewegung). „Wohin fährst du?“ = Richtung (mit Bewegung)."),
     ("nadia", "Hallo zusammen!",
      "Ich bin neu hier und lerne seit einem Monat Deutsch. Ich freue mich auf den Austausch!"),
 ]

@@ -31,7 +31,7 @@ class Command(BaseCommand):
                 prenom="Demo",
                 username=os.environ.get("DEMO_USER_USERNAME", "demo"),
                 datedenaissance=datetime.date(2000, 1, 1),
-                Address="Meknès, Maroc",
+                Address="Meknès, Marokko",
                 Sexe="Femme",
                 valid=True,
             )

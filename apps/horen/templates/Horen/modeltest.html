@@ -6,7 +6,7 @@
     <div class="dl-breadcrumb"><a href="{% url 'Home:zhome' %}">A1</a><i class="bi bi-chevron-right small"></i><a href="{% url 'Horen:index' %}">Hören</a><i class="bi bi-chevron-right small"></i><span>{{ modeltest.titre }}</span></div>
     <span class="dl-badge dl-badge-skill skill-horen mb-2"><i class="bi bi-headphones"></i> Niveau {{ modeltest.niveau }}</span>
     <h1>{{ modeltest.titre }}</h1>
-    <p>Écoute chaque piste (autant de fois que tu veux) et choisis la bonne réponse. Il faut {{ pass_mark }} bonnes réponses pour valider.</p>
+    <p>Hör dir jede Spur an (so oft du willst) und wähle die richtige Antwort. Du brauchst {{ pass_mark }} richtige Antworten, um zu bestehen.</p>
   </div>
 </header>
 <section class="container pb-5 skill-horen" style="max-width: 880px">
@@ -34,8 +34,8 @@
     {% endfor %}
     <div class="dl-sticky-actions mt-4">
       <div class="dl-card d-flex justify-content-between align-items-center py-3">
-        <a class="btn btn-ghost" href="{% url 'Horen:index' %}"><i class="bi bi-arrow-left"></i> Modeltests</a>
-        <button class="btn btn-accent btn-lg" type="submit"><i class="bi bi-check2-circle me-1"></i> Valider</button>
+        <a class="btn btn-ghost" href="{% url 'Horen:index' %}"><i class="bi bi-arrow-left"></i> Modelltests</a>
+        <button class="btn btn-accent btn-lg" type="submit"><i class="bi bi-check2-circle me-1"></i> Prüfen</button>
       </div>
     </div>
   </form>

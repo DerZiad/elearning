@@ -3,17 +3,17 @@
 {% block body %}
 <header class="dl-page-header">
   <div class="container">
-    <div class="dl-breadcrumb"><a href="/">Niveaux</a><i class="bi bi-chevron-right small"></i><span>A1</span></div>
-    <h1>Niveau A1 · Débutant</h1>
-    <p>Choisis la compétence que tu veux travailler aujourd'hui.</p>
+    <div class="dl-breadcrumb"><a href="/">Niveaus</a><i class="bi bi-chevron-right small"></i><span>A1</span></div>
+    <h1>Niveau A1 · Anfänger</h1>
+    <p>Wähle die Fertigkeit, die du heute üben möchtest.</p>
   </div>
 </header>
 <section class="container pb-5">
   <div class="row g-4">
-    {% include 'partials/skill_card.html' with skill='grammar' icon='braces' title='Grammaire' text='Cours et exercices à choix multiples : Fragewörter, articles, adjectifs.' url='/Grammar' cta='Commencer' %}
-    {% include 'partials/skill_card.html' with skill='lesen' icon='book' title='Lesen' text='Lis un texte et réponds aux questions de compréhension.' url='/Lesen' cta='Lire un texte' %}
-    {% include 'partials/skill_card.html' with skill='horen' icon='headphones' title='Hören' text='Écoute les pistes audio et passe les Modeltests.' url='/Horen' cta='Écouter' %}
-    {% include 'partials/skill_card.html' with skill='schreiben' icon='pencil-square' title='Schreiben' text='Écris un texte et corrige celui d’un autre apprenant.' url='/Schreiben' cta='Écrire' %}
+    {% include 'partials/skill_card.html' with skill='grammar' icon='braces' title='Grammatik' text='Kurse und Multiple-Choice-Übungen: Fragewörter, Artikel, Adjektive.' url='/Grammar' cta='Loslegen' %}
+    {% include 'partials/skill_card.html' with skill='lesen' icon='book' title='Lesen' text='Lies einen Text und beantworte die Fragen zum Verständnis.' url='/Lesen' cta='Text lesen' %}
+    {% include 'partials/skill_card.html' with skill='horen' icon='headphones' title='Hören' text='Hör dir die Audiospuren an und mach die Modelltests.' url='/Horen' cta='Hören' %}
+    {% include 'partials/skill_card.html' with skill='schreiben' icon='pencil-square' title='Schreiben' text='Schreib einen Text und korrigiere den Text eines anderen Lernenden.' url='/Schreiben' cta='Schreiben' %}
   </div>
 </section>
 {% endblock %}

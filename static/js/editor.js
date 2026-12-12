@@ -24,7 +24,7 @@
           $("#current-email").text(newEmail);
           $("#email-step-2").addClass("d-none"); $("#email-step-1").removeClass("d-none");
           $("#new-email, #email-password, #email-code").val("");
-          feedback($("#email-feedback"), true, "Ton email a bien été changé.");
+          feedback($("#email-feedback"), true, "Deine E-Mail wurde geändert.");
         } else feedback($("#email-feedback"), false, r.errorfirst);
       });
   });
@@ -34,7 +34,7 @@
       action: "changepassword", normalpassword: $("#pw-old").val(), newpassword: $("#pw-new").val(),
       cnewpassword: $("#pw-repeat").val(), csrfmiddlewaretoken: token
     }).done(function (r) {
-      if (r.success === "Vrai") { $("#pw-old, #pw-new, #pw-repeat").val(""); feedback($("#pw-feedback"), true, "Ton mot de passe a été changé."); }
+      if (r.success === "Vrai") { $("#pw-old, #pw-new, #pw-repeat").val(""); feedback($("#pw-feedback"), true, "Dein Passwort wurde geändert."); }
       else feedback($("#pw-feedback"), false, r.errorsecond);
     });
   });

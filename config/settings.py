@@ -114,7 +114,7 @@ AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.NumericPasswordValidator"},
 ]
 
-LANGUAGE_CODE = "fr"
+LANGUAGE_CODE = "de"
 TIME_ZONE = env("DJANGO_TIME_ZONE", "Africa/Casablanca")
 USE_I18N = True
 USE_TZ = True

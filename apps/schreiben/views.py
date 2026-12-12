@@ -21,8 +21,8 @@ def _mail_correction(correction):
     send_email(
         {
             "address": correction.reponse.personne.email,
-            "text": correction.text + "\n Remarques \n" + correction.remarque,
-            "subject": "Correction d'exercice : " + correction.reponse.excercice.sujet,
+            "text": correction.text + "\n Anmerkungen \n" + correction.remarque,
+            "subject": "Korrektur deiner Übung: " + correction.reponse.excercice.sujet,
         }
     )
 
@@ -37,7 +37,7 @@ def index(request):
         try:
             exercice = services.pick_exercise(personne)
         except IndexError:
-            return render(request, "errorpagesession.html", {"error": "Tu as déjà écrit sur tous les sujets disponibles. Reviens bientôt !"})
+            return render(request, "errorpagesession.html", {"error": "Du hast schon zu allen verfügbaren Themen geschrieben. Schau bald wieder vorbei!"})
         return render(request, "Schreiben/index.html", {"exercice": exercice})
 
     exercice = get_object_or_404(Excercice, id=int(request.POST["id"]))
@@ -49,7 +49,7 @@ def index(request):
         return render(
             request,
             "errorpagesession.html",
-            {"error": "Ton texte est enregistré. Il n'y a pas encore d'autre texte à corriger : ta correction arrivera par email."},
+            {"error": "Dein Text ist gespeichert. Es gibt noch keinen anderen Text zum Korrigieren: Deine Korrektur kommt per E-Mail."},
         )
     return render(request, "Schreiben/reponse.html", {"reponse": other, "reponseperso": reponse})
 
@@ -60,7 +60,7 @@ def correction(request):
     except NotLoggedIn:
         return HttpResponseRedirect("/")
     if request.method != "POST":
-        return render(request, "errorpagesession.html", {"keyword": "error", "error": "n'essaye pas de pirater"})
+        return render(request, "errorpagesession.html", {"keyword": "error", "error": "Bitte versuch nicht, die Seite zu manipulieren."})
 
     textcorr = request.POST.get("correction", "")
     remarque = request.POST.get("remarque", "")
@@ -68,7 +68,7 @@ def correction(request):
     etrresponse = get_object_or_404(Reponse, id=int(request.POST["id"]))
     if len(textcorr) < MIN_CORRECTION or len(remarque) < MIN_REMARK:
         context = {
-            "error": f"La correction doit faire au moins {MIN_CORRECTION} caractères et la remarque {MIN_REMARK}.",
+            "error": f"Die Korrektur muss mindestens {MIN_CORRECTION} Zeichen lang sein und die Anmerkung mindestens {MIN_REMARK}.",
             "reponseperso": reponse,
             "reponse": etrresponse,
         }
@@ -90,5 +90,5 @@ def correction(request):
     if etrresponse.legal:
         _mail_correction(peer_correction)
 
-    context = {"keyword": "success", "success": "Ta correction a bien été reçue. Tu recevras la correction de ton texte par email."}
+    context = {"keyword": "success", "success": "Deine Korrektur ist angekommen. Die Korrektur deines Textes bekommst du per E-Mail."}
     return render(request, "success.html", context)

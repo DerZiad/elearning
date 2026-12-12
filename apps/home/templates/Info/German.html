@@ -1,11 +1,11 @@
 {% extends 'layouts/public.html' %}
-{% block title %}Allemagne · Informations pratiques{% endblock %}
+{% block title %}Deutschland · Praktische Informationen{% endblock %}
 {% block body %}
 <header class="dl-page-header">
   <div class="container">
-    <div class="dl-breadcrumb"><a href="{% url 'Home:info' %}">Informations pratiques</a><i class="bi bi-chevron-right small"></i><span>Allemagne</span></div>
-    <div class="d-flex align-items-center gap-3"><span style="width:56px;height:38px;border-radius:8px;box-shadow:var(--dl-shadow-sm);background:linear-gradient(180deg,#1b1b1b 0 33.3%,#d93a3a 33.3% 66.6%,#f4b400 66.6%)"></span><h1 class="mb-0">Allemagne</h1></div>
-    <p class="mt-2">Habiter, travailler, étudier et vivre en famille en Allemagne.</p>
+    <div class="dl-breadcrumb"><a href="{% url 'Home:info' %}">Praktische Informationen</a><i class="bi bi-chevron-right small"></i><span>Deutschland</span></div>
+    <div class="d-flex align-items-center gap-3"><span style="width:56px;height:38px;border-radius:8px;box-shadow:var(--dl-shadow-sm);background:linear-gradient(180deg,#1b1b1b 0 33.3%,#d93a3a 33.3% 66.6%,#f4b400 66.6%)"></span><h1 class="mb-0">Deutschland</h1></div>
+    <p class="mt-2">Wohnen, arbeiten, studieren und mit der Familie leben in Deutschland.</p>
   </div>
 </header>
 <section class="container pb-5">
@@ -13,184 +13,105 @@
     <aside class="col-lg-3">
       <nav class="dl-card p-2 sticky-lg-top" style="top:96px">
         <div class="list-group list-group-flush">
-          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_living">Habiter</a>
-          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_work">Travailler</a>
-          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_family">Famille et enfants</a>
-          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_study">Éducation et études</a>
-          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_money">Argent et impôts</a>
-          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_insurance">Assurance maladie</a>
-          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_refugees">Informations pour les réfugiés</a>
+          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_living">Wohnen</a>
+          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_work">Arbeiten</a>
+          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_family">Familie und Kinder</a>
+          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_study">Bildung und Studium</a>
+          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_money">Geld und Steuern</a>
+          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_insurance">Krankenversicherung</a>
+          <a class="list-group-item list-group-item-action border-0 rounded-3 fw-semibold" href="#germany_refugees">Informationen für Geflüchtete</a>
         </div>
       </nav>
     </aside>
     <div class="col-lg-9">
       <div class="dl-legacy dl-prose">
 <div class="content-item" id="germany_living">
-        <h2 >Habiter</h2>
+        <h2 >Wohnen</h2>
 
                     <div class="row">
     <div class="col-md-6">
 
-        <h3 id="wohnungssuche">Recherche de logement</h3>
-        <p>Pour rechercher un appartement, il existe de nombreux
-portails immobiliers (aussi appelés « bourses aux appartements ») qui
-sont pratiques. Voici une sélection de quelques sites qui proposent des
-appartements dans toute l’Allemagne.</p>
+        <h3 id="wohnungssuche">Wohnungssuche</h3>
+        <p>Für die Wohnungssuche gibt es viele praktische Immobilienportale (auch „Wohnungsbörsen“ genannt). Hier ist eine Auswahl an Websites, die Wohnungen in ganz Deutschland anbieten.</p>
         <ul>
             <li><a rel="nofollow" href="http://www.wohnung-jetzt.de/" target="_blank">www.wohnung-jetzt.de</a></li>
             <li><a rel="nofollow" href="http://www.meinestadt.de/deutschland/immobilien" target="_blank">www.meinestadt.de</a></li>
             <li><a rel="nofollow" href="http://www.my-next-home.de/de/start:1004169061" target="_blank">www.my-next-home.de</a></li>
             <li><a rel="nofollow" href="http://www.immobilienscout24.de/de/finden/wohnen/index.jsp" target="_blank">www.immobilienscout24.de</a></li>
         </ul>
-        <p>Dans ces sites immobiliers, le loyer est généralement indiqué
- sans les charges (« Kaltmiete »). Celui-ci ne couvre que les frais liés
- à la mise à disposition de l’appartement. La somme réelle que le
-locataire paie au propriétaire est appelée « Warmmiete ». En plus du
-loyer de base, celui-ci comporte les charges. Les charges comprennent
-par exemple l’eau, le ramassage des ordures et d’autres frais liés à
-l’entretien de l’immeuble. Mais faites attention : il arrive souvent que
- l’électricité ne soit pas comprise dans les charges ! Vous devez donc
-toujours vous informer au préalable sur les frais qui sont inclus dans
-les charges.</p>
+        <p>Auf diesen Immobilienportalen wird die Miete meistens ohne Nebenkosten angegeben („Kaltmiete“). Sie deckt nur die Kosten für die Überlassung der Wohnung. Den Betrag, den der Mieter tatsächlich an den Vermieter zahlt, nennt man „Warmmiete“. Sie enthält zusätzlich zur Grundmiete die Nebenkosten, zum Beispiel für Wasser, Müllabfuhr und andere Kosten für die Instandhaltung des Hauses. Aber Vorsicht: Oft ist der Strom nicht in den Nebenkosten enthalten! Informieren Sie sich deshalb immer vorher, welche Kosten in den Nebenkosten enthalten sind.</p>
 
-        <h3 id="mietvertrag">Contrat de location</h3>
-        <p>Un contrat de location établit par écrit les droits et les
-devoirs du locataire et du propriétaire. Le contrat de location doit
-désigner nommément le locataire et le propriétaire et lister tous les
-locaux annexes inclus dans la location (par exemple un garage, une
-cave…) et les objets loués. De plus, il doit préciser le loyer total
-(loyer de base et charges) et, dans le cas d’une location temporaire, la
- durée de la location.</p>
+        <h3 id="mietvertrag">Mietvertrag</h3>
+        <p>Ein Mietvertrag legt die Rechte und Pflichten von Mieter und Vermieter schriftlich fest. Im Mietvertrag müssen Mieter und Vermieter namentlich genannt und alle mitvermieteten Nebenräume (zum Beispiel Garage, Keller…) und Gegenstände aufgeführt sein. Außerdem muss er die Gesamtmiete (Grundmiete und Nebenkosten) und bei einer befristeten Vermietung die Mietdauer angeben.</p>
 
-        <h3 id="mietvertrag_kuendigen">Résilier un bail</h3>
-        <p>Le contrat de location peut être résilié aussi bien par le
-locataire que par le propriétaire. Dans les deux cas, il existe des
-périodes de préavis légales à respecter si l’on veut résilier le bail.
-Généralement, pour les contrats de location à durée indéterminée, la
-période de préavis pour le locataire est de trois mois. Pour le
-propriétaire, la période de préavis dépend de la durée du contrat. Pour
-une location de moins de cinq ans, la période de préavis pour le
-propriétaire est de trois mois, à partir de cinq ans elle est de six
-mois, et à partir de huit ans elle est de neuf mois.</p>
-        <p>Voici un exemple de lettre de résiliation de contrat de location : <a rel="nofollow" href="http://www.immobilienscout24.de/umzug/mietrecht/mietvertrag-und-kuendigung/musterbrief-kuendigung.html" target="_blank">www.immobilienscout24.de</a></p>
+        <h3 id="mietvertrag_kuendigen">Mietvertrag kündigen</h3>
+        <p>Der Mietvertrag kann sowohl vom Mieter als auch vom Vermieter gekündigt werden. In beiden Fällen gelten gesetzliche Kündigungsfristen. Bei unbefristeten Mietverträgen beträgt die Kündigungsfrist für den Mieter in der Regel drei Monate. Für den Vermieter hängt die Frist von der Mietdauer: Bei weniger als fünf Jahren sind es drei Monate, ab fünf Jahren sechs Monate und ab acht Jahren neun Monate.</p>
+        <p>Hier ist ein Beispiel für ein Kündigungsschreiben für einen Mietvertrag: <a rel="nofollow" href="http://www.immobilienscout24.de/umzug/mietrecht/mietvertrag-und-kuendigung/musterbrief-kuendigung.html" target="_blank">www.immobilienscout24.de</a></p>
 
-        <h3 id="einwohnermeldeamt">Enregistrement au bureau de déclaration de domicile</h3>
-        <p>Toute personne résidant en Allemagne doit s’enregistrer
-auprès du bureau de déclaration de domicile. Cette démarche est
-obligatoire. Dans la plupart des régions d’Allemagne, l’enregistrement
-est gratuit, mais il faut parfois payer une petite redevance.</p>
-        <p>Les documents suivants sont nécessaires pour la déclaration de domicile :</p>
+        <h3 id="einwohnermeldeamt">Anmeldung beim Einwohnermeldeamt</h3>
+        <p>Jede Person, die in Deutschland wohnt, muss sich beim Einwohnermeldeamt anmelden. Das ist Pflicht. In den meisten Regionen Deutschlands ist die Anmeldung kostenlos, manchmal muss man aber eine kleine Gebühr bezahlen.</p>
+        <p>Für die Anmeldung braucht man folgende Unterlagen:</p>
         <ul>
-            <li>carte d’identité ou passeport, selon le pays d’origine ;</li>
-            <li>formulaire de déclaration de domicile (disponible au
-bureau de déclaration de domicile ou au bureau d’état civil ; dans de
-nombreuses villes il est aussi disponible en ligne) ;</li>
-            <li>pièces d’identité ou acte de naissance des enfants qui habitent avec vous ;</li>
-            <li>le cas échéant, contrat de location ou de vente ;</li>
-            <li>confirmation de l’emménagement faite par le propriétaire (si ce n’est pas déjà mentionné dans le contrat de location) ;</li>
-            <li>le cas échéant, acte de mariage.</li>
+            <li>Personalausweis oder Reisepass, je nach Herkunftsland;</li>
+            <li>Anmeldeformular (erhältlich beim Einwohnermeldeamt oder Bürgeramt; in vielen Städten auch online);</li>
+            <li>Ausweise oder Geburtsurkunden der Kinder, die bei Ihnen wohnen;</li>
+            <li>gegebenenfalls Miet- oder Kaufvertrag;</li>
+            <li>Wohnungsgeberbestätigung des Vermieters (falls nicht schon im Mietvertrag angegeben);</li>
+            <li>gegebenenfalls Heiratsurkunde.</li>
         </ul>
 
-        <h3 id="telefon">Téléphone, Internet et téléphone portable</h3>
-        <p>Le téléphone et la connexion à Internet sont souvent fournis par le même opérateur. Voici quelques liens à ce sujet :</p>
+        <h3 id="telefon">Telefon, Internet und Handy</h3>
+        <p>Telefon und Internetanschluss bekommt man oft beim selben Anbieter. Hier sind einige Links dazu:</p>
         <ul>
             <li><a rel="nofollow" href="http://www.meinestadt.de/deutschland/dsl" target="_blank">www.meinestadt.de</a></li>
             <li><a rel="nofollow" href="http://www.internetanbieter-deutschland.net/" target="_blank">www.internetanbieter-deutschland.net</a></li>
             <li><a rel="nofollow" href="http://www.dslweb.de/dsl-anbieter.htm" target="_blank">www.dslweb.de</a></li>
         </ul>
-        <p>Si vous voulez résilier votre abonnement, vous pouvez utiliser le modèle de lettre suivant : <a rel="nofollow" href="http://www.kostenlose-vordrucke.de/vorlagen/kuendigung-internet-telefon-komplett.pdf" target="_blank">www.kostenlose-vordrucke.de</a></p>
-        <p class="warning-block"><span class="label label-warning">Attention</span>
- Si vous souhaitez conserver votre ancien numéro, vous devez le préciser
- dans la lettre. Le nouvel opérateur doit également en être
-informé&nbsp;! </p>
+        <p>Wenn Sie Ihren Vertrag kündigen möchten, können Sie folgende Vorlage benutzen: <a rel="nofollow" href="http://www.kostenlose-vordrucke.de/vorlagen/kuendigung-internet-telefon-komplett.pdf" target="_blank">www.kostenlose-vordrucke.de</a></p>
+        <p class="warning-block"><span class="label label-warning">Achtung</span>
+ Wenn Sie Ihre alte Nummer behalten möchten, müssen Sie das im Schreiben angeben. Auch der neue Anbieter muss darüber informiert werden.&nbsp;! </p>
 
     </div>
     <div class="col-md-6">
 
-        <h3 id="strom">Électricité et gaz</h3>
-        <p>Quand vous emménagez dans un nouvel appartement, vous devez
-souscrire un abonnement pour l’électricité. Pour cela, vous devez
-observer un délai précis. Si vous n’avez pas souscrit d’abonnement,
-votre électricité sera fournie automatiquement par l’entreprise de base.
- Notez cependant que le prix de l’électricité peut varier
-considérablement d’un fournisseur à l’autre. Il est assez simple de
-changer de fournisseur&nbsp;: vous devez seulement souscrire un
-abonnement au tarif approprié, et la plupart du temps le nouveau
-fournisseur se charge du reste.</p>
-        <p class="warning-block"><span class="label label-warning">Attention</span> En déménageant, vous devez résilier votre contrat pour l’électricité&nbsp;!</p>
-        <p>Comparaison des compagnies d’électicité : <a rel="nofollow" href="http://www.toptarif.de/stromanbieter/stromanbieter-vergleich" target="_blank">www.toptarif.de</a></p>
-        <p>Si l’appartement dans lequel vous voulez emménager a le gaz,
-vous devez vous inscrire auprès d’une compagnie en temps voulu. Les
-fournisseurs de gaz permettent aujourd’hui de s’inscrire de manière
-assez simple sur leur site Internet. En annulant le contrat, vous devez
-penser à informer le fournisseur par avance que vous n’aurez plus besoin
- de ses services à partir d’une date donnée.</p>
-        <p class="warning-block"><span class="label label-warning">Attention</span> En déménageant, vous devez résilier votre contrat pour le gaz&nbsp;!</p>
-        <p>Comparaison des prix du gaz&nbsp;: <a rel="nofollow" href="http://www.toptarif.de/gaspreisvergleich" target="_blank">www.toptarif.de</a></p>
+        <h3 id="strom">Strom und Gas</h3>
+        <p>Wenn Sie in eine neue Wohnung ziehen, müssen Sie einen Stromvertrag abschließen. Dabei gilt eine bestimmte Frist. Wenn Sie keinen Vertrag abgeschlossen haben, werden Sie automatisch vom Grundversorger mit Strom beliefert. Beachten Sie aber, dass der Strompreis je nach Anbieter sehr unterschiedlich sein kann. Der Anbieterwechsel ist ziemlich einfach: Sie müssen nur einen Vertrag mit dem passenden Tarif abschließen, und meistens kümmert sich der neue Anbieter um den Rest.</p>
+        <p class="warning-block"><span class="label label-warning">Achtung</span> Bei einem Umzug müssen Sie Ihren Stromvertrag kündigen!</p>
+        <p>Vergleich der Stromanbieter: <a rel="nofollow" href="http://www.toptarif.de/stromanbieter/stromanbieter-vergleich" target="_blank">www.toptarif.de</a></p>
+        <p>Wenn die Wohnung, in die Sie ziehen möchten, Gas hat, müssen Sie sich rechtzeitig bei einem Anbieter anmelden. Bei den meisten Gasanbietern geht das heute ganz einfach auf ihrer Website. Wenn Sie den Vertrag kündigen, sollten Sie den Anbieter rechtzeitig informieren, ab welchem Datum Sie seine Leistungen nicht mehr brauchen.</p>
+        <p class="warning-block"><span class="label label-warning">Achtung</span> Bei einem Umzug müssen Sie Ihren Gasvertrag kündigen!</p>
+        <p>Vergleich der Gaspreise: <a rel="nofollow" href="http://www.toptarif.de/gaspreisvergleich" target="_blank">www.toptarif.de</a></p>
 
-        <h3 id="gez">Redevance audiovisuelle</h3>
-        <p>La redevance audiovisuelle doit être payé depuis le 1er
-janvier 2013 par chaque foyer, même si celui-ci ne possède pas de radio,
- de télévision ou d’ordinateur. Depuis 2013, la redevance audiovisuelle
-est de 17,98 € par mois par foyer. Vous trouverez des informations à ce
-sujet à cette adresse : <a rel="nofollow" href="http://www.rundfunkbeitrag.de/" target="_blank">www.rundfunkbeitrag.de</a>        </p>
+        <h3 id="gez">Rundfunkbeitrag</h3>
+        <p>Seit dem 1. Januar 2013 muss jeder Haushalt den Rundfunkbeitrag bezahlen, auch wenn er kein Radio, keinen Fernseher und keinen Computer hat. Seit 2013 beträgt der Rundfunkbeitrag 17,98 € pro Monat und Haushalt. Informationen dazu finden Sie hier: <a rel="nofollow" href="http://www.rundfunkbeitrag.de/" target="_blank">www.rundfunkbeitrag.de</a>        </p>
 
-        <h3 id="muell">Tri des déchets</h3>
-        <p>L’Allemagne a l’un des taux de recyclage les plus élevés au
-monde. La grande majorité des foyers allemands trie soigneusement ses
-déchets. Comme il existe des différences régionales dans le tri des
-déchets, il faut se renseigner auprès des services municipaux. Le
-non-respect des règles de tri des déchets peut conduire à une plainte et
- une amende.</p>
-        <p><b>Le papier va dans la grande poubelle bleue :</b> on jette dans cette benne le papier, le carton, les journaux, les catalogues, les livres et les magazines.</p>
+        <h3 id="muell">Mülltrennung</h3>
+        <p>Deutschland hat eine der höchsten Recyclingquoten der Welt. Die große Mehrheit der deutschen Haushalte trennt ihren Müll sorgfältig. Da es bei der Mülltrennung regionale Unterschiede gibt, sollte man sich bei der Stadtverwaltung informieren. Wer die Regeln der Mülltrennung nicht beachtet, kann eine Beschwerde und ein Bußgeld bekommen.</p>
+        <p><b>Papier kommt in die große blaue Tonne:</b> Hier hinein gehören Papier, Pappe, Zeitungen, Kataloge, Bücher und Zeitschriften.</p>
         <p>
-            <b>Le verre va dans le conteneur à verre&nbsp;:</b> le verre
- doit d’abord être trié par couleur. On distingue le verre blanc, vert
-et marron. Les couvercles des bocaux doivent être enlevés (on les jette
-dans la poubelle jaune). On ne jette pas les bouteilles consignées dans
-le conteneur à verre.        </p>
+            <b>Glas kommt in den Glascontainer:</b> Das Glas muss zuerst nach Farben getrennt werden. Man unterscheidet Weiß-, Grün- und Braunglas. Die Deckel von Gläsern müssen entfernt werden (sie kommen in die gelbe Tonne). Pfandflaschen gehören nicht in den Glascontainer.        </p>
         <p>
-            <b>Les emballages vont dans la poubelle jaune ou le sac jaune&nbsp;:</b>
- on jette dans cette poubelle les emballages en plastique (bouteilles en
- plastique, films plastiques, plastiques divers…), les matériaux
-composites (Tetra Pak, emballages de café, briques de lait…), les
-emballages en métal (boîtes de conserve, feuilles d’aluminium…) et les
-bouchons de bouteilles et couvercles de pots en verre.        </p>
+            <b>Verpackungen kommen in die gelbe Tonne oder den gelben Sack:</b> Hier hinein gehören Kunststoffverpackungen (Plastikflaschen, Folien, sonstige Kunststoffe…), Verbundstoffe (Tetra Pak, Kaffeeverpackungen, Milchkartons…), Metallverpackungen (Konservendosen, Alufolie…) sowie Flaschenverschlüsse und Deckel von Gläsern.        </p>
         <p>
-            <b>Les matières polluantes sont triées à part&nbsp;:</b> les
- matières polluantes doivent être séparées parce qu’elles peuvent nuire à
- l’environnement en cas de traitement incorrect. Cette catégorie inclut
-les piles, les batteries, les ampoules à faible consommation, les
-médicaments, les laques et les pesticides. Ces objets peuvent être
-apportés soit au magasin où ils ont été achetés, soit à la déchetterie.
+            <b>Schadstoffe werden getrennt gesammelt:</b> Schadstoffe müssen getrennt werden, weil sie bei falscher Behandlung der Umwelt schaden können. Dazu gehören Batterien, Akkus, Energiesparlampen, Medikamente, Lacke und Pflanzenschutzmittel. Man kann sie entweder in dem Geschäft abgeben, in dem man sie gekauft hat, oder beim Wertstoffhof.
        </p>
-        <p><b>Les déchets biodégradables vont dans la poubelle prévue à cet effet&nbsp;:</b>
- on jette dans la poubelle pour déchets biodégradables (qui peut être
-marron ou verte selon les régions) les restes de fruits et de légumes,
-les peaux de fruits, les restes de café, les sachets de thé, les déchets
- de jardin et les essuie-tout en papier.</p>
+        <p><b>Bioabfall kommt in die Biotonne:</b> In die Biotonne (je nach Region braun oder grün) gehören Obst- und Gemüsereste, Obstschalen, Kaffeesatz, Teebeutel, Gartenabfälle und Küchenpapier.</p>
         <p>
-            <b>Tout le reste va dans la poubelle pour les déchets résiduels&nbsp;:</b>
- selon les régions, il peut s’agir d’un conteneur noir ou gris. On y
-jette tous les déchets qui ne vont pas dans les autres poubelles&nbsp;:
-caoutchouc, cendres, mégots, cuir, articles d’hygiène, couches…        </p>
+            <b>Alles andere kommt in die Restmülltonne:</b> Je nach Region ist sie schwarz oder grau. Hier hinein gehört aller Müll, der nicht in die anderen Tonnen kommt: Gummi, Asche, Zigarettenkippen, Leder, Hygieneartikel, Windeln…        </p>
 
     </div>
 </div>
 
     </div>
     <div class="content-item" id="germany_work">
-        <h2 >Travailler</h2>
+        <h2 >Arbeiten</h2>
 
                     <div class="row">
     <div class="col-md-6">
-        <h3 id="jobsuche">Chercher un emploi</h3>
-        <p>En règle générale, les ressortissants des pays de l’Union
-européenne qui veulent travailler en Allemagne n’ont pas besoin de
-permis de travail. Les règles temporaires valables pour les nouveaux
-pays de l’UE (Roumanie et Bulgarie) font figure d’exception.</p>
-        <p>Les citoyens d’autres pays, en revanche, ont besoin d’un titre de séjour ainsi que d’une autorisation de l’<a rel="nofollow" href="http://www.arbeitsagentur.de/nn_27908/Navigation/Startseite/Startseite.html" target="_blank">Agence fédérale du travail</a>.</p>
-        <p>Liens pour chercher du travail en Allemagne&nbsp;:</p>
+        <h3 id="jobsuche">Arbeit suchen</h3>
+        <p>In der Regel brauchen Staatsangehörige aus Ländern der Europäischen Union keine Arbeitserlaubnis, wenn sie in Deutschland arbeiten möchten. Eine Ausnahme bildeten die Übergangsregeln für die neuen EU-Länder (Rumänien und Bulgarien).</p>
+        <p>Bürgerinnen und Bürger anderer Länder brauchen dagegen einen Aufenthaltstitel sowie eine Genehmigung der<a rel="nofollow" href="http://www.arbeitsagentur.de/nn_27908/Navigation/Startseite/Startseite.html" target="_blank">Bundesagentur für Arbeit</a>.</p>
+        <p>Links für die Arbeitssuche in Deutschland:</p>
         <ul>
             <li><a rel="nofollow" href="http://www.academicjobseu.com/" target="_blank">www.academicjobseu.com</a></li>
             <li><a rel="nofollow" href="http://www.stepstone.de/" target="_blank">www.stepstone.de</a></li>
@@ -198,69 +119,37 @@ pays de l’UE (Roumanie et Bulgarie) font figure d’exception.</p>
             <li><a rel="nofollow" href="http://www.monster.de/" target="_blank">www.monster.de</a></li>
                     </ul>
 
-        <p>Modèles de CV :</p>
+        <p>Lebenslauf-Vorlagen:</p>
         <ul>
-            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/technische-assistentin-fuer-informatik-it-513.html" target="_blank">Assistance technique en informatique</a></li>
-            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/chefsekretaerin-1-seitig-757.html" target="_blank">Secrétaire de direction</a></li>
-            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/gesundheits-krankenpfleger-617.html" target="_blank">Infirmier</a></li>
-            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/buerokauffrau-812.html" target="_blank">Secrétaire commerciale</a></li>
+            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/technische-assistentin-fuer-informatik-it-513.html" target="_blank">Technische Assistenz Informatik</a></li>
+            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/chefsekretaerin-1-seitig-757.html" target="_blank">Chefsekretärin / Chefsekretär</a></li>
+            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/gesundheits-krankenpfleger-617.html" target="_blank">Krankenpfleger / Krankenpflegerin</a></li>
+            <li><a rel="nofollow" href="http://www.bewerbung-tipps.com/vorlagen/lebenslauf/details/buerokauffrau-812.html" target="_blank">Kaufmännische Assistenz</a></li>
         </ul>
 
-        <h3 id="arbeitsvertrag">Contrat de travail</h3>
-        <p>Le contrat de travail est conclu entre l’employeur et
-l’employé afin d’obliger l’employé à faire le travail promis et
-l’employeur à payer le salaire convenu. Ce contrat définit les devoirs
-de l’employé et de l’employeur. En principe, le contrat de travail peut
-être informel, mais l’employé a le droit que les conditions de travail
-essentielles y figurent par écrit.</p>
-        <p>L’employé et l’employeur ont tous les deux le droit de mettre
- fin au contrat de travail. La démission ou le licenciement doit être
-effectué par écrit. Le délai obligatoire pour une démission est de 28
-jours et elle prend toujours effet le 15 ou à la fin du mois.</p>
-        <p>Lien vers un formulaire de démission gratuit&nbsp;: <a rel="nofollow" href="http://www.kostenlose-vordrucke.de/vorlagen/kuendigung-arbeitsvertrag-arbeitnehmer.pdf" target="_blank">www.kostenlose-vordrucke.de</a></p>
+        <h3 id="arbeitsvertrag">Arbeitsvertrag</h3>
+        <p>Der Arbeitsvertrag wird zwischen Arbeitgeber und Arbeitnehmer geschlossen. Er verpflichtet den Arbeitnehmer, die versprochene Arbeit zu leisten, und den Arbeitgeber, den vereinbarten Lohn zu zahlen. Der Vertrag legt die Pflichten von Arbeitnehmer und Arbeitgeber fest. Grundsätzlich kann ein Arbeitsvertrag formlos sein, aber der Arbeitnehmer hat das Recht, die wesentlichen Arbeitsbedingungen schriftlich zu bekommen.</p>
+        <p>Arbeitnehmer und Arbeitgeber haben beide das Recht, den Arbeitsvertrag zu beenden. Die Kündigung muss schriftlich erfolgen. Die gesetzliche Kündigungsfrist beträgt 28 Tage, und die Kündigung wird immer zum 15. oder zum Monatsende wirksam.</p>
+        <p>Link zu einer kostenlosen Kündigungsvorlage: <a rel="nofollow" href="http://www.kostenlose-vordrucke.de/vorlagen/kuendigung-arbeitsvertrag-arbeitnehmer.pdf" target="_blank">www.kostenlose-vordrucke.de</a></p>
 
         <h3 id="europass">Europass</h3>
-        <p>Europass est un service gratuit de l’Union européenne qui a
-pour but de soutenir la mobilité en Europe. Il permet de présenter ses
-qualifications, compétences et aptitudes d’une manière compréhensible
-dans toute l’Europe. Europass peut aider pendant les études, les
-formations ou la recherche d’emploi. Les documents Europass disponibles
-sont : CV, passeport de langues, supplément descriptif au certificat,
-Europass Mobilité et supplément au diplôme.</p>
-        <p>À propos d’Europass : <a rel="nofollow" href="http://www.europass-info.de/" target="_blank">www.europass-info.de</a></p>
+        <p>Europass ist ein kostenloser Dienst der Europäischen Union, der die Mobilität in Europa fördern soll. Mit ihm kann man seine Qualifikationen, Kompetenzen und Fähigkeiten in ganz Europa verständlich darstellen. Europass kann im Studium, in der Ausbildung oder bei der Jobsuche helfen. Die verfügbaren Europass-Dokumente sind: Lebenslauf, Sprachenpass, Zeugniserläuterung, Europass Mobilität und Diplomzusatz.</p>
+        <p>Über Europass: <a rel="nofollow" href="http://www.europass-info.de/" target="_blank">www.europass-info.de</a></p>
 
     </div>
     <div class="col-md-6">
-        <h3 id="arbeitsarten">Types d’emplois</h3>
-        <p>À côté du travail à temps plein, il existe plusieurs types d’emplois.</p>
+        <h3 id="arbeitsarten">Beschäftigungsarten</h3>
+        <p>Neben der Vollzeitarbeit gibt es verschiedene Beschäftigungsarten.</p>
         <p>
-            <b>Travail à temps partiel :</b> les personnes employées à
-temps partiel ont généralement une semaine de travail plus courte que
-les employés à temps plein. Cette type d’emploi doit être convenu par
-l’employé et l’employeur. En principe, les mères et les pères en congé
-parental ont droit à un travail à temps partiel.        </p>
+            <b>Teilzeitarbeit:</b> Teilzeitbeschäftigte haben meistens eine kürzere Arbeitswoche als Vollzeitbeschäftigte. Diese Beschäftigungsart müssen Arbeitnehmer und Arbeitgeber vereinbaren. Mütter und Väter in Elternzeit haben grundsätzlich Anspruch auf Teilzeitarbeit.        </p>
         <p>
-            <b>Chômage partiel :</b> c’est la réduction temporaire du
-temps de travail en raison d’une baisse significative d’activité dans
-une entreprise. Il peut concerner tous ou seulement une partie des
-employés. Dans certains cas, les employés concernés peuvent demander une
- compensation à l’assurance chômage.        </p>
+            <b>Kurzarbeit:</b> Das ist die vorübergehende Verkürzung der Arbeitszeit, weil ein Unternehmen deutlich weniger zu tun hat. Sie kann alle oder nur einen Teil der Beschäftigten betreffen. In manchen Fällen können die betroffenen Beschäftigten einen Ausgleich bei der Arbeitslosenversicherung beantragen.        </p>
         <p>
-            <b>Activité professionnelle mineure :</b> aussi appelé «
-Minijob », « Mikrojob » ou « job à 400 euros », il s’agit d’un emploi de
- courte durée avec un bas salaire. Depuis le 1er janvier 2013, la limite
- de salaire pour les activités professionnelles mineures est fixée à 450
- euros.        </p>
-        <p><b>Horaires flexibles :</b> il s’agit des types d’emplois
-dont la durée de travail quotidienne, hebdomadaire ou mensuelle diffère
-du temps de travail normal.</p>
+            <b>Geringfügige Beschäftigung:</b> Auch „Minijob“, „Mikrojob“ oder „400-Euro-Job“ genannt. Es handelt sich um eine kurze Beschäftigung mit geringem Lohn. Seit dem 1. Januar 2013 liegt die Verdienstgrenze für geringfügige Beschäftigungen bei 450 Euro.        </p>
+        <p><b>Flexible Arbeitszeiten:</b> Damit sind Beschäftigungen gemeint, bei denen die tägliche, wöchentliche oder monatliche Arbeitszeit von der normalen Arbeitszeit abweicht.</p>
         <p>
-            <b>Travail indépendant :</b> se mettre à travailler à son
-compte est considéré comme une «&nbsp;Existenzgründung&nbsp;»,
-c’est-à-dire une création d’entreprise. La création d’entreprises est
-soutenue par le gouvernement national et régional au moyen de prêts et
-de subventions.        </p>
-        <p>Aide pour créer son entreprise :</p>
+            <b>Selbstständigkeit:</b> Wer sich selbstständig macht, gründet eine Existenz („Existenzgründung“), also ein Unternehmen. Die Bundesregierung und die Länder fördern Existenzgründungen mit Krediten und Zuschüssen.        </p>
+        <p>Hilfe bei der Existenzgründung:</p>
         <ul>
             <li><a rel="nofollow" href="http://www.existenzgruender.de/" target="_blank">www.existenzgruender.de</a></li>
             <li><a rel="nofollow" href="http://www.ebs-gruendertest.de/" target="_blank">www.ebs-gruendertest.de</a></li>
@@ -271,168 +160,75 @@ de subventions.        </p>
 
     </div>
     <div class="content-item" id="germany_family">
-        <h2 >Famille et enfants</h2>
+        <h2 >Familie und Kinder</h2>
 
                     <div class="row">
     <div class="col-md-6">
-        <h3 id="schulwesen">Le système éducatif</h3>
-        <p>Comme les différents Länder sont responsables de leur système
- scolaire, certaines parties du système éducatif varient d’une région à
-l’autre. Cependant, il a une structure similaire. L’enseignement
-obligatoire (9–10 ans) en Allemagne commence avec l’école primaire,
-après l’école maternelle ou le jardin d’enfant. Il est suivi par
-l’enseignement professionnel obligatoire, qui peut être effectué dans un
- centre de formation, en suivant un cursus dans une école
-professionnelle ou en allant à l’école secondaire I ou II.
-L’enseignement professionnel obligatoire se termine généralement après
-la 12e classe. Après cela, il y a des secteurs tertiaires quaternaires
-qui permettent de poursuivre son éducation (par exemple à l’université).</p>
-        <h3 id="schulsystem">Organisation du système scolaire allemand</h3>
-        <p><b>Instruction primaire :</b> de la 1re à la 4e classe, les
-enfants vont à l’école primaire. En général, les cours ont lieu le
-matin, et dans la plupart des Länder les élèves sont déjà notés à ce
-niveau.</p>
+        <h3 id="schulwesen">Das Bildungssystem</h3>
+        <p>Da die einzelnen Bundesländer für ihr Schulsystem zuständig sind, unterscheiden sich manche Teile des Bildungssystems von Region zu Region. Der Aufbau ist aber ähnlich. Die Schulpflicht (9–10 Jahre) beginnt in Deutschland nach dem Kindergarten mit der Grundschule. Danach folgt die Berufsschulpflicht, die man in einem Ausbildungsbetrieb, mit einem Bildungsgang an einer Berufsschule oder an einer weiterführenden Schule (Sekundarstufe I oder II) erfüllen kann. Die Berufsschulpflicht endet meistens nach der 12. Klasse. Danach gibt es den tertiären und quartären Bereich, in dem man sich weiterbilden kann (zum Beispiel an der Universität).</p>
+        <h3 id="schulsystem">Aufbau des deutschen Schulsystems</h3>
+        <p><b>Primarstufe:</b> Von der 1. bis zur 4. Klasse gehen die Kinder in die Grundschule. Der Unterricht findet meistens vormittags statt, und in den meisten Bundesländern bekommen die Kinder schon Noten.</p>
         <p>
-            <b>Instruction secondaire I :</b> de la 5e à la 10e classe,
-les élèves peuvent aller dans plusieurs types d’école : école secondaire
- de cycle court (Hauptschule), école secondaire intermédiaire
-(Realschule), lycée (Gymnasium) et collège (Gesamtschule). Selon la
-région et le type d’école, les élèves peuvent terminer le cycle
-secondaire I après la 9e ou 10e classe.        </p>
+            <b>Sekundarstufe I:</b> Von der 5. bis zur 10. Klasse können die Schülerinnen und Schüler verschiedene Schularten besuchen: Hauptschule, Realschule, Gymnasium und Gesamtschule. Je nach Region und Schulart kann man die Sekundarstufe I nach der 9. oder 10. Klasse abschließen.        </p>
         <p>
-            <b>Instruction secondaire II :</b> le cycle secondaire II
-peut être conclu après les 12e et 13e classes par le baccalauréat ou un
-brevet d’études professionnelles. On trouve dans cette catégorie divers
-types d’écoles professionnelles.        </p>
-        <p><b>Formation parallèle :</b> à cette catégorie appartiennent
-les cours du soir et les écoles pour adultes dans lesquelles on peut
-rattraper le baccalauréat ou le diplôme de fin d’études secondaires.</p>
-        <p>Voici une vue d’ensemble des différents types d’écoles&nbsp;: <a rel="nofollow" href="http://www.kmk.org/dokumentation/das-bildungswesen-in-der-bundesrepublik-deutschland.html" target="_blank">www.kmk.org</a></p>
+            <b>Sekundarstufe II:</b> Die Sekundarstufe II kann man nach der 12. oder 13. Klasse mit dem Abitur oder einem beruflichen Abschluss beenden. Dazu gehören verschiedene Arten von Berufsschulen.        </p>
+        <p><b>Zweiter Bildungsweg:</b> Dazu gehören Abendschulen und Schulen für Erwachsene, an denen man das Abitur oder einen Schulabschluss nachholen kann.</p>
+        <p>Hier ist ein Überblick über die verschiedenen Schularten: <a rel="nofollow" href="http://www.kmk.org/dokumentation/das-bildungswesen-in-der-bundesrepublik-deutschland.html" target="_blank">www.kmk.org</a></p>
     </div>
     <div class="col-md-6">
-        <h3 id="kindergeld">Droit aux allocations familiales</h3>
-        <p>En principe, tous les parents on droit à des allocations
-familiales pour leurs enfants. Ceci est valable aussi bien pour les
-citoyens allemands que pour les citoyens de l’Union européenne résidant
-en Allemagne et les personnes d’autres pays qui ont un permis
-d’établissement ou un permis de séjour en Allemagne. L’allocation est
-perçue jusqu’à la fin de la dix-huitième année de l’enfant, et dans
-certains cas pendant plus longtemps. En règle générale, on ne peut
-demander l’allocation qu’à la caisse d’allocations familiales.</p>
-        <p>Vous trouverez davantage d’information à cette adresse&nbsp;: <a rel="nofollow" href="http://www.arbeitsagentur.de/zentraler-Content/A09-Kindergeld/A091-steuerrechtliche-Leistungen/Allgemein/Kindergeld.html" target="_blank">www.arbeitsagentur.de</a></p>
+        <h3 id="kindergeld">Anspruch auf Kindergeld</h3>
+        <p>Grundsätzlich haben alle Eltern Anspruch auf Kindergeld für ihre Kinder. Das gilt für deutsche Staatsangehörige, für in Deutschland wohnende Bürgerinnen und Bürger der Europäischen Union und für Menschen aus anderen Ländern mit einer Niederlassungs- oder Aufenthaltserlaubnis in Deutschland. Kindergeld bekommt man bis zum Ende des 18. Lebensjahres des Kindes, in manchen Fällen auch länger. In der Regel beantragt man das Kindergeld bei der Familienkasse.</p>
+        <p>Mehr Informationen finden Sie hier: <a rel="nofollow" href="http://www.arbeitsagentur.de/zentraler-Content/A09-Kindergeld/A091-steuerrechtliche-Leistungen/Allgemein/Kindergeld.html" target="_blank">www.arbeitsagentur.de</a></p>
     </div>
 </div>
     </div>
     <div class="content-item" id="germany_study">
-        <h2 >Éducation et études</h2>
+        <h2 >Bildung und Studium</h2>
 
                     <div class="row">
     <div class="col-md-6">
-        <h3 id="anforderungen">Conditions pour les étudiants étrangers</h3>
-        <p>Les personnes qui souhaitent étudier en Allemagne doivent
-avoir un certificat donnant accès à l’enseignement supérieur
-(Hochschulzugangsberechtigung). Il s’agit d’un diplôme de fin d’études
-équivalent au baccalauréat allemand. Celui-ci doit être demandé
-directement à l’université. Les conditions d’admission et procédures de
-sélection varient entre les établissements et les cours. Dans tous les
-cas, il faut s’adresser au service des relations internationales ou au
-bureau international des étudiants de l’université choisie. Certaines
-universités exigent que l’étudiant étranger passe un examen d’entrée ou
-un test d’aptitude aux études supérieures. S’ils ont de bons résultats,
-les candidats peuvent augmenter leurs chances d’être pris dans
-l’université&nbsp;:            <a rel="nofollow" href="http://www.testas.de/" target="_blank">www.testas.de</a>.</p>
-        <p>Si votre certificat de fin d’études ne suffit pas en
-Allemagne, vous pouvez assez un test de niveau. Vous pouvez vous
-préparer à ce test dans un cours préparatoire (Studienkolleg) dans une
-université allemande&nbsp;: <a rel="nofollow" href="http://www.studienkollegs.de/de" target="_blank">www.studienkollegs.de</a></p>
+        <h3 id="anforderungen">Voraussetzungen für ausländische Studierende</h3>
+        <p>Wer in Deutschland studieren möchte, braucht eine Hochschulzugangsberechtigung. Das ist ein Schulabschluss, der dem deutschen Abitur entspricht. Sie muss direkt bei der Hochschule beantragt werden. Zulassungsvoraussetzungen und Auswahlverfahren unterscheiden sich je nach Hochschule und Studiengang. Wenden Sie sich auf jeden Fall an das Akademische Auslandsamt oder das International Office der gewählten Hochschule. Manche Hochschulen verlangen, dass ausländische Studierende eine Aufnahmeprüfung oder einen Studierfähigkeitstest machen. Mit guten Ergebnissen können Bewerberinnen und Bewerber ihre Chancen auf einen Studienplatz verbessern.&nbsp;:            <a rel="nofollow" href="http://www.testas.de/" target="_blank">www.testas.de</a>.</p>
+        <p>Wenn Ihr Schulabschluss in Deutschland nicht ausreicht, können Sie eine Feststellungsprüfung ablegen. Darauf können Sie sich in einem Studienkolleg an einer deutschen Hochschule vorbereiten.&nbsp;: <a rel="nofollow" href="http://www.studienkollegs.de/de" target="_blank">www.studienkollegs.de</a></p>
 
-        <h3 id="sprache">Connaissances linguistiques préalables</h3>
-        <p>La langue d’enseignement dans la plupart des filières en
-Allemagne est l’allemand. Une connaissance préalable de l’allemand au
-niveau B2/C1 est nécessaire. Les deux examens de langue les plus
-importants, reconnus par tous les établissements, sont le Test
-d’allemand en tant que langue étrangère (TestDaF) et l’Examen d’allemand
- pour les candidats étrangers à l’accès aux études supérieures (DSH).</p>
-        <p class="warning-block"><span class="label label-warning">Attention</span>
- Il y a des exceptions&nbsp;: dans certains cas, aucun certificat de
-niveau de langue n’est nécessaire (par exemple si le baccalauréat a été
-passé dans une école allemande à l’étranger, ou si vous avez le
-certificat Goethe C2). Informez-vous auprès de l’université que vous
-avez choisie&nbsp;!        </p>
-        <p>Vous pouvez estimer vos chances grâce au <a rel="nofollow" href="http://www.testdaf.de/teilnehmer/tn-vorbereitung_test.php?id=1" target="_blank">test de préparation au TestDaF</a>.</p>
-        <p>Sur le <a rel="nofollow" href="http://www.sprachnachweis.de/sprachnachweis/index.do" target="_blank">portail des connaissances linguistiques</a>, vous pouvez rechercher des informations sur les connaissances requises par l’université que vous avez choisie.</p>
+        <h3 id="sprache">Sprachkenntnisse</h3>
+        <p>In den meisten Studiengängen in Deutschland ist die Unterrichtssprache Deutsch. Man braucht Deutschkenntnisse auf Niveau B2/C1. Die beiden wichtigsten Sprachprüfungen, die alle Hochschulen anerkennen, sind der Test Deutsch als Fremdsprache (TestDaF) und die Deutsche Sprachprüfung für den Hochschulzugang (DSH).</p>
+        <p class="warning-block"><span class="label label-warning">Achtung</span>
+ Es gibt Ausnahmen: In manchen Fällen braucht man keinen Sprachnachweis (zum Beispiel wenn man das Abitur an einer deutschen Schule im Ausland gemacht hat oder das Goethe-Zertifikat C2 besitzt). Informieren Sie sich bei der Hochschule Ihrer Wahl.&nbsp;!        </p>
+        <p>Ihre Chancen können Sie mit dem <a rel="nofollow" href="http://www.testdaf.de/teilnehmer/tn-vorbereitung_test.php?id=1" target="_blank">TestDaF-Übungstest</a>.</p>
+        <p>Im <a rel="nofollow" href="http://www.sprachnachweis.de/sprachnachweis/index.do" target="_blank">Portal für Sprachkenntnisse</a>finden Sie Informationen darüber, welche Sprachkenntnisse die Hochschule Ihrer Wahl verlangt.</p>
 
 
-        <h3 id="kosten">Coût des études en Allemagne</h3>
-        <p>Le coût des études en Allemagne est dans la moyenne européenne. En général, les étudiants dépensent environ 800 euros par mois.</p>
-        <p>Pour étudier en Allemagne, il faut prendre en compte les dépenses suivantes&nbsp;:</p>
+        <h3 id="kosten">Kosten des Studiums in Deutschland</h3>
+        <p>Die Kosten für ein Studium in Deutschland liegen im europäischen Durchschnitt. Studierende geben im Durchschnitt etwa 800 Euro im Monat aus.</p>
+        <p>Für ein Studium in Deutschland muss man folgende Ausgaben einplanen:</p>
         <ul>
-            <li>frais d’inscription à l’université,</li>
-            <li>taxe universitaire,</li>
-            <li>autres coûts associés,</li>
-            <li>coût de l’assurance maladie,</li>
-            <li>dépenses générales.</li>
+            <li>Studiengebühren,</li>
+            <li>Semesterbeitrag,</li>
+            <li>weitere Kosten,</li>
+            <li>Krankenversicherung,</li>
+            <li>allgemeine Lebenshaltungskosten.</li>
         </ul>
         <p>
-            <b>Frais d’inscription à l’université :</b> chaque région allemande décide des frais d’inscription à l’université. Vous trouverez le montant actuel <a rel="nofollow" href="http://www.sprachnachweis.de/sprachnachweis/index.do" target="_blank">ici</a>.
- Dans les universités qui requièrent des frais d’inscription, ceux-ci
-s’élèvent à environ 500 euros par semestre. Les étudiants Erasmus ne
-paient généralement pas de frais d’inscription, mais les études de
-master indépendantes et les filières internationales privées sont
-presque toujours payantes.        </p>
+            <b>Studiengebühren:</b> Jedes Bundesland entscheidet selbst über Studiengebühren. Den aktuellen Betrag finden Sie <a rel="nofollow" href="http://www.sprachnachweis.de/sprachnachweis/index.do" target="_blank">hier</a>. An Hochschulen mit Studiengebühren betragen sie etwa 500 Euro pro Semester. Erasmus-Studierende zahlen meistens keine Studiengebühren, aber weiterführende Masterstudiengänge und private internationale Studiengänge kosten fast immer Geld.        </p>
         <p>
-            <b>Taxe universitaire :</b> la taxe universitaire est, en
-règle générale, prélevée par toutes les universités allemande. Elle
-permet de financer par exemple les frais de gestion, les résidences
-étudiantes et le restaurant universitaire. De nombreux établissements
-l’utilisent aussi pour payer le ticket de transports en commun. Selon
-les universités, le montant de la taxe universitaire varie entre 25 et
-150 euros par semestre.        </p>
-        <p><b>Autres coûts associés :</b> pendant les études, il faut
-prendre en compte d’autres dépenses. Ils s’agit des coûts de
-l’acquisition des livres, des excursions ou de l’équipement
-informatique.</p>
+            <b>Semesterbeitrag:</b> Den Semesterbeitrag erheben in der Regel alle deutschen Hochschulen. Damit werden zum Beispiel Verwaltungskosten, Wohnheime und die Mensa finanziert. Viele Hochschulen bezahlen damit auch das Semesterticket für Bus und Bahn. Je nach Hochschule liegt der Semesterbeitrag zwischen 25 und 150 Euro pro Semester.        </p>
+        <p><b>Weitere Kosten:</b> Während des Studiums muss man noch andere Ausgaben einplanen, zum Beispiel für Bücher, Exkursionen oder Computerausstattung.</p>
         <p>
-            <b>Coût de l’assurance maladie :</b> pour étudier en
-Allemagne, il faut être assuré. Jusqu’à 30 ans et jusqu’au 14e semestre,
- les caisses d’assurance maladie publiques sont obligés d’offrir un
-tarif plus favorable aux étudiants. La cotisation est d’environ
-80&nbsp;€ par mois.        </p>
-        <p class="warning-block"><span class="label label-warning">Attention</span>
- Vérifiez à l’avance si votre assurance maladie est valable en
-Allemagne. Si c’est le cas, il vous faut un document qui atteste que
-vous êtes dispensé de l’assurance maladie allemande. Les citoyens de
-l’Union européenne sont couverts en Allemagne par la carte européenne
-d’assurance maladie (CEAM).        </p>
+            <b>Krankenversicherung:</b> Wer in Deutschland studiert, muss krankenversichert sein. Bis 30 Jahre und bis zum 14. Fachsemester müssen die gesetzlichen Krankenkassen Studierenden einen günstigeren Tarif anbieten. Der Beitrag liegt bei etwa 80 € im Monat.        </p>
+        <p class="warning-block"><span class="label label-warning">Achtung</span>
+ Prüfen Sie vorher, ob Ihre Krankenversicherung in Deutschland gilt. Wenn ja, brauchen Sie eine Bescheinigung, dass Sie von der deutschen Krankenversicherungspflicht befreit sind. Bürgerinnen und Bürger der Europäischen Union sind in Deutschland mit der Europäischen Krankenversicherungskarte (EHIC) versichert.        </p>
         <p>
-            <b>Dépenses générales :</b> ces dépenses incluent le coût de
- la nourriture, des vêtements et du logement, qui représentent en
-moyenne un tiers des dépense liées aux études. Pour les étudiants, il
-existe plusieurs possibilités d’hébergement dont les plus accessibles
-sont les résidences étudiantes et les colocations.        </p>
-        <p>Dans une <b>résidence étudiante</b>, une chambre coûte entre
-120 et 200 euros et un petit appartement entre 250 et 370 euros. Vous
-trouverez plus d’informations sur la vie en résidence étudiante sur le
-site du Studentenwerk (équivalent des œuvres universitaires) de votre
-lieu d’études&nbsp;: <a rel="nofollow" href="http://www.studentenwerke.de/stw/default.asp" target="_blank">www.studentenwerke.de</a>        </p>
-        <p>Les étudiants allemands préfèrent habiter en <b>colocation</b>.
- Chaque colocataire a sa propre chambre, mais la salle de bains et la
-cuisine sont communes. Une colocation coûte entre 150 et 300 euros.
-Trouvez une colocation sur Internet&nbsp;:</p>
+            <b>Allgemeine Lebenshaltungskosten:</b> Dazu gehören Kosten für Essen, Kleidung und Wohnen; sie machen im Durchschnitt ein Drittel der Studienkosten aus. Studierende haben verschiedene Wohnmöglichkeiten; am günstigsten sind Studentenwohnheime und Wohngemeinschaften.        </p>
+        <p>In einem <b>Studentenwohnheim</b>kostet ein Zimmer zwischen 120 und 200 Euro und ein kleines Apartment zwischen 250 und 370 Euro. Mehr Informationen über das Leben im Wohnheim finden Sie auf der Website des Studentenwerks an Ihrem Studienort.&nbsp;: <a rel="nofollow" href="http://www.studentenwerke.de/stw/default.asp" target="_blank">www.studentenwerke.de</a>        </p>
+        <p>Deutsche Studierende wohnen am liebsten in einer <b>Wohngemeinschaft (WG)</b>. Jede Mitbewohnerin und jeder Mitbewohner hat ein eigenes Zimmer, Bad und Küche teilt man sich. Ein WG-Zimmer kostet zwischen 150 und 300 Euro. Eine WG finden Sie im Internet:</p>
         <ul>
             <li><a rel="nofollow" href="http://www.wg-gesucht.de/" target="_blank">www.wg-gesucht.de</a></li>
             <li><a rel="nofollow" href="http://www.studenten-wg.de/" target="_blank">www.studenten-wg.de</a></li>
             <li><a rel="nofollow" href="http://www.studentenwohnung.de/" target="_blank">www.studentenwohnung.de</a></li>
             <li><a rel="nofollow" href="http://www.zwischenmiete.de/" target="_blank">www.zwischenmiete.de</a></li>
         </ul>
-        <p>Si vous voulez habiter dans votre <b>propre appartement</b>,
-vous devez chercher avant le début des études. Le prix dépend beaucoup
-de la taille, de la qualité et de l’emplacement, mais il est très
-difficile de trouver un appartement à moins de 250 euros sans les
-charges. Il faut vous assurez que vous êtes abonné à l’électricité, au
-gaz, au téléphone et à Internet. Le propriétaire peut exiger une preuve
-de vos revenus ou une caution. Il est plus facile de trouver un
-appartement sur Internet&nbsp;:</p>
+        <p>Wenn Sie in einer <b>eigenen Wohnung</b> wohnen möchten, sollten Sie vor Studienbeginn suchen. Der Preis hängt stark von Größe, Qualität und Lage ab, aber eine Wohnung unter 250 Euro Kaltmiete ist sehr schwer zu finden. Achten Sie darauf, dass Sie Verträge für Strom, Gas, Telefon und Internet haben. Der Vermieter kann einen Einkommensnachweis oder eine Kaution verlangen. Eine Wohnung findet man am leichtesten im Internet:</p>
         <ul>
             <li><a rel="nofollow" href="http://www.immonet.de/" target="_blank">www.immonet.de</a></li>
             <li><a rel="nofollow" href="http://www.immobilienscout24.de/" target="_blank">www.immobilienscout24.de</a></li>
@@ -440,39 +236,27 @@ appartement sur Internet&nbsp;:</p>
             <li><a rel="nofollow" href="http://www.meinestadt.de/deutschland/immobilien/wohnen-studium" target="_blank">www.meinestadt.de</a></li>
             <li><a rel="nofollow" href="http://www.studium-ratgeber.de/wohnen.php" target="_blank">www.studium-ratgeber.de</a></li>
         </ul>
-        <p>Si vous êtes déjà en Allemagne mais n’avez pas trouvé de logement, vous pouvez <b>provisoirement</b> habiter dans une auberge de jeunesse ou louer une chambre temporaire dans un hôtel étudiant.</p>
-        <p>Hôtel étudiant du Studentenwerk&nbsp;: <a rel="nofollow" href="http://www.studentenwerke.de/stw/default.asp" target="_blank">www.studentenwerke.de</a></p>
-        <p>Auberges de jeunesse&nbsp;:</p>
+        <p>Wenn Sie schon in Deutschland sind, aber noch keine Unterkunft gefunden haben, können Sie <b>vorübergehend</b> in einer Jugendherberge wohnen oder ein Zimmer in einem Studentenhotel mieten.</p>
+        <p>Studentenhotel des Studentenwerks: <a rel="nofollow" href="http://www.studentenwerke.de/stw/default.asp" target="_blank">www.studentenwerke.de</a></p>
+        <p>Jugendherbergen:</p>
         <ul>
             <li><a rel="nofollow" href="http://www.hostelworld.com/" target="_blank">www.hostelworld.com</a></li>
             <li><a rel="nofollow" href="http://www.jugendherberge.de/" target="_blank">www.jugendherberge.de</a></li>
             <li><a rel="nofollow" href="http://www.hostelbookers.com/" target="_blank">www.hostelbookers.com</a></li>
         </ul>
-        <p><b>Ensembles de services pour les étudiants étrangers&nbsp;:</b>
- certains Studentenwerk offrent des ensembles de services aux étudiants
-étrangers. Ils incluent une chambre, l’assurance maladie, la nourriture,
- la taxe universitaire et des manifestations culturelles. Certains
-Studentenwerk proposent en plus un vélo, un ordinateur, de la vaisselle
-ou des cours de langue. Ces services peuvent durer un ou deux semestres.
- Renseignez-vous auprès du Studentenwerk de votre université.</p>
-        <p class="warning-block"><span class="label label-warning">Attention</span>
- Les étudiants en Allemagne ont droit à certains avantages, par exemple
-dans les musées, les cinémas ou les piscines. Il peut aussi y avoir des
-réductions pour les abonnements téléphoniques, les transports ou les
-abonnements aux magazines. Renseignez-vous&nbsp;!</p>
+        <p><b>Servicepakete für ausländische Studierende:</b> Manche Studentenwerke bieten ausländischen Studierenden Servicepakete an. Sie enthalten ein Zimmer, die Krankenversicherung, Verpflegung, den Semesterbeitrag und kulturelle Veranstaltungen. Manche Studentenwerke bieten zusätzlich ein Fahrrad, einen Computer, Geschirr oder Sprachkurse an. Diese Pakete gelten für ein oder zwei Semester. Informieren Sie sich beim Studentenwerk Ihrer Hochschule.</p>
+        <p class="warning-block"><span class="label label-warning">Achtung</span>
+ Studierende in Deutschland bekommen viele Ermäßigungen, zum Beispiel in Museen, Kinos oder Schwimmbädern. Auch bei Handyverträgen, Verkehrsmitteln oder Zeitschriftenabos gibt es oft Rabatte. Fragen Sie einfach nach!&nbsp;!</p>
 
 
-        <h3 id="finanzierung">Possibilités de financement des études</h3>
-        <p>Sur le site de l’<a rel="nofollow" href="http://www.daad.de/deutschland/stipendium/datenbank/de/12359-stipendien-finden/" target="_blank">Office allemand d’échanges universitaires</a> (DAAD), vous trouverez des informations sur les possibilités de financer ses études avec une bourse.</p>
-        <p>Vous trouverez beaucoup d’autres informations sur les études en Allemagne sur le site <a rel="nofollow" href="http://www.study-in.de/de/" target="_blank">Étudier en Allemagne</a>.</p>
+        <h3 id="finanzierung">Möglichkeiten der Studienfinanzierung</h3>
+        <p>Auf der Website des<a rel="nofollow" href="http://www.daad.de/deutschland/stipendium/datenbank/de/12359-stipendien-finden/" target="_blank">Deutschen Akademischen Austauschdienstes</a> (DAAD) finden Sie Informationen dazu, wie Sie Ihr Studium mit einem Stipendium finanzieren können.</p>
+        <p>Viele weitere Informationen zum Studium in Deutschland finden Sie auf der Website <a rel="nofollow" href="http://www.study-in.de/de/" target="_blank">Studieren in Deutschland</a>.</p>
 
 
-        <h3 id="weiterbildung">Possibilités de formation continue</h3>
-        <p>La formation continue a une place importante dans la
-politique éducative allemande. La formation professionnelle a pour but à
- la fois de contribuer à l’évolution technologique et économique et
-d’aider à surmonter les changements sociaux.</p>
-        <p>Vous trouverez sur Internet des renseignements sur les possibilités de formation continue&nbsp;:</p>
+        <h3 id="weiterbildung">Weiterbildungsmöglichkeiten</h3>
+        <p>Weiterbildung hat in der deutschen Bildungspolitik einen hohen Stellenwert. Die berufliche Weiterbildung soll zur technologischen und wirtschaftlichen Entwicklung beitragen und helfen, gesellschaftliche Veränderungen zu bewältigen.</p>
+        <p>Informationen über Weiterbildungsmöglichkeiten finden Sie im Internet:</p>
         <ul>
             <li><a rel="nofollow" href="http://www.bibb.de/de/index.htm" target="_blank">www.bibb.de</a></li>
             <li><a rel="nofollow" href="http://www.die-bonn.de/weiterbildung/links/default.aspx" target="_blank">www.die-bonn.de</a></li>
@@ -484,8 +268,8 @@ d’aider à surmonter les changements sociaux.</p>
     </div>
     <div class="col-md-6">
 
-        <h3 id="universitaeten">Universités allemandes</h3>
-        <p>Aperçu des universités en Allemagne&nbsp;: <a rel="nofollow" href="http://studieren.de/landkarte-unis-deutschland.0.html" target="_blank">http://studieren.de</a></p>
+        <h3 id="universitaeten">Deutsche Hochschulen</h3>
+        <p>Überblick über die Hochschulen in Deutschland: <a rel="nofollow" href="http://studieren.de/landkarte-unis-deutschland.0.html" target="_blank">http://studieren.de</a></p>
 
         <dl class="">
             <dt>Aachen</dt>
@@ -692,162 +476,124 @@ d’aider à surmonter les changements sociaux.</p>
 
     </div>
     <div class="content-item" id="germany_money">
-        <h2 >Argent et impôts</h2>
+        <h2 >Geld und Steuern</h2>
 
                     <div class="row">
     <div class="col-md-6">
-        <h3 id="einkommenssteuer">Impôt sur le revenu</h3>
-        <p>La déclaration d’impôt sur le revenu doit être remplie par
-toutes les personnes imposables. Elle sert à calculer l’impôt sur le
-revenu. Si on a payé plus d’impôt qu’il le fallait l’année précédente,
-la différence est remboursée. Dans la plupart des cas, la déclaration
-d’impôt sur le revenu doit être renvoyée avant le 31 mai de l’année
-suivante.</p>
-        <p>Il est aussi possible de remplir la déclaration d’impôts en ligne, par exemple ici&nbsp;:            <a rel="nofollow" href="https://www.elster.de/" target="_blank">www.elster.de</a></p>
-        <h3 id="konto">Ouvrir un compte en banque</h3>
-        <p>En règle générale, toute personne majeure qui peut prouver
-son identité peut ouvrir un compte en banque. Cependant, les banques
-requièrent souvent d’autres conditions, par exemple un contrat de
-travail en cours. Les personnes mineures peuvent ouvrir un compte
-bancaire avec l’accord de leur tuteur légal. Si l’ouverture d’un compte
-normal est refusée, la personne concernée peut ouvrir un compte de
-crédit («&nbsp;Guthabenkonto&nbsp;» ou «&nbsp;Jedermann-Konto&nbsp;»).
-Des informations à ce sujet sont disponibles dans les caisses d’épargne,
- les banques populaires et les associations de consommateurs.</p>
-        <p>À l’ouverture du compte, le client a le choix entre une
-banque affiliée et une banque directe. Les banques directes ont souvent
-des conditions avantageuses, mais le compte courant doit être géré en
-ligne. Dans les banques affiliées, le client a un conseiller personnel
-et d’autres avantages.</p>
+        <h3 id="einkommenssteuer">Einkommensteuer</h3>
+        <p>Die Einkommensteuererklärung müssen alle steuerpflichtigen Personen ausfüllen. Mit ihr wird die Einkommensteuer berechnet. Wer im Vorjahr mehr Steuern gezahlt hat als nötig, bekommt die Differenz zurück. In den meisten Fällen muss die Steuererklärung bis zum 31. Mai des folgenden Jahres abgegeben werden.</p>
+        <p>Man kann die Steuererklärung auch online ausfüllen, zum Beispiel hier:            <a rel="nofollow" href="https://www.elster.de/" target="_blank">www.elster.de</a></p>
+        <h3 id="konto">Ein Bankkonto eröffnen</h3>
+        <p>In der Regel kann jede volljährige Person, die sich ausweisen kann, ein Bankkonto eröffnen. Banken verlangen aber oft weitere Voraussetzungen, zum Beispiel einen laufenden Arbeitsvertrag. Minderjährige können mit Zustimmung ihres gesetzlichen Vertreters ein Konto eröffnen. Wenn ein normales Konto abgelehnt wird, kann man ein Guthabenkonto („Jedermann-Konto“) eröffnen. Informationen dazu gibt es bei Sparkassen, Volksbanken und Verbraucherzentralen.</p>
+        <p>Bei der Kontoeröffnung hat man die Wahl zwischen einer Filialbank und einer Direktbank. Direktbanken haben oft günstige Konditionen, aber das Girokonto muss online geführt werden. Bei Filialbanken hat man eine persönliche Beraterin oder einen persönlichen Berater und andere Vorteile.</p>
     </div>
     <div class="col-md-6">
         <h3 id="schufa">Schufa</h3>
-        <p>Schufa est la société de crédit la plus connue en Allemagne.
-Elle protège la partie contractante des défaillances de crédit, et elle
-verse en même temps une cotisation pour protéger les consommateurs du
-surendettement. Schufa possède des données sur 75 % des gens en
-Allemagne.</p>
-        <p>Chaque personne qui fait un emprunt en Allemagne, y compris
-un crédit bancaire ou un achat à crédit, est enregistrée dans la base de
- données d’une société de crédit. À partir de ses données (entre autres
-le nom, l’adresse, l’adresse précédente, la profession, l’employeur, le
-revenu, les dettes et d’autres paramètres), Schufa calcule un score qui
-représente la solvabilité de la personne. Les personnes qui veulent
-savoir quelles données figurent dans la base de données à leur sujet
-peuvent demander cette information directement à <a rel="nofollow" href="http://www.schufa.de/de/" target="_blank">Schufa</a>.</p>
+        <p>Die Schufa ist die bekannteste Auskunftei in Deutschland. Sie schützt Vertragspartner vor Kreditausfällen und trägt gleichzeitig dazu bei, Verbraucher vor Überschuldung zu schützen. Die Schufa hat Daten über 75 % der Menschen in Deutschland.</p>
+        <p>Jede Person, die in Deutschland einen Kredit aufnimmt, auch einen Bankkredit oder einen Ratenkauf, wird in der Datenbank einer Auskunftei gespeichert. Aus diesen Daten (unter anderem Name, Adresse, frühere Adresse, Beruf, Arbeitgeber, Einkommen, Schulden und weitere Angaben) berechnet die Schufa einen Score, der die Kreditwürdigkeit der Person angibt. Wer wissen möchte, welche Daten über ihn gespeichert sind, kann diese Auskunft direkt bei der Schufa anfordern: <a rel="nofollow" href="http://www.schufa.de/de/" target="_blank">Schufa</a>.</p>
     </div>
 </div>
     </div>
     <div class="content-item" id="germany_insurance">
-        <h2 >Assurance maladie</h2>
+        <h2 >Krankenversicherung</h2>
 
                     <div class="row">
-    <p>En Allemagne, on peut choisir entre une assurance maladie <b>publique</b> ou <b>privée</b>.
- Les deux ont leurs avantages&nbsp;: l’assurance privée inclut souvent
-plus de prestations (par exemple les médicaments sans ordonnance ou les
-consultations de médecine alternative), tandis que la cotisation pour
-l’assurance publique dépend du revenu&nbsp;: ceux qui gagnent moins
-paient moins. L’âge de l’assuré n’a pas d’importance. Cependant, les
-cotisations pour l’assurance privée peuvent augmenter significativement
-au fil du temps.</p>
-    <p class="warning-block"><span class="label label-warning">Attention</span>
-        Passer d’une assurance privée à l’assurance publique n’est
-possible que pour les personnes sont les revenus sont inférieurs au
-seuil d’assurance obligatoire. Pour cette raison, prendre une assurance
-privée est généralement un choix pour la vie.</p>
+    <p>In Deutschland kann man zwischen einer <b>gesetzlichen</b> und einer <b>privaten</b> Krankenversicherung wählen. Beide haben Vorteile: Die private Versicherung enthält oft mehr Leistungen (zum Beispiel rezeptfreie Medikamente oder alternative Heilmethoden), während der Beitrag zur gesetzlichen Versicherung vom Einkommen abhängt: Wer weniger verdient, zahlt weniger. Das Alter der versicherten Person spielt keine Rolle. Die Beiträge für die private Versicherung können dagegen im Laufe der Zeit stark steigen.</p>
+    <p class="warning-block"><span class="label label-warning">Achtung</span>
+        Ein Wechsel von der privaten in die gesetzliche Versicherung ist nur für Personen möglich, deren Einkommen unter der Versicherungspflichtgrenze liegt. Deshalb ist die Entscheidung für eine private Versicherung meistens eine Entscheidung fürs Leben.</p>
 </div>
     </div>
     <div class="content-item" id="germany_refugees">
-        <h2 >Informations pour les réfugiés</h2>
+        <h2 >Informationen für Geflüchtete</h2>
 
-                    <h3 id="infos">Informations essentielles</h3>
+                    <h3 id="infos">Wichtige Informationen</h3>
 
 <ul>
     <li>
-        Informations essentielles pour les demandeurs d’asile en Allemagne :        <a rel="nofollow" href="http://www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/flyer-erstorientierung-asylsuchende.html?nn=1363214" target="_blank">www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/flyer-erstorientierung-asylsuchende.html?nn=1363214</a>    </li>
+        Wichtige Informationen für Asylsuchende in Deutschland:        <a rel="nofollow" href="http://www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/flyer-erstorientierung-asylsuchende.html?nn=1363214" target="_blank">www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/flyer-erstorientierung-asylsuchende.html?nn=1363214</a>    </li>
     <li>
-        Brochure de l’office fédéral pour la migration et les réfugiés «&nbsp;Bienvenue en Allemagne&nbsp;»&nbsp;:        <a rel="nofollow" href="https://www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Broschueren/willkommen-in-deutschland.html" target="_blank">www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Broschueren/willkommen-in-deutschland.html</a>    </li>
+        Broschüre des Bundesamts für Migration und Flüchtlinge „Willkommen in Deutschland“:        <a rel="nofollow" href="https://www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Broschueren/willkommen-in-deutschland.html" target="_blank">www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Broschueren/willkommen-in-deutschland.html</a>    </li>
     <li>
-        Guide pour les réfugiés mineurs non accompagnés en Allemagne :        <a rel="nofollow" href="http://www.b-umf.de/de/publikationen/willkommensbroschuere" target="_blank">www.b-umf.de/de/publikationen/willkommensbroschuere</a>    </li>
+        Ratgeber für unbegleitete minderjährige Geflüchtete in Deutschland:        <a rel="nofollow" href="http://www.b-umf.de/de/publikationen/willkommensbroschuere" target="_blank">www.b-umf.de/de/publikationen/willkommensbroschuere</a>    </li>
     <li>
-        Guide pour les réfugiés en 11 langues :        <a rel="nofollow" href="http://www.refugeeguide.de/" target="_blank">www.refugeeguide.de</a>    </li>
+        Ratgeber für Geflüchtete in 11 Sprachen:        <a rel="nofollow" href="http://www.refugeeguide.de/" target="_blank">www.refugeeguide.de</a>    </li>
 </ul>
 
-<h3 id="beratung">Conseil / lieux d’accueil</h3>
+<h3 id="beratung">Beratung / Anlaufstellen</h3>
 
 <ul>
     <li>
-        Fiche d’information sur les procédures de demande d’asile en plusieurs langues :        <a rel="nofollow" href="http://www.asyl.net/index.php?id=337" target="_blank">www.asyl.net/index.php?id=337</a>    </li>
+        Merkblatt zum Asylverfahren in mehreren Sprachen:        <a rel="nofollow" href="http://www.asyl.net/index.php?id=337" target="_blank">www.asyl.net/index.php?id=337</a>    </li>
     <li>
-        Institution centrale d’accueil  pour les demandeurs d’asile à Berlin :        <a rel="nofollow" href="https://www.berlin.de/lageso/soziales/asyl-aussiedler/zentrale-aufnahmeeinrichtung-fuer-asylbewerber" target="_blank">www.berlin.de/lageso/soziales/asyl-aussiedler/zentrale-aufnahmeeinrichtung-fuer-asylbewerber</a>    </li>
+        Zentrale Aufnahmeeinrichtung für Asylsuchende in Berlin:        <a rel="nofollow" href="https://www.berlin.de/lageso/soziales/asyl-aussiedler/zentrale-aufnahmeeinrichtung-fuer-asylbewerber" target="_blank">www.berlin.de/lageso/soziales/asyl-aussiedler/zentrale-aufnahmeeinrichtung-fuer-asylbewerber</a>    </li>
     <li>
-        Lieux de contact et de conseil pour les réfugiés et les migrants (KuB) :        <a rel="nofollow" href="http://www.kub-berlin.org/" target="_blank">www.kub-berlin.org</a>    </li>
+        Kontakt- und Beratungsstellen für Flüchtlinge und Migranten (KuB):        <a rel="nofollow" href="http://www.kub-berlin.org/" target="_blank">www.kub-berlin.org</a>    </li>
     <li>
-        Informations sur les procédures de demande d’asile :        <a rel="nofollow" href="https://www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/ablauf-asylverfahren.pdf" target="_blank">www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/ablauf-asylverfahren.pdf</a>    </li>
+        Informationen zum Asylverfahren:        <a rel="nofollow" href="https://www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/ablauf-asylverfahren.pdf" target="_blank">www.bamf.de/SharedDocs/Anlagen/DE/Publikationen/Flyer/ablauf-asylverfahren.pdf</a>    </li>
     <li>
-        Système de renseignement sur les services de conseil dans votre région :        <a rel="nofollow" href="http://www.bamf.de/migrationsberatungsstellen" target="_blank">www.bamf.de/migrationsberatungsstellen</a>    </li>
+        Suchsystem für Beratungsangebote in Ihrer Region:        <a rel="nofollow" href="http://www.bamf.de/migrationsberatungsstellen" target="_blank">www.bamf.de/migrationsberatungsstellen</a>    </li>
     <li>
-        Informations sur la protection des réfugiés de l’office fédéral pour la migration et les réfugiés&nbsp;:        <a rel="nofollow" href="http://www.bamf.de/DE/Migration/AsylFluechtlinge/asylfluechtlinge-node.html" target="_blank">www.bamf.de/DE/Migration/AsylFluechtlinge/asylfluechtlinge-node.html</a>    </li>
+        Informationen zum Flüchtlingsschutz des Bundesamts für Migration und Flüchtlinge:        <a rel="nofollow" href="http://www.bamf.de/DE/Migration/AsylFluechtlinge/asylfluechtlinge-node.html" target="_blank">www.bamf.de/DE/Migration/AsylFluechtlinge/asylfluechtlinge-node.html</a>    </li>
     <li>
-        Informations sur les programmes d’accueil des réfugiés syriens de ProAsyl :        <a rel="nofollow" href="http://www.proasyl.de/de/home/syrien" target="_blank">www.proasyl.de/de/home/syrien</a>    </li>
+        Informationen von ProAsyl zu den Aufnahmeprogrammen für syrische Flüchtlinge:        <a rel="nofollow" href="http://www.proasyl.de/de/home/syrien" target="_blank">www.proasyl.de/de/home/syrien</a>    </li>
     <li>
-        Informations médicales pour les réfugiés et lieux d’accueil :        <a rel="nofollow" href="http://www.medizin-hilft-fluechtlingen.de/" target="_blank">www.medizin-hilft-fluechtlingen.de</a>    </li>
+        Medizinische Informationen für Geflüchtete und Anlaufstellen:        <a rel="nofollow" href="http://www.medizin-hilft-fluechtlingen.de/" target="_blank">www.medizin-hilft-fluechtlingen.de</a>    </li>
 </ul>
 
-<h3 id="arbeiten">Travailler</h3>
+<h3 id="arbeiten">Arbeiten</h3>
 
 <ul>
-    FAQ concernant l’accès au marché du travail pour les réfugiés :    <a rel="nofollow" href="http://www.bamf.de/DE/Infothek/FragenAntworten/ZugangArbeitFluechtlinge/zugang-arbeit-fluechtlinge-node.html" target="_blank">www.bamf.de/DE/Infothek/FragenAntworten/ZugangArbeitFluechtlinge/zugang-arbeit-fluechtlinge-node.html</a></ul>
+    FAQ zum Arbeitsmarktzugang für Geflüchtete:    <a rel="nofollow" href="http://www.bamf.de/DE/Infothek/FragenAntworten/ZugangArbeitFluechtlinge/zugang-arbeit-fluechtlinge-node.html" target="_blank">www.bamf.de/DE/Infothek/FragenAntworten/ZugangArbeitFluechtlinge/zugang-arbeit-fluechtlinge-node.html</a></ul>
 
-<h3 id="wohnen">Habiter</h3>
+<h3 id="wohnen">Wohnen</h3>
 
 <ul>
     <li>
-        Appartements pour réfugiés et services de conseil à Berlin :        <a rel="nofollow" href="https://www.berlin.de/lageso/soziales/asyl-aussiedler/wohnungen-fuer-fluechtlinge" target="_blank">www.berlin.de/lageso/soziales/asyl-aussiedler/wohnungen-fuer-fluechtlinge</a>    </li>
+        Wohnungen für Geflüchtete und Beratungsangebote in Berlin:        <a rel="nofollow" href="https://www.berlin.de/lageso/soziales/asyl-aussiedler/wohnungen-fuer-fluechtlinge" target="_blank">www.berlin.de/lageso/soziales/asyl-aussiedler/wohnungen-fuer-fluechtlinge</a>    </li>
     <li>
-        Plate-forme d’offres de colocation pour les réfugiés :        <a rel="nofollow" href="http://www.fluechtlinge-willkommen.de/" target="_blank">www.fluechtlinge-willkommen.de</a>    </li>
+        Plattform für WG-Angebote für Geflüchtete:        <a rel="nofollow" href="http://www.fluechtlinge-willkommen.de/" target="_blank">www.fluechtlinge-willkommen.de</a>    </li>
     <li>
-        Conseils sur le logement et colocations pour les réfugiés :        <a rel="nofollow" href="https://www.ejf.de/einrichtungen/migrations-und-fluechtlingsarbeit/fluechtlingsberatung-berlin.html" target="_blank">www.ejf.de/einrichtungen/migrations-und-fluechtlingsarbeit/fluechtlingsberatung-berlin.html</a>    </li>
+        Beratung zu Wohnen und WGs für Geflüchtete:        <a rel="nofollow" href="https://www.ejf.de/einrichtungen/migrations-und-fluechtlingsarbeit/fluechtlingsberatung-berlin.html" target="_blank">www.ejf.de/einrichtungen/migrations-und-fluechtlingsarbeit/fluechtlingsberatung-berlin.html</a>    </li>
 </ul>
 
-<h3 id="bildung">Étudier</h3>
+<h3 id="bildung">Studieren</h3>
 
 <ul>
     <li>
-        Cours d’allemand, leçons et séminaires à l’Université libre de Berlin        <a rel="nofollow" href="http://www.fu-berlin.de/en/sites/welcome/angebote-welcome/index.html" target="_blank">www.fu-berlin.de/en/sites/welcome/angebote-welcome/index.html</a>    </li>
+        Deutschkurse, Unterricht und Seminare an der Freien Universität Berlin        <a rel="nofollow" href="http://www.fu-berlin.de/en/sites/welcome/angebote-welcome/index.html" target="_blank">www.fu-berlin.de/en/sites/welcome/angebote-welcome/index.html</a>    </li>
     <li>
-        Services de conseil pour étudier en Allemagne ou à Berlin :        <a rel="nofollow" href="https://www.hu-berlin.de/de/service/veranstaltungen/veranstaltungen_neu?stat=show&amp;vk_id=4342" target="_blank">www.hu-berlin.de/de/service/veranstaltungen/veranstaltungen_neu?stat=show&amp;vk_id=4342</a>    </li>
+        Beratungsangebote für ein Studium in Deutschland oder Berlin:        <a rel="nofollow" href="https://www.hu-berlin.de/de/service/veranstaltungen/veranstaltungen_neu?stat=show&amp;vk_id=4342" target="_blank">www.hu-berlin.de/de/service/veranstaltungen/veranstaltungen_neu?stat=show&amp;vk_id=4342</a>    </li>
     <li>
-        Services de conseil et possibilités d’études à l’université Louis-et-Maximilien de Munich&nbsp;:        <a rel="nofollow" href="https://www.uni-muenchen.de/studium/kontakt/international/service/services_incomings/informationen_fluechtlinge/index.html" target="_blank">www.uni-muenchen.de/studium/kontakt/international/service/services_incomings/informationen_fluechtlinge/index.html</a>    </li>
+        Beratungsangebote und Studienmöglichkeiten an der Ludwig-Maximilians-Universität München:        <a rel="nofollow" href="https://www.uni-muenchen.de/studium/kontakt/international/service/services_incomings/informationen_fluechtlinge/index.html" target="_blank">www.uni-muenchen.de/studium/kontakt/international/service/services_incomings/informationen_fluechtlinge/index.html</a>    </li>
     <li>
-        Site avec les dernières informations pour les réfugiés de l’université de Hambourg&nbsp;:        <a rel="nofollow" href="https://www.uni-hamburg.de/uhhhilft.html" target="_blank">www.uni-hamburg.de/uhhhilft.html</a>    </li>
+        Website mit aktuellen Informationen für Geflüchtete der Universität Hamburg:        <a rel="nofollow" href="https://www.uni-hamburg.de/uhhhilft.html" target="_blank">www.uni-hamburg.de/uhhhilft.html</a>    </li>
     <li>
-        Site avec les dernières informations pour les réfugiés de l’université de Fribourg&nbsp;:        <a rel="nofollow" href="http://www.uni-freiburg.de/universitaet/refugees-welcome" target="_blank">www.uni-freiburg.de/universitaet/refugees-welcome</a>    </li>
+        Website mit aktuellen Informationen für Geflüchtete der Universität Freiburg:        <a rel="nofollow" href="http://www.uni-freiburg.de/universitaet/refugees-welcome" target="_blank">www.uni-freiburg.de/universitaet/refugees-welcome</a>    </li>
     <li>
-        Étudier en Allemagne :        <a rel="nofollow" href="http://www.studying-in-germany.org/information-for-refugees/" target="_blank">www.studying-in-germany.org/information-for-refugees/</a>    </li>
+        Studieren in Deutschland:        <a rel="nofollow" href="http://www.studying-in-germany.org/information-for-refugees/" target="_blank">www.studying-in-germany.org/information-for-refugees/</a>    </li>
 </ul>
 
-<h3 id="sonstiges">Autres</h3>
+<h3 id="sonstiges">Sonstiges</h3>
 
 <ul>
     <li>
-        Informations sur les procédures de demande d’asile dans différents pays d’Europe&nbsp;:        <a rel="nofollow" href="http://www.asylumineurope.org/" target="_blank">www.asylumineurope.org</a>    </li>
+        Informationen zu Asylverfahren in verschiedenen europäischen Ländern:        <a rel="nofollow" href="http://www.asylumineurope.org/" target="_blank">www.asylumineurope.org</a>    </li>
     <li>
-        Dictionnaire avec les mots et expressions essentiels&nbsp;:        <a rel="nofollow" href="http://www.refugeephrasebook.de/" target="_blank">www.refugeephrasebook.de</a>    </li>
+        Wörterbuch mit den wichtigsten Wörtern und Ausdrücken:        <a rel="nofollow" href="http://www.refugeephrasebook.de/" target="_blank">www.refugeephrasebook.de</a>    </li>
     <li>
-        Blog multilingue avec des informations essentielles pour les réfugiés :        <a rel="nofollow" href="https://welcome2germany.wordpress.com/" target="_blank">welcome2germany.wordpress.com</a>    </li>
+        Mehrsprachiger Blog mit wichtigen Informationen für Geflüchtete:        <a rel="nofollow" href="https://welcome2germany.wordpress.com/" target="_blank">welcome2germany.wordpress.com</a>    </li>
     <li>
-        Réseau pour trouver des cours d’allemand gratuit ou des partenaires de tandem&nbsp;:        <a rel="nofollow" href="http://www.netzwerk-deutschkurse-fuer-alle.de/wer-wir-sind" target="_blank">www.netzwerk-deutschkurse-fuer-alle.de/wer-wir-sind</a>    </li>
+        Netzwerk, um kostenlose Deutschkurse oder Tandempartner zu finden:        <a rel="nofollow" href="http://www.netzwerk-deutschkurse-fuer-alle.de/wer-wir-sind" target="_blank">www.netzwerk-deutschkurse-fuer-alle.de/wer-wir-sind</a>    </li>
     <li>
-        Constitution allemande en arabe :        <a rel="nofollow" href="https://www.btg-bestellservice.de/pdf/80209000.pdf" target="_blank">www.btg-bestellservice.de/pdf/80209000.pdf</a>    </li>
+        Das Grundgesetz auf Arabisch:        <a rel="nofollow" href="https://www.btg-bestellservice.de/pdf/80209000.pdf" target="_blank">www.btg-bestellservice.de/pdf/80209000.pdf</a>    </li>
     <li>
-        Refugee Radio de Funkhaus Europa en arabe, anglais et allemand :        <a rel="nofollow" href="http://www.funkhauseuropa.de/sendungen/refugeeradio/index184.html" target="_blank">www.funkhauseuropa.de/sendungen/refugeeradio/index184.html</a>    </li>
+        Refugee Radio von Funkhaus Europa auf Arabisch, Englisch und Deutsch:        <a rel="nofollow" href="http://www.funkhauseuropa.de/sendungen/refugeeradio/index184.html" target="_blank">www.funkhauseuropa.de/sendungen/refugeeradio/index184.html</a>    </li>
     <li>
-        Plate-forme d’informations pour les Syriens en Allemagne :        <a rel="nofollow" href="http://ibnalbalad.de/" target="_blank">ibnalbalad.de</a>    </li>
+        Informationsplattform für Syrerinnen und Syrer in Deutschland:        <a rel="nofollow" href="http://ibnalbalad.de/" target="_blank">ibnalbalad.de</a>    </li>
     <li>
-        Projet « Des vélos pour les réfugiés » à Berlin :        <a rel="nofollow" href="http://rueckenwind.berlin/" target="_blank">rueckenwind.berlin</a>    </li>
+        Projekt „Fahrräder für Geflüchtete“ in Berlin:        <a rel="nofollow" href="http://rueckenwind.berlin/" target="_blank">rueckenwind.berlin</a>    </li>
     <li>
-        Aide psychologique pour les victimes de répression politique :        <a rel="nofollow" href="http://xenion.org/" target="_blank">xenion.org</a>    </li>
+        Psychologische Hilfe für Opfer politischer Verfolgung:        <a rel="nofollow" href="http://xenion.org/" target="_blank">xenion.org</a>    </li>
 </ul>
 
 

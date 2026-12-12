@@ -6,4 +6,4 @@ class HomeConfig(AppConfig):
 
     name = "apps.home"
     label = "Home"  # historical label: keeps table names and migrations
-    verbose_name = "Home"
+    verbose_name = "Startseite"

@@ -43,6 +43,12 @@ class SmokeTests(TestCase):
             with self.subTest(url=url):
                 self.assertEqual(self.client.get(url).status_code, 200)
 
+    def test_pages_are_in_german(self):
+        response = self.client.get("/")
+        self.assertContains(response, '<html lang="de">')
+        self.assertContains(response, "Lerne Deutsch")
+        self.assertContains(self.client.get("/Auth/signin"), "Passwort vergessen?")
+
     def test_protected_pages_redirect_when_logged_out(self):
         for url in ["/Grammar/frage", "/Lesen/", "/Horen/", "/Schreiben/", "/forum", "/edit"]:
             self.assertEqual(self.client.get(url).status_code, 302)
@@ -80,7 +86,7 @@ class SmokeTests(TestCase):
         self.login()
         q = Ubung.objects.filter(type="ba").first()
         response = self.client.post("/Grammar/bestimmte-artikel", {"_count": "6", q.frage: q.losung})
-        self.assertContains(response, "Il manque des réponses")
+        self.assertContains(response, "Es fehlen Antworten")
 
     def test_reading_flow(self):
         self.login()
@@ -89,7 +95,7 @@ class SmokeTests(TestCase):
             data.update({u.frage: u.losung for u in LesenUbung.objects.filter(numtext=text)})
             self.assertContains(self.client.post("/Lesen/", data), "4 / 4")
         self.assertEqual(Personne.objects.get(username="demo").succes_lesen, 8)
-        self.assertContains(self.client.get("/Lesen/"), "tous les textes")
+        self.assertContains(self.client.get("/Lesen/"), "alle verfügbaren Texte")
 
     def test_listening_flow(self):
         self.login()
@@ -101,7 +107,7 @@ class SmokeTests(TestCase):
 
     def test_signup_and_confirmation(self):
         self.assertEqual(self.client.post("/Auth/signup", {"id": "1", "email": "demo@deutsch.lernen"}).json(),
-                         {"email": "L'adresse email est déjà existante"})
+                         {"email": "Diese E-Mail-Adresse wird bereits verwendet"})
         response = self.client.post("/Auth/signup", {
             "nom": "Muster", "prenom": "Max", "datedenaissance": "1-2-2001", "username": "maxi",
             "password": "Passwort1234", "email": "max@example.com", "sexe": "Homme", "address": "Hauptstraße 1, Berlin"})
@@ -137,7 +143,7 @@ class SmokeTests(TestCase):
         self.client.post("/forum", {"subject": "der die das", "message": "Wie lernt man die Artikel?"})
         self.assertContains(self.client.get("/forum"), "Wie lernt man die Artikel?")
         response = self.client.post("/forum", {"subject": "hey", "message": "you idiot"})
-        self.assertContains(response, "gros mots")
+        self.assertContains(response, "Schimpfwörter")
 
     def test_profile_save_does_not_delete_account(self):
         self.login()
@@ -152,7 +158,7 @@ class SmokeTests(TestCase):
             self.assertRedirects(response, "/admin/")
         self.client.logout()
         response = self.client.post("/Auth/signin", {"email": "admin", "password": "wrong"})
-        self.assertContains(response, "non valide")
+        self.assertContains(response, "ungültig")
 
 
 

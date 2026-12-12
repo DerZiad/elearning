@@ -21,8 +21,8 @@ def _send_confirmation_code(request, email):
     send_email(
         {
             "address": email,
-            "text": f"Votre code de confirmation est {code}",
-            "subject": "Confirmation de votre compte deutsch lernen",
+            "text": f"Dein Bestätigungscode lautet {code}",
+            "subject": "Bestätige dein Deutsch-Lernen-Konto",
         },
         request,
     )
@@ -81,7 +81,7 @@ def inscription(request):
             Address=address,
         )
     except (KeyError, ValueError):
-        return HttpResponse("You re trying to hack")
+        return HttpResponse("Ungültige Anfrage")
 
     _send_confirmation_code(request, email)
     return render(request, "login/notvalid.html", {"error": "", "email": personne.email})
@@ -113,7 +113,7 @@ def seconnecter(request):
         if (staff := _staff_account(request, email, password)) is not None:
             staff_login(request, staff)
             return HttpResponseRedirect(reverse("admin:index"))
-        return render(request, "login/signin.html", {"erreur": "Email ou mot de passe non valide", "email": email})
+        return render(request, "login/signin.html", {"erreur": "E-Mail oder Passwort ungültig", "email": email})
     if user.valid:
         store_in_session(request, user)
         return HttpResponseRedirect("/")
@@ -131,13 +131,13 @@ def confirm(request):
     email = request.POST.get("email")
     personne = Personne.objects.filter(email=email).first()
     if code is None or personne is None:
-        return render(request, "login/notvalid.html", {"codeerror": "Vous êtes introuvable", "email": email})
+        return render(request, "login/notvalid.html", {"codeerror": "Wir konnten dein Konto nicht finden", "email": email})
     if code.strip() == str(request.session.get("codeG")):
         personne.valid = True
         personne.save()
         store_in_session(request, personne)
         return HttpResponseRedirect("/")
-    return render(request, "login/notvalid.html", {"codeerror": "Votre code est erroné", "email": email})
+    return render(request, "login/notvalid.html", {"codeerror": "Dein Code ist falsch", "email": email})
 
 
 def disconnect(request):
@@ -171,8 +171,8 @@ def recover_password(request):
     send_email(
         {
             "address": email,
-            "text": "Votre lien de récupération de mot de passe est : " + link,
-            "subject": "Récupérer le mot de passe",
+            "text": "Hier ist dein Link zum Zurücksetzen des Passworts: " + link,
+            "subject": "Passwort zurücksetzen",
         },
         request,
     )
@@ -193,13 +193,13 @@ def change_password(request):
     if not valid.valid_password(password, request.POST.get("cfpassword")):
         context = {
             "id": code,
-            "message": "Le mot de passe doit contenir au moins 9 caractères, une lettre majuscule et 4 chiffres.",
+            "message": "Das Passwort muss mindestens 9 Zeichen, einen Großbuchstaben und 4 Ziffern enthalten.",
         }
         return render(request, "recover/password.html", context)
 
     personne = Personne.objects.filter(email=request.session.get("email")).first()
     if personne is None:
-        return render(request, "recover/recoverpassword.html", {"message": "Aucun compte avec cet email."})
+        return render(request, "recover/recoverpassword.html", {"message": "Es gibt kein Konto mit dieser E-Mail."})
     personne.password = hash_password(password)
     personne.save()
     request.session["codeh"] = None

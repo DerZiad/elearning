@@ -28,7 +28,7 @@ def _run_quiz(request, quiz_type):
     if request.method == "POST":
         result = engine.grade(quiz, personne, request.POST, request)
         if result is None:
-            return render(request, "Grammar/errorpage.html", {"error": "Veuillez sélectionner une réponse pour chaque question", "quiz": quiz})
+            return render(request, "Grammar/errorpage.html", {"error": "Bitte wähle bei jeder Frage eine Antwort aus.", "quiz": quiz})
         score, questions = result
         context = {"quiz": quiz, "questions": questions, "graded": True, "score": score, "total": len(questions)}
         return render(request, "Grammar/quiz.html", context)

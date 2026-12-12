@@ -11,6 +11,8 @@ Learners practise four skills and earn points:
 
 There is also a forum, a profile page and practical information about Germany and Austria.
 
+The whole website (pages, messages, e-mails and the admin panel) is in German. This README is in English.
+
 ![Home page](docs/screenshots/home.jpg)
 
 ## Start it (one command)
